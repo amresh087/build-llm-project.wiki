@@ -40,3 +40,29 @@ After that **Recurrent Neual Network(RNN)**
 
 <img width="528" height="183" alt="Screenshot 2025-09-25 at 11 48 17 PM" src="https://github.com/user-attachments/assets/67b7059e-c87c-4106-8dd0-a1a83d7bcbbd" />
 
+In **Recurrent Neual Network(RNN)** below type network
+
+<img width="531" height="317" alt="Screenshot 2025-09-25 at 11 59 36 PM" src="https://github.com/user-attachments/assets/386198fb-4092-46d2-8671-7eb3ed558453" />
+
+In the above daigram there are no more network it is same network but time frame are diff. For example you want translate language like we want to translate english to hindi.
+
+So we have a sentance then we will feed first word in Neual Network then it will give me translation of first word a1 is nothing but tranlation of dhaval after that we feed second word in same netwok mean that created kind of loop in the Neual Network. So it is called **Recurrent Neual Network(RNN)** this is use for solving problem like language transaltion.
+
+
+Now came more suffisticated problem kind of Genrative nature
+
+<img width="406" height="311" alt="Screenshot 2025-09-26 at 12 11 20 AM" src="https://github.com/user-attachments/assets/08da3998-07c5-4415-88ea-58a5f4751c53" />
+
+In gmail, I got mail when I am trying to respose then it is try to auto complete. So the way it will work it is look. So it will read previous mail then it will trying to predict probility of the next word.
+
+
+<img width="646" height="188" alt="Screenshot 2025-09-26 at 12 15 48 AM" src="https://github.com/user-attachments/assets/a14aca6f-b6bc-49eb-a3b0-dbfdf7f21b78" />
+
+So here probility is contacting me more high then it will come. Now It is called **Language Model**
+
+<img width="1227" height="231" alt="Screenshot 2025-09-26 at 12 19 33 AM" src="https://github.com/user-attachments/assets/56e19b78-23db-428b-ab3e-3d73e39f7af3" />
+
+
+
+
+
