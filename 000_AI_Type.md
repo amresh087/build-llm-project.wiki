@@ -1,4 +1,6 @@
 
+***
+
 <img width="450" height="200" alt="Screenshot 2025-09-27 at 4 39 52 PM" src="https://github.com/user-attachments/assets/12db1ee6-2c7e-4552-a7dc-57222efa55bd" />
 
 If you compare the traditional program or coding then in that we was give your input and equation then it was giving output
@@ -71,3 +73,5 @@ Suppose, we added conditon
 <img width="450" height="200" alt="Screenshot 2025-09-28 at 9 06 09 PM" src="https://github.com/user-attachments/assets/16eaf2de-562f-4789-b95a-fea4deb02b0b" />
 
 
+
+***
