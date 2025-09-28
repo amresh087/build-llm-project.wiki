@@ -72,6 +72,4 @@ Suppose, we added conditon
 
 <img width="450" height="200" alt="Screenshot 2025-09-28 at 9 06 09 PM" src="https://github.com/user-attachments/assets/16eaf2de-562f-4789-b95a-fea4deb02b0b" />
 
-
-
-***
+Here, every indivisul is consider one Neural So all Neural are combind together become Neural Network
