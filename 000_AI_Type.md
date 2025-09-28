@@ -65,6 +65,7 @@ Suppose, we added conditon
          it is not Koala
 
 
+<img width="500" height="250" alt="Screenshot 2025-09-28 at 9 03 34 PM" src="https://github.com/user-attachments/assets/7244e6a3-5e8c-411f-9d41-c4201f137fc3" />
 
 
 
