@@ -53,6 +53,21 @@ Here 0 mean this is not Koala's eye and 0.5 mean this is 50-50 may be Koala's ey
 
 <img width="500" height="250" alt="Screenshot 2025-09-28 at 8 44 47 PM" src="https://github.com/user-attachments/assets/3fec1dea-1de6-4028-9ada-5ba8e70a4682" />
 
+Now, for final decision we can use formula like below
+
+<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 48 00 PM" src="https://github.com/user-attachments/assets/67dff1a2-7b69-4ab7-bebf-a7604acc8047" />
+
+Suppose, we added conditon 
+
+       if (score>o.5){
+         it is Koala
+       else
+         it is not Koala
+
+
+
+
+
 
 
 
