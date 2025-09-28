@@ -38,6 +38,20 @@ Now, we gave image then they will tell this is Koala or not. So in team, we have
 
 <img width="500" height="250" alt="Screenshot 2025-09-28 at 7 59 40 PM" src="https://github.com/user-attachments/assets/f651091f-0521-43f7-bdae-a9c756fe4f53" />
 
+Here one person is deteching eye, one person detecting nose, one person detecting and some deteching another parts after all persion give decision like below
+
+<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 24 23 PM" src="https://github.com/user-attachments/assets/4296e1d4-880a-4305-acee-83573b490e30" />
+
+Here 0 mean this is not Koala's eye and 0.5 mean this is 50-50 may be Koala's eye or not and 1 mean this is Koala's eye. Every one expert of one part. Once all member are trained then suppose we are given Lion image.
+
+ 
+<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 37 16 PM" src="https://github.com/user-attachments/assets/e9bbad73-792f-4a34-930b-b86b94fb349d" />
+
+<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 40 59 PM" src="https://github.com/user-attachments/assets/320f108c-3cb2-4077-813c-c4371631dbd0" />
+
+<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 42 40 PM" src="https://github.com/user-attachments/assets/d0d391b7-0097-489e-b8d7-e3125fe56ad6" />
+
+<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 44 47 PM" src="https://github.com/user-attachments/assets/3fec1dea-1de6-4028-9ada-5ba8e70a4682" />
 
 
 
