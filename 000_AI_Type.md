@@ -1,61 +1,61 @@
 
-<img width="500" height="250" alt="Screenshot 2025-09-27 at 4 39 52 PM" src="https://github.com/user-attachments/assets/12db1ee6-2c7e-4552-a7dc-57222efa55bd" />
+<img width="450" height="200" alt="Screenshot 2025-09-27 at 4 39 52 PM" src="https://github.com/user-attachments/assets/12db1ee6-2c7e-4552-a7dc-57222efa55bd" />
 
 If you compare the traditional program or coding then in that we was give your input and equation then it was giving output
 
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 5 35 56 PM" src="https://github.com/user-attachments/assets/83ba5126-9d3d-49bf-9882-9eb0c637854e" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 5 35 56 PM" src="https://github.com/user-attachments/assets/83ba5126-9d3d-49bf-9882-9eb0c637854e" />
 
 In Machine Learning, we are giving input and output then it will predict equation mean it is observed pattern which pattern is building
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 6 03 13 PM" src="https://github.com/user-attachments/assets/997f45da-01f9-41cc-9966-b8560b246554" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 6 03 13 PM" src="https://github.com/user-attachments/assets/997f45da-01f9-41cc-9966-b8560b246554" />
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 6 14 29 PM" src="https://github.com/user-attachments/assets/3f176474-6ede-487f-a254-3cd3ad9010b4" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 6 14 29 PM" src="https://github.com/user-attachments/assets/3f176474-6ede-487f-a254-3cd3ad9010b4" />
 
 When Machine Learning training is completed then it will predict new equation and new output.
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 6 18 15 PM" src="https://github.com/user-attachments/assets/cbb9fe8f-bedf-486d-ab31-d3b254fc1851" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 6 18 15 PM" src="https://github.com/user-attachments/assets/cbb9fe8f-bedf-486d-ab31-d3b254fc1851" />
 
 So, ML is working good with structure data but it is working good with non structure data
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 6 24 40 PM" src="https://github.com/user-attachments/assets/b0bb0f74-132b-41d2-bd08-7656f3e22ba4" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 6 24 40 PM" src="https://github.com/user-attachments/assets/b0bb0f74-132b-41d2-bd08-7656f3e22ba4" />
 
 Now when are seen any cat then our brain detect all the diff fature like color, mouth, eye, ear. Here our brain work **Non Linear**
 Here, nothing is static like cat is small or big, some cat have small nose or big nose like 
 
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 6 29 28 PM" src="https://github.com/user-attachments/assets/961143bf-0aad-4089-8475-6f4b06db3e3e" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 6 29 28 PM" src="https://github.com/user-attachments/assets/961143bf-0aad-4089-8475-6f4b06db3e3e" />
 
 
 # Explain Nural Network Work
 
 Suppose when we sea Koala first time then we have created by team. The team is never seen Koala then we need to train to team.
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 7 49 16 PM" src="https://github.com/user-attachments/assets/107ba415-c0b9-43e8-9032-8e40fcc8e716" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 7 49 16 PM" src="https://github.com/user-attachments/assets/107ba415-c0b9-43e8-9032-8e40fcc8e716" />
 
 Now, we gave image then they will tell this is Koala or not. So in team, we have give each person for diff work for example 
 
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 7 59 40 PM" src="https://github.com/user-attachments/assets/f651091f-0521-43f7-bdae-a9c756fe4f53" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 7 59 40 PM" src="https://github.com/user-attachments/assets/f651091f-0521-43f7-bdae-a9c756fe4f53" />
 
 Here one person is deteching eye, one person detecting nose, one person detecting and some deteching another parts after all persion give decision like below
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 24 23 PM" src="https://github.com/user-attachments/assets/4296e1d4-880a-4305-acee-83573b490e30" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 8 24 23 PM" src="https://github.com/user-attachments/assets/4296e1d4-880a-4305-acee-83573b490e30" />
 
 Here 0 mean this is not Koala's eye and 0.5 mean this is 50-50 may be Koala's eye or not and 1 mean this is Koala's eye. Every one expert of one part. Once all member are trained then suppose we are given Lion image.
 
  
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 37 16 PM" src="https://github.com/user-attachments/assets/e9bbad73-792f-4a34-930b-b86b94fb349d" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 8 37 16 PM" src="https://github.com/user-attachments/assets/e9bbad73-792f-4a34-930b-b86b94fb349d" />
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 40 59 PM" src="https://github.com/user-attachments/assets/320f108c-3cb2-4077-813c-c4371631dbd0" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 8 40 59 PM" src="https://github.com/user-attachments/assets/320f108c-3cb2-4077-813c-c4371631dbd0" />
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 42 40 PM" src="https://github.com/user-attachments/assets/d0d391b7-0097-489e-b8d7-e3125fe56ad6" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 8 42 40 PM" src="https://github.com/user-attachments/assets/d0d391b7-0097-489e-b8d7-e3125fe56ad6" />
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 44 47 PM" src="https://github.com/user-attachments/assets/3fec1dea-1de6-4028-9ada-5ba8e70a4682" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 8 44 47 PM" src="https://github.com/user-attachments/assets/3fec1dea-1de6-4028-9ada-5ba8e70a4682" />
 
 Now, for final decision we can use formula like below
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 8 48 00 PM" src="https://github.com/user-attachments/assets/67dff1a2-7b69-4ab7-bebf-a7604acc8047" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 8 48 00 PM" src="https://github.com/user-attachments/assets/67dff1a2-7b69-4ab7-bebf-a7604acc8047" />
 
 Suppose, we added conditon 
 
@@ -65,9 +65,9 @@ Suppose, we added conditon
          it is not Koala
 
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 9 03 34 PM" src="https://github.com/user-attachments/assets/7244e6a3-5e8c-411f-9d41-c4201f137fc3" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 9 03 34 PM" src="https://github.com/user-attachments/assets/7244e6a3-5e8c-411f-9d41-c4201f137fc3" />
 
 
-<img width="500" height="250" alt="Screenshot 2025-09-28 at 9 06 09 PM" src="https://github.com/user-attachments/assets/16eaf2de-562f-4789-b95a-fea4deb02b0b" />
+<img width="450" height="200" alt="Screenshot 2025-09-28 at 9 06 09 PM" src="https://github.com/user-attachments/assets/16eaf2de-562f-4789-b95a-fea4deb02b0b" />
 
 
