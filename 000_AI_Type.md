@@ -33,6 +33,11 @@ Suppose when we sea Koala first time then we have created by team. The team is n
 
 <img width="659" height="348" alt="Screenshot 2025-09-28 at 7 49 16 PM" src="https://github.com/user-attachments/assets/107ba415-c0b9-43e8-9032-8e40fcc8e716" />
 
+Now, we gave image then they will tell this is Koala or not. So in team, we have give each person for diff work for example 
+
+
+<img width="956" height="477" alt="Screenshot 2025-09-28 at 7 59 40 PM" src="https://github.com/user-attachments/assets/f651091f-0521-43f7-bdae-a9c756fe4f53" />
+
 
 
 
