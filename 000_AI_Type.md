@@ -114,7 +114,9 @@ Now you can say this is look like google map. If it is train Neural Network. Sup
 <img width="450" height="200" alt="Screenshot 2025-11-16 at 1 23 39 PM" src="https://github.com/user-attachments/assets/80973e61-e321-4b91-aafe-acd1aba6a020" />
 
 
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 1 26 05 PM" src="https://github.com/user-attachments/assets/97df0ed3-79dc-4ccb-bab9-5dac62c46ce7" />
 
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 1 26 59 PM" src="https://github.com/user-attachments/assets/59e5deb7-7897-4826-98bc-9f28cc209dde" />
 
 
 
