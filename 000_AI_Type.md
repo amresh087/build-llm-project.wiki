@@ -92,4 +92,7 @@ Then Sergey goes to the classroom and gives the response to the group (Nidhi and
 <img width="450" height="200" alt="Screenshot 2025-11-16 at 11 33 23 AM" src="https://github.com/user-attachments/assets/9e5701ea-6a59-42df-900c-40f041a91d51" />
 
 
+**In Artificial Neural Network**, There are some input layer, hidden layer, output layer. Here you can have any number of Neural and any number of Hidden layer
+
+
 
