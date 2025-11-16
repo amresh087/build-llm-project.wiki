@@ -73,3 +73,16 @@ Suppose, we added conditon
 <img width="450" height="200" alt="Screenshot 2025-09-28 at 9 06 09 PM" src="https://github.com/user-attachments/assets/16eaf2de-562f-4789-b95a-fea4deb02b0b" />
 
 Here, every indivisul is consider one Neural So all Neural are combind together become Neural Network
+
+
+So, each indivisul Neural is working on subtask then they pass result to next group according to diagram Nidhi, Serena. The next group or layer is called Hidden layer.
+
+
+Now, Next question how do you train Neural Network and how do you detect feature. Now, just imagine below group is not trained we are putting in classroom then we are supply image to them in class room
+
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 11 11 40 AM" src="https://github.com/user-attachments/assets/1bff664d-bc21-4f1b-9518-609a4f5919ce" />
+
+
+Intially they will gess random gess then finally sergay is tell him this is Koala or not. Now sergay is pass info to superwisor becuase superwisor is know correct answer. Now Sergay is saying to superwisor, Hey Sir this not look Koala then superwisor say no this is Koala. Then sergay is going in the class room he is give response to group(Nidhi, Serena). Then Nidhi and Serena are going inform to each Neueal this is Koala. 
+
+
