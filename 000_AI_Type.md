@@ -146,5 +146,9 @@ Like you are create a soup by put some ingradint then checking then again puttin
 
 This most importence Neural Network. It is using every lasted Gen AI or Agentic AI model Like Chart GPT. GPT is short cut it full name is **Genrative Pre-trained Transformers**
 
-<img width="1150" height="650" alt="Screenshot 2025-11-16 at 2 00 07 PM" src="https://github.com/user-attachments/assets/35450a88-13d5-4970-80e6-9cae1bc0e200" />
+<img width="850" height="550" alt="Screenshot 2025-11-16 at 2 00 07 PM" src="https://github.com/user-attachments/assets/35450a88-13d5-4970-80e6-9cae1bc0e200" />
+
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 2 07 26 PM" src="https://github.com/user-attachments/assets/84549242-f9ef-4778-81c9-448c8b7e8388" />
+
+
 
