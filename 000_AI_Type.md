@@ -135,3 +135,11 @@ Now you can say this is look like google map. If it is train Neural Network. Sup
 <img width="450" height="200" alt="Screenshot 2025-11-16 at 1 34 43 PM" src="https://github.com/user-attachments/assets/3af59b8c-9bc4-4f4f-b217-539f2af8adcf" />
 
 
+## Recurrent Neural Network
+
+Like you are create a soup by put some ingradint then checking then again putting ingradint
+
+
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 1 43 56 PM" src="https://github.com/user-attachments/assets/d8c10059-d039-42df-b814-d0536fa754bc" />
+
+
