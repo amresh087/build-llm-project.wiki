@@ -89,3 +89,7 @@ Initially, they will guess randomly, and finally Sergey will tell them whether i
 Then Sergey goes to the classroom and gives the response to the group (Nidhi and Serena). After that, Nidhi and Serena inform each neural unit that this is a Koala. Next time, they will be more careful, and they will use this experience. Similarly, when you give more images—like 1 lakh images—the model gets trained, and the results become accurate.
 
 
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 11 33 23 AM" src="https://github.com/user-attachments/assets/9e5701ea-6a59-42df-900c-40f041a91d51" />
+
+
+
