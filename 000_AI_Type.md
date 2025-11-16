@@ -111,6 +111,7 @@ Now you can say this is look like google map. If it is train Neural Network. Sup
 ## Now, we need to decide where we need to use ML(Machine Learning) or DL(Deep Learning) 
 
 
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 1 23 39 PM" src="https://github.com/user-attachments/assets/80973e61-e321-4b91-aafe-acd1aba6a020" />
 
 
 
