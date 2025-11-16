@@ -125,12 +125,10 @@ Now you can say this is look like google map. If it is train Neural Network. Sup
 # Diff Type of Neural Network
 
 
-<img width="750" height="310" alt="Screenshot 2025-11-16 at 1 31 39 PM" src="https://github.com/user-attachments/assets/84ee9910-a52d-4327-bbbe-8e98726791a6" />
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 1 31 39 PM" src="https://github.com/user-attachments/assets/84ee9910-a52d-4327-bbbe-8e98726791a6" />
 
 
-<img width="750" height="310" alt="Screenshot 2025-11-16 at 1 33 18 PM" src="https://github.com/user-attachments/assets/9c1929cb-dc5f-4396-a4f3-44bcb327ddc7" />
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 1 33 18 PM" src="https://github.com/user-attachments/assets/9c1929cb-dc5f-4396-a4f3-44bcb327ddc7" />
 
 
-
-<img width="750" height="310" alt="Screenshot 2025-11-16 at 1 23 39 PM" src="https://github.com/user-attachments/assets/2d11c877-5af1-4a9c-9cf0-bec0d8f2a06a" />
-
+<img width="769" height="485" alt="Screenshot 2025-11-16 at 1 34 43 PM" src="https://github.com/user-attachments/assets/3af59b8c-9bc4-4f4f-b217-539f2af8adcf" />
