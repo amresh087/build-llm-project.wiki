@@ -95,4 +95,16 @@ Then Sergey goes to the classroom and gives the response to the group (Nidhi and
 **In Artificial Neural Network**, There are some input layer, hidden layer, output layer. Here you can have any number of Neural and any number of Hidden layer
 
 
+Now you can say this is look like google map. If it is train Neural Network. Suppose you want travell Banglore to Delhi then map will provide specific route same like in trained Neural Network
+
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 12 07 10 PM" src="https://github.com/user-attachments/assets/ba1d8225-7b27-48b3-92a0-ebfcd54d4d8a" />
+
+
+
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 12 08 56 PM" src="https://github.com/user-attachments/assets/4cff197a-fbb5-4501-80e9-56c978c7b463" />
+
+
+
+
+
 
