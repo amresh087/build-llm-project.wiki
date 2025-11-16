@@ -103,7 +103,7 @@ Now you can say this is look like google map. If it is train Neural Network. Sup
 
 <img width="450" height="200" alt="Screenshot 2025-11-16 at 12 08 56 PM" src="https://github.com/user-attachments/assets/4cff197a-fbb5-4501-80e9-56c978c7b463" />
 
-
+**Deep Learning**
 
 <img width="648" height="188" alt="Screenshot 2025-11-16 at 12 11 29 PM" src="https://github.com/user-attachments/assets/43e07475-3b9a-489f-bf3e-619507492376" />
 
