@@ -148,7 +148,7 @@ This most importence Neural Network. It is using every lasted Gen AI or Agentic 
 
 <img width="850" height="550" alt="Screenshot 2025-11-16 at 2 00 07 PM" src="https://github.com/user-attachments/assets/35450a88-13d5-4970-80e6-9cae1bc0e200" />
 
-<img width="850" height="200" alt="Screenshot 2025-11-16 at 2 07 26 PM" src="https://github.com/user-attachments/assets/84549242-f9ef-4778-81c9-448c8b7e8388" />
+<img width="850" height="300" alt="Screenshot 2025-11-16 at 2 07 26 PM" src="https://github.com/user-attachments/assets/84549242-f9ef-4778-81c9-448c8b7e8388" />
 
 
 
