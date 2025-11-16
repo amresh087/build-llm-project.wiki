@@ -146,5 +146,5 @@ Like you are create a soup by put some ingradint then checking then again puttin
 
 This most importence Neural Network. It is using every lasted AI model Like Chart GPT
 
-<img width="750" height="400" alt="Screenshot 2025-11-16 at 2 00 07 PM" src="https://github.com/user-attachments/assets/35450a88-13d5-4970-80e6-9cae1bc0e200" />
+<img width="1150" height="650" alt="Screenshot 2025-11-16 at 2 00 07 PM" src="https://github.com/user-attachments/assets/35450a88-13d5-4970-80e6-9cae1bc0e200" />
 
