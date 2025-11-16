@@ -140,6 +140,4 @@ Now you can say this is look like google map. If it is train Neural Network. Sup
 Like you are create a soup by put some ingradint then checking then again putting ingradint
 
 
-<img width="450" height="200" alt="Screenshot 2025-11-16 at 1 43 56 PM" src="https://github.com/user-attachments/assets/d8c10059-d039-42df-b814-d0536fa754bc" />
-
-
+<img width="450" height="200" alt="Screenshot 2025-11-16 at 1 44 55 PM" src="https://github.com/user-attachments/assets/0a568e1a-bc17-428a-ab19-2ccf23cb31b5" />
