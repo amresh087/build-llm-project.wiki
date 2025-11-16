@@ -83,6 +83,9 @@ Now, Next question how do you train Neural Network and how do you detect feature
 <img width="450" height="200" alt="Screenshot 2025-11-16 at 11 11 40 AM" src="https://github.com/user-attachments/assets/1bff664d-bc21-4f1b-9518-609a4f5919ce" />
 
 
-Intially they will gess random gess then finally sergay is tell him this is Koala or not. Now sergay is pass info to superwisor becuase superwisor is know correct answer. Now Sergay is saying to superwisor, Hey Sir this not look Koala then superwisor say no this is Koala. Then sergay is going in the class room he is give response to group(Nidhi, Serena). Then Nidhi and Serena are going inform to each Neueal this is Koala. 
+
+Initially, they will guess randomly, and finally Sergey will tell them whether it is a Koala or not. Now Sergey passes this information to the supervisor because the supervisor knows the correct answer. Sergey says to the supervisor, “Sir, this does not look like a Koala,” but the supervisor replies, “No, this is a Koala.”
+
+Then Sergey goes to the classroom and gives the response to the group (Nidhi and Serena). After that, Nidhi and Serena inform each neural unit that this is a Koala. Next time, they will be more careful, and they will use this experience. Similarly, when you give more images—like 1 lakh images—the model gets trained, and the results become accurate.
 
 
