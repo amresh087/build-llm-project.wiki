@@ -130,5 +130,8 @@ Now you can say this is look like google map. If it is train Neural Network. Sup
 
 <img width="450" height="200" alt="Screenshot 2025-11-16 at 1 33 18 PM" src="https://github.com/user-attachments/assets/9c1929cb-dc5f-4396-a4f3-44bcb327ddc7" />
 
+## Feed Forword Neural Network
 
 <img width="769" height="485" alt="Screenshot 2025-11-16 at 1 34 43 PM" src="https://github.com/user-attachments/assets/3af59b8c-9bc4-4f4f-b217-539f2af8adcf" />
+
+
