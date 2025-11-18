@@ -152,8 +152,17 @@ This most importence Neural Network. It is using every lasted Gen AI or Agentic 
 
 # Tooling for Deep Learning
 
+There are two main framework 
+
+**PyTorch** by Meta it is most popular for beginner
+
+**TensorFlow** by google given more finetune
+
 <img width="450" height="200" alt="Screenshot 2025-11-18 at 1 12 26 PM" src="https://github.com/user-attachments/assets/38e646f6-e9b7-49b5-aaca-b34dec4d11f9" />
 
+Apart from framework we need most importence part GPUs
+
+<img width="450" height="200" alt="Screenshot 2025-11-18 at 1 31 21 PM" src="https://github.com/user-attachments/assets/7a166c8a-7c79-464e-9785-f1cf9cc16387" />
 
 
 
