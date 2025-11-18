@@ -13,15 +13,21 @@ Genrative AI is producessing new content like ChartGPT, Gemini, etc. We can also
 
 # Large Language Model(LLM)
 
-Let us explain simple way for LLM
 
+Let us explain LLMs in a simple way.
 
-Suppose there is a parret called Buddy. It having good mimicking ability and sharp memory. Buddy is lesten all the conversion on home and buddy can mimicking them very accuratlly. Now he hear feeling hungury I would like some biriyani. In this time the probablity of word high like biriyani, food, cheeries compare to Bycyle, book. Buddy does not understand meaning of biriyani or food or cherees the way human do.
+Suppose there is a parrot called Buddy. It has a good mimicking ability and a sharp memory. Buddy listens to all the conversations at home, and it can mimic them very accurately.
 
-The Buddy is doing by using past conversion he was listen or statigical statges or randomness to predict the next word. Now we can say Buddy is Stochastic parrot. 
+Now, if Buddy hears someone say “I am feeling hungry, I would like some biryani.”, the probability of the next words being biryani, food, cherries is much higher compared to words like bicycle or book.
 
-Stochastic mean a system characterzied by randomness or probability.
+Buddy does not understand the meaning of biryani, food, or cherries the way humans do.
 
-LLM is also like Stochastic
+What Buddy is doing is simply using the past conversations it has heard, along with statistical patterns and randomness, to predict the next word.
+
+Therefore, we can say Buddy is a stochastic parrot.
+
+Stochastic means a system that is characterized by randomness or probability.
+
+Similarly, an LLM is also a stochastic system.
 
 
