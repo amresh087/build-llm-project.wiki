@@ -164,5 +164,7 @@ Apart from framework we need most importence part GPUs
 
 <img width="450" height="200" alt="Screenshot 2025-11-18 at 1 31 21 PM" src="https://github.com/user-attachments/assets/7a166c8a-7c79-464e-9785-f1cf9cc16387" />
 
+Becuase in Deep learning to much amount of data like 10 million data we can not train by using CPU. So, we need GPUs either in local or we can take as Rented
+
 
 
