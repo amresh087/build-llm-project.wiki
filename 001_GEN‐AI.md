@@ -13,4 +13,15 @@ Genrative AI is producessing new content like ChartGPT, Gemini, etc. We can also
 
 # Large Language Model(LLM)
 
+Let us explain simple way for LLM
+
+
+Suppose there is a parret called Buddy. It having good mimicking ability and sharp memory. Buddy is lesten all the conversion on home and buddy can mimicking them very accuratlly. Now he hear feeling hungury I would like some biriyani. In this time the probablity of word high like biriyani, food, cheeries compare to Bycyle, book. Buddy does not understand meaning of biriyani or food or cherees the way human do.
+
+The Buddy is doing by using past conversion he was listen or statigical statges or randomness to predict the next word. Now we can say Buddy is Stochastic parrot. 
+
+Stochastic mean a system characterzied by randomness or probability.
+
+LLM is also like Stochastic
+
 
