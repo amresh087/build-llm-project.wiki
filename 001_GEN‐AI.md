@@ -37,8 +37,6 @@ RLHF is help to reduced toxice so that LLM can re-tune
 
 # What is AI Agent and Agentic AI
 
-
-
-<img width="450" height="200" alt="Screenshot 2025-11-19 at 2 10 11 PM" src="https://github.com/user-attachments/assets/a49d9968-fb21-4021-973b-02206a140a5c" />
+<img width="750" height="300" alt="Screenshot 2025-11-19 at 2 10 11 PM" src="https://github.com/user-attachments/assets/a49d9968-fb21-4021-973b-02206a140a5c" />
 
 
