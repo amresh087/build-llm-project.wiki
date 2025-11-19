@@ -35,6 +35,9 @@ Similarly, an LLM is also a stochastic system.
 RLHF is help to reduced toxice so that LLM can re-tune 
 
 
+# What is AI Agent and Agentic AI
+
+
 
 
 
