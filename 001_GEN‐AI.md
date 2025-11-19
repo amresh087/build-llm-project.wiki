@@ -47,4 +47,10 @@ RLHF is help to reduced toxice so that LLM can re-tune
 
 <img width="450" height="200" alt="Screenshot 2025-11-19 at 2 19 56 PM" src="https://github.com/user-attachments/assets/e4f742bb-96c0-46a2-a740-e28ed9f3d48c" />
 
+<img width="450" height="200" alt="Screenshot 2025-11-19 at 2 21 16 PM" src="https://github.com/user-attachments/assets/9ae8f430-b75b-40ea-b857-e3984c5c31da" />
+
+
+<img width="450" height="200" alt="Screenshot 2025-11-19 at 2 22 08 PM" src="https://github.com/user-attachments/assets/9a9febf2-3c48-47e8-836b-a44f65ef1042" />
+
+
 
