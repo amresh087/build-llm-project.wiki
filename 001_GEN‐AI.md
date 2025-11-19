@@ -30,7 +30,7 @@ Stochastic means a system that is characterized by randomness or probability.
 
 Similarly, an LLM is also a stochastic system.
 
-LLM also using a approch called ### Reinforcement Learning with Human Feedback
+### LLM also using a approch called Reinforcement Learning with Human Feedback
 
 
 
