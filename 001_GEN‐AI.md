@@ -32,6 +32,8 @@ Similarly, an LLM is also a stochastic system.
 
 ### LLM also using a approch called Reinforcement Learning with Human Feedback
 
+RLHF is help to reduced toxice so that LLM can re-tune 
+
 
 
 
