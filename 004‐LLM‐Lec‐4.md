@@ -266,6 +266,6 @@ LSTM handles this easily.
 
 
 
-# How does GPT-3 really work
+
 
 
