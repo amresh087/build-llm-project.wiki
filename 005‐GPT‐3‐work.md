@@ -127,10 +127,13 @@ Main idea is unsuperwised learning mean Labeled data is scarce(not easly availab
       specific task. 
 
 
-When published Research Paper-2 then taken diagram from paper-1 removed encoder 
+When published Research Paper-2 then taken diagram from paper-1 removed encoder.
+
+       Let us suppose we have a sentence, we are using that sentance in training data and next word prediction data mean testing data. 
+       Everything self contains do not need to provide Label
 
 ### [OpenAi blog for Improving language understanding with unsupervised learning](https://openai.com/index/language-unsupervised/)
 
-In this 
+
 
 </details>
