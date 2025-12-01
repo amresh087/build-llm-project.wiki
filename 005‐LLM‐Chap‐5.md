@@ -8,7 +8,7 @@
 
 
 
-# Research Paper 2
+# [Research Paper 2](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
 
 ## GPT Transformer Architecture Research Paper come after above paper
 
@@ -19,7 +19,7 @@ In this paper introduce concept called **Genrative Pre-Training**
 Main idea is unsuperwised learning mean Labeled data is scarce(not easly available)
 
 
-https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
+
 
 
       Although large unlabeled text corpora are abundant,
