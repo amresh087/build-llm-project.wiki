@@ -171,6 +171,11 @@ Now, we are using GPT 4
 
 
 <details>
-<summary>Zero Shot vs One shot</summary>
+<summary>Zero Shot vs Few shot</summary>
+
+<img width="663" height="308" alt="Screenshot 2025-12-01 at 10 12 03 PM" src="https://github.com/user-attachments/assets/e19f61e2-051f-4ebd-93ca-a26c2d5493bb" />
+
+<img width="663" height="308" alt="Screenshot 2025-12-01 at 10 14 15 PM" src="https://github.com/user-attachments/assets/4e1d57da-40b8-4776-ac3d-81fa89e902d8" />
+
 
 </details>
