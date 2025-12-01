@@ -1,3 +1,14 @@
+<details>
+  <summary>What is Labeled Data?</summary>
+
+Labeled data is data that has input + correct output.  
+Example:  
+Text: "This stock is rising"  
+Label: "Positive Sentiment"
+</details>
+
+
+
 ## Example for Labeled data
 
      Raw text=Regular text without any labeling information
