@@ -19,3 +19,6 @@ In the first research paper one of the main draw back is it is needed **Labeled 
 
 ## Example for Labeled data
 
+     Raw text=Regular text without any labeling information
+     hgjyj
+
