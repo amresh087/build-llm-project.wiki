@@ -2,6 +2,12 @@
 
 ## Orginal Transformer Architecture Research Paper
 
-https://arxiv.org/pdf/1706.03762
+         In this architecture, encoder and decoder both present
 
-## GPT 
+         https://arxiv.org/pdf/1706.03762
+
+## GPT Transformer Architecture Research Paper come after above paper
+
+         In this architecture, only decoder present
+
+         https://arxiv.org/pdf/1706.03762
