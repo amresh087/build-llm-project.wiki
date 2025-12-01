@@ -240,7 +240,7 @@ Compare to GPT ,BERT is very good in Sentiment Analysis becuase it is used Bi-di
 
 <img width="772" height="432" alt="Screenshot 2025-11-22 at 8 44 29 AM" src="https://github.com/user-attachments/assets/1a2db211-8b81-41fb-850c-de15affaec0b" />
 
-What is LSTM?
+# What is LSTM?
 
 LSTM is a special type of Recurrent Neural Network (RNN) that can remember important information for a long time and forget unimportant information.
 
