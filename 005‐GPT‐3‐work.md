@@ -130,6 +130,6 @@ When published Research Paper-2 then taken diagram from paper-1 removed encoder 
 
 ### [OpenAi blog for Improving language understanding with unsupervised learning](https://openai.com/index/language-unsupervised/)
 
-
+Our approach is a combination of two existing ideas: [transformers⁠(opens in a new window)](https://arxiv.org/abs/1706.03762) and [unsupervised pre-training⁠(opens in a new window)](https://arxiv.org/abs/1511.01432).
 
 </details>
