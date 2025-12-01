@@ -27,6 +27,7 @@ In the first research paper one of the main draw back is it is needed **Labeled 
 
 There are two type fine-tuning.
 
-1. Instruction fine-tuning 
-2. Fine-tuning for classification task
+**1. Instruction fine-tuning :**  Labeled dataset consists of instraction like answer pairs. For example text translation, airline customer support.
+
+**2. Fine-tuning for classification task:**. Labeled dataset consists of text & associated labeles. For example email-spam
 
