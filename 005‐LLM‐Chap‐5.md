@@ -93,7 +93,6 @@ There are two type fine-tuning.
          In this architecture, encoder and decoder both present and this paper is published in 2017
 
 
-
 # [Research Paper 2](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
 
 ## GPT Transformer Architecture Research Paper come after above paper
@@ -105,7 +104,6 @@ In this paper introduce concept called **Genrative Pre-Training and UN-Labled**
 Main idea is unsuperwised learning mean Labeled data is scarce(not easly available)
 
 
-
       Although large unlabeled text corpora are abundant,
       labeled data for learning these specific tasks is scarce, making it challenging for
       discriminatively trained models to perform adequately. We demonstrate that large
@@ -115,7 +113,6 @@ Main idea is unsuperwised learning mean Labeled data is scarce(not easly availab
 
 
 When published Research Paper-2 then taken diagram from paper-1 removed encoder 
-
 
 ### [OpenAi blog for Improving language understanding with unsupervised learning](https://openai.com/index/language-unsupervised/)
 
