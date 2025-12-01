@@ -183,5 +183,19 @@ Now, we are using GPT 4
 
 <img width="663" height="350" alt="Screenshot 2025-12-01 at 10 27 17 PM" src="https://github.com/user-attachments/assets/29abff7e-f95c-49f0-91a5-8b1d795824e1" />
 
+GPT4 is few shot learner as well as one shot learner
+
+<img width="663" height="350" alt="Screenshot 2025-12-01 at 10 32 30 PM" src="https://github.com/user-attachments/assets/33d738ca-9ccb-447d-b661-f8ee3d617a86" />
+
+<img width="663" height="350" alt="Screenshot 2025-12-01 at 10 37 36 PM" src="https://github.com/user-attachments/assets/c5c00c8f-0e62-4d61-8137-591519890078" />
+
+
+<img width="663" height="350" alt="Screenshot 2025-12-01 at 10 47 05 PM" src="https://github.com/user-attachments/assets/052b72f5-328b-4137-80c5-53f86ba1871d" />
+
+<img width="663" height="350" alt="Screenshot 2025-12-01 at 10 50 19 PM" src="https://github.com/user-attachments/assets/d87be39d-4445-472d-ae20-1481c415d8b1" />
+
+<img width="663" height="350" alt="Screenshot 2025-12-01 at 10 53 50 PM" src="https://github.com/user-attachments/assets/0ac733a3-cc9b-49fb-b6d8-cb5e379345f6" />
+
+
 
 </details>
