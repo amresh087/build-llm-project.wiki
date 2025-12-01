@@ -194,9 +194,15 @@ GPT4 is few shot learner as well as one shot learner
 
 <img width="663" height="350" alt="Screenshot 2025-12-01 at 10 50 19 PM" src="https://github.com/user-attachments/assets/d87be39d-4445-472d-ae20-1481c415d8b1" />
 
+
+
+</details>
+
+<details>
+<summary>GPT Architecture </summary>
+
 <img width="663" height="350" alt="Screenshot 2025-12-01 at 10 53 50 PM" src="https://github.com/user-attachments/assets/0ac733a3-cc9b-49fb-b6d8-cb5e379345f6" />
 
 
 <img width="663" height="350" alt="Screenshot 2025-12-01 at 10 56 07 PM" src="https://github.com/user-attachments/assets/cfdff853-de62-431c-b4c5-b6778237bcd5" />
-
 </details>
