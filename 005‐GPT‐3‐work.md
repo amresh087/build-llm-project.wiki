@@ -114,7 +114,7 @@ There are two type fine-tuning.
 
          In this architecture, only decoder present and this paper is published in 2018
        
-In this paper introduce concept called **Genrative Pre-Training** Main idea is unsuperwised learning mean Labeled data is scarce(not easly available). What is done here is that the text which is not used labeled so let us say you have a sentence, you used that sentance in training data and next word prediction which is in the sentence itself as the testing. So everything self content and you do'nt need to provide not need to provide Label.
+In this paper introduce concept called **Genrative Pre-Training** Main idea is unsuperwised learning mean Labeled data is scarce(not easly available). What is done here is that the text which is not used labeled so let us say you have a sentence, you used that sentance in training data and next word prediction which is in the sentence itself as the testing. So everything self content and you do'nt need to provide Label.
 
 
 
