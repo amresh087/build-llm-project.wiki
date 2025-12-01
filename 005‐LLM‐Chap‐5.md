@@ -14,4 +14,8 @@ https://arxiv.org/pdf/1706.03762
 https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
 
 
-In the first research paper one of the main draw back is it is needed **Labeled data** mean 
+In the first research paper one of the main draw back is it is needed **Labeled data** 
+
+
+## Example for Labeled data
+
