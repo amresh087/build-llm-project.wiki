@@ -1,12 +1,12 @@
 # How does GPT-3 really work
 
-# Research Paper 1
+# [Research Paper 1](https://arxiv.org/pdf/1706.03762)
 
 ## Orginal Transformer Architecture Research Paper
 
          In this architecture, encoder and decoder both present and this paper is published in 2017
 
-https://arxiv.org/pdf/1706.03762
+
 
 # Research Paper 2
 
