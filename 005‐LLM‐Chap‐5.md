@@ -1,43 +1,3 @@
-# How does GPT-3 really work
-
-# [Research Paper 1](https://arxiv.org/pdf/1706.03762)
-
-## Orginal Transformer Architecture Research Paper
-
-         In this architecture, encoder and decoder both present and this paper is published in 2017
-
-
-
-# [Research Paper 2](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
-
-## GPT Transformer Architecture Research Paper come after above paper
-
-         In this architecture, only decoder present and this paper is published in 2018
-       
-In this paper introduce concept called **Genrative Pre-Training and UN-Labled**
-
-Main idea is unsuperwised learning mean Labeled data is scarce(not easly available)
-
-
-
-      Although large unlabeled text corpora are abundant,
-      labeled data for learning these specific tasks is scarce, making it challenging for
-      discriminatively trained models to perform adequately. We demonstrate that large
-      gains on these tasks can be realized by generative pre-training of a language model
-      on a diverse corpus of unlabeled text, followed by discriminative fine-tuning on each
-      specific task. 
-
-
-When published Research Paper-2 then taken diagram from paper-1 removed encoder and say that 
-
-We know pre-training, 
-
-
-In the first research paper one of the main draw back is it is needed **Labeled data** but in second research paper, we can perform on Un-Labled data
-
-### [OpenAi blog for Improving language understanding with unsupervised learning](https://openai.com/index/language-unsupervised/)
-
-
 ## Example for Labeled data
 
      Raw text=Regular text without any labeling information
@@ -122,3 +82,43 @@ There are two type fine-tuning.
 ✔ Teaches LLMs the correct behavior
 ✔ Improves accuracy
 ✔ Helps in fine-tuning to a specific domain (finance, medical, law, etc.)
+
+
+# How does GPT-3 really work
+
+# [Research Paper 1](https://arxiv.org/pdf/1706.03762)
+
+## Orginal Transformer Architecture Research Paper
+
+         In this architecture, encoder and decoder both present and this paper is published in 2017
+
+
+
+# [Research Paper 2](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
+
+## GPT Transformer Architecture Research Paper come after above paper
+
+         In this architecture, only decoder present and this paper is published in 2018
+       
+In this paper introduce concept called **Genrative Pre-Training and UN-Labled**
+
+Main idea is unsuperwised learning mean Labeled data is scarce(not easly available)
+
+
+
+      Although large unlabeled text corpora are abundant,
+      labeled data for learning these specific tasks is scarce, making it challenging for
+      discriminatively trained models to perform adequately. We demonstrate that large
+      gains on these tasks can be realized by generative pre-training of a language model
+      on a diverse corpus of unlabeled text, followed by discriminative fine-tuning on each
+      specific task. 
+
+
+When published Research Paper-2 then taken diagram from paper-1 removed encoder 
+
+
+### [OpenAi blog for Improving language understanding with unsupervised learning](https://openai.com/index/language-unsupervised/)
+
+In this 
+
+
