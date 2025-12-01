@@ -23,5 +23,5 @@ In the first research paper one of the main draw back is it is needed **Labeled 
 
      First training stage of LLM is also called Pre-training
 
-    After obtaining the pre-trained LLM, we can futher train on the Labeled data(fine-tuning)
+     After obtaining the pre-trained LLM, we can futher train on the Labeled data(fine-tuning)
 
