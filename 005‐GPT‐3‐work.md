@@ -149,5 +149,7 @@ So, Here we can see I have just shown a diagram
 
 <img width="866" height="297" alt="Screenshot 2025-12-01 at 8 39 39 PM" src="https://github.com/user-attachments/assets/af8dfab7-5a10-4da5-9db8-1af346af7db1" />
 
+Here, we can see they released four things gpt2 small, gpt2 mediuam, gpt2 large and gpt2 extra large.
 
+This was first time when a paper was published in which large langage model was so large in fact 1 billion parameters were used to gpt2 extra large and it led to very very good results. At that time OpenAI was already working more complex and more advance Gpt modeles. But when this paper was released in fact even this is very good number of citation(A citation means giving credit to the source of information you used)
 </details>
