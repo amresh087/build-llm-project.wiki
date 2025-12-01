@@ -14,7 +14,7 @@
 
          In this architecture, only decoder present and this paper is published in 2018
        
-In this paper introduce concept called **Genrative Pre-Training**
+In this paper introduce concept called **Genrative Pre-Training and UN-Labled**
 
 Main idea is unsuperwised learning mean Labeled data is scarce(not easly available)
 
@@ -28,7 +28,14 @@ Main idea is unsuperwised learning mean Labeled data is scarce(not easly availab
       specific task. 
 
 
+When published Research Paper-2 then taken diagram from paper-1 removed encoder and say that 
+
+We know pre-training, 
+
+
 In the first research paper one of the main draw back is it is needed **Labeled data** but in second research paper, we can perform on Un-Labled data
+
+[Improving language understanding with unsupervised learning](https://openai.com/index/language-unsupervised/)
 
 
 ## Example for Labeled data
