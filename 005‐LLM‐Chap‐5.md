@@ -2,13 +2,16 @@
 
 ## Orginal Transformer Architecture Research Paper
 
-         In this architecture, encoder and decoder both present
+         In this architecture, encoder and decoder both present and this paper is published in 2017
 
 https://arxiv.org/pdf/1706.03762
 
 
 ## GPT Transformer Architecture Research Paper come after above paper
 
-         In this architecture, only decoder present
+         In this architecture, only decoder present and this paper is published in 2018
 
 https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
+
+
+In the first research paper one of the main draw back is it is needed **Labeled data** mean 
