@@ -179,4 +179,9 @@ Now, we are using GPT 4
 
 <img width="663" height="350" alt="Screenshot 2025-12-01 at 10 17 57 PM" src="https://github.com/user-attachments/assets/bcf99ff7-c680-4933-abbc-3c5c4e21a4f1" />
 
+<img width="663" height="350" alt="Screenshot 2025-12-01 at 10 25 00 PM" src="https://github.com/user-attachments/assets/062678fa-9de4-42ae-ab1e-2644e2222370" />
+
+<img width="663" height="350" alt="Screenshot 2025-12-01 at 10 27 17 PM" src="https://github.com/user-attachments/assets/29abff7e-f95c-49f0-91a5-8b1d795824e1" />
+
+
 </details>
