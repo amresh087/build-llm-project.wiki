@@ -31,3 +31,66 @@ There are two type fine-tuning.
 
 **2. Fine-tuning for classification task:**. Labeled dataset consists of text & associated labeles. For example email-spam
 
+
+## Simple explained for Label Data
+
+     It’s the data that already has tags, answers, categories, or correct labels attached to it.
+     Models learn patterns from these correct labels.
+
+📌 **Example 1: Text Classification**
+
+Input text:
+“Reliance stock is going up because of strong quarterly results.”
+
+Label:
+“Positive Sentiment”
+
+This pair → (text, label) is labeled data.
+
+📌 **Example 2: Spam Detection**
+
+Email:
+“You won ₹1,00,000! Click to claim.”
+
+Label:
+“Spam”
+
+This helps the model learn how spam looks.
+
+📌 **Example 3: Chatbot Intent Detection**
+
+User message:
+“Book a flight from Delhi to Mumbai tomorrow.”
+
+Label:
+“Flight Booking Intent”
+
+📌 **Example 4: Question → Answer (for LLM fine-tuning)**
+
+This is especially useful for training LLMs.
+
+Question:
+“What is the capital of India?”
+Answer:
+“New Delhi”
+
+This question-answer pair is labeled data.
+
+
+📌 **Example 5: Stock Market LLM Example**
+
+If you want an LLM for trading:
+
+Input:
+“Bank Nifty showing bearish divergence on RSI.”
+Label:
+“Sell Signal”
+
+or
+
+Input:
+“NIFTY50 broke major resistance with high volume.”
+Label:
+“Buy Signal”
+
+Your LLM learns trading patterns from such examples.
