@@ -161,4 +161,16 @@ This was first time when a paper was published in which large langage model was 
 
 In 2020 came the real boss called **Language Models are Few-Shot Learners** which was Gpt-3. GPT3 have 175 billion parameter in this paper already mansion it.
 
+When people are using this then it is really giving good result. It can predict next word, it can do number of things like translation, sentiment analysis, answering questions, answering multiple type question, emotional recognaztion. This is huge model 175 billion parameters.
+
+In 2023, The people is not seen kind of language model of this size then two years after GPT3.5 which is become commercially viral everyone.
+
+Now, we are using GPT 4
+
+</details>
+
+
+<details>
+<summary>Zero Shot vs One shot</summary>
+
 </details>
