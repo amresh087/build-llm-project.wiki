@@ -35,7 +35,7 @@ We know pre-training,
 
 In the first research paper one of the main draw back is it is needed **Labeled data** but in second research paper, we can perform on Un-Labled data
 
-[Improving language understanding with unsupervised learning](https://openai.com/index/language-unsupervised/)
+### [OpenAi blog for Improving language understanding with unsupervised learning](https://openai.com/index/language-unsupervised/)
 
 
 ## Example for Labeled data
