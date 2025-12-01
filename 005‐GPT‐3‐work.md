@@ -126,9 +126,9 @@ In this paper introduce concept called **Genrative Pre-Training** Main idea is u
       specific task. 
 
 
-When published Research Paper-2 then taken diagram from paper-1 removed encoder and they said that to trained LLM need huge amount of data set predict the next word unsupervised learning manor. It could really imporve language 
+When published Research Paper-2 then taken diagram from paper-1 removed encoder and they said that if we trained LLM on huge amount of data set to just predict the next word in an unsupervised learning manner. It could really imporve language understanding and they called the training phase as genrative pre-training why genrative becuase we are genrative the next word. OpenAI is also release the blog about this **Improving language understanding with unsupervised learning**
 
-      ### [OpenAi blog for Improving language understanding with unsupervised learning](https://openai.com/index/language-unsupervised/)
+### [OpenAi blog for Improving language understanding with unsupervised learning](https://openai.com/index/language-unsupervised/)
 
 
 
