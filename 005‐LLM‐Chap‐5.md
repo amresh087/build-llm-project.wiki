@@ -4,7 +4,7 @@
 
          In this architecture, encoder and decoder both present
 
-         https://arxiv.org/pdf/1706.03762
+https://arxiv.org/pdf/1706.03762
 
 ## GPT Transformer Architecture Research Paper come after above paper
 
