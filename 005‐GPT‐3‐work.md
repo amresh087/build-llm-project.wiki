@@ -216,5 +216,6 @@ So that is resion called unsuperwised learnig becuase un-label. The next word is
 
 <img width="663" height="350" alt="Screenshot 2025-12-01 at 11 11 36 PM" src="https://github.com/user-attachments/assets/f2123d85-3698-4e34-8591-a8238e4f4f52" />
 
+<img width="663" height="350" alt="Screenshot 2025-12-01 at 11 13 31 PM" src="https://github.com/user-attachments/assets/c380fe79-5047-4e33-8bd4-a34f901d302f" />
 
 </details>
