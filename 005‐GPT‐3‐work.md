@@ -145,7 +145,7 @@ Our approach is a combination of two existing ideas: [transformers⁠](https://a
     they actually showed four type of genrative pre-trained networks they showed a smaller model, slightly larger model and largest 
     model which they used 1542 Millions mean 1 Billion parameters.
 
-    So, Here we can see I have just shown a diagram
+So, Here we can see I have just shown a diagram
 
 <img width="866" height="297" alt="Screenshot 2025-12-01 at 8 39 39 PM" src="https://github.com/user-attachments/assets/af8dfab7-5a10-4da5-9db8-1af346af7db1" />
 
