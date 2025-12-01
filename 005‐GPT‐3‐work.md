@@ -212,4 +212,9 @@ GPT4 is few shot learner as well as one shot learner
 
 <img width="663" height="350" alt="Screenshot 2025-12-01 at 11 06 16 PM" src="https://github.com/user-attachments/assets/c8e29f02-343a-4455-b234-2efcf8e11cd4" />
 
+So that is resion called unsuperwised learnig becuase un-label. The next word is label data
+
+<img width="663" height="350" alt="Screenshot 2025-12-01 at 11 11 36 PM" src="https://github.com/user-attachments/assets/f2123d85-3698-4e34-8591-a8238e4f4f52" />
+
+
 </details>
