@@ -11,4 +11,4 @@ https://arxiv.org/pdf/1706.03762
 
          In this architecture, only decoder present
 
-         https://arxiv.org/pdf/1706.03762
+https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
