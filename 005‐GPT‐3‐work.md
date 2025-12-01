@@ -221,4 +221,6 @@ So that is resion called unsuperwised learnig becuase un-label. The next word is
 <img width="663" height="350" alt="Screenshot 2025-12-01 at 11 18 09 PM" src="https://github.com/user-attachments/assets/226ab7f5-47b0-4d13-a78d-e84650eaf1bd" />
 
 
+<img width="663" height="350" alt="Screenshot 2025-12-01 at 11 20 43 PM" src="https://github.com/user-attachments/assets/87fb7ac8-6b2b-47fb-a6ba-a2b9ca50fc89" />
+
 </details>
