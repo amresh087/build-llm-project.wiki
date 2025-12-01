@@ -25,3 +25,8 @@ In the first research paper one of the main draw back is it is needed **Labeled 
 
      After obtaining the pre-trained LLM, we can futher train on the Labeled data(fine-tuning)
 
+There are two type fine-tuning.
+
+1. Instruction fine-tuning 
+2. Fine-tuning for classification task
+
