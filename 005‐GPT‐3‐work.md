@@ -133,3 +133,10 @@ When published Research Paper-2 then taken diagram from paper-1 removed encoder 
 Our approach is a combination of two existing ideas: [transformers⁠](https://arxiv.org/abs/1706.03762) and [unsupervised pre-training⁠](https://arxiv.org/abs/1511.01432).
 
 </details>
+
+
+<details>
+<summary>Research Paper 3</summary>
+# [Research Paper 3](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
+
+</details>
