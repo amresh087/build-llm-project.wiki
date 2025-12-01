@@ -140,4 +140,14 @@ Our approach is a combination of two existing ideas: [transformers⁠](https://a
 
 # [Research Paper 3](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
 
+    In 2019 Research Paper-3 published called **language models are unsupervised multitask learners**. What they basically did is they just
+    took more amount of data than was used in the earlier paper and they also used genrative pre-tarined network and you can see that 
+    they actually showed four type of genrative pre-trained networks they showed a smaller model, slightly larger model and largest 
+    model which they used 1542 Millions mean 1 Billion parameters.
+
+    So, Here we can see I have just shown a diagram
+
+<img width="866" height="297" alt="Screenshot 2025-12-01 at 8 39 39 PM" src="https://github.com/user-attachments/assets/af8dfab7-5a10-4da5-9db8-1af346af7db1" />
+
+
 </details>
