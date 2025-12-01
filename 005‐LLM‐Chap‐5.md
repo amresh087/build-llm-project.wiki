@@ -20,8 +20,6 @@ Main idea is unsuperwised learning mean Labeled data is scarce(not easly availab
 
 
 
-
-
       Although large unlabeled text corpora are abundant,
       labeled data for learning these specific tasks is scarce, making it challenging for
       discriminatively trained models to perform adequately. We demonstrate that large
@@ -30,9 +28,7 @@ Main idea is unsuperwised learning mean Labeled data is scarce(not easly availab
       specific task. 
 
 
-
-
-In the first research paper one of the main draw back is it is needed **Labeled data** 
+In the first research paper one of the main draw back is it is needed **Labeled data** but in second research paper, we can perform on Un-Labled data
 
 
 ## Example for Labeled data
