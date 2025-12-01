@@ -39,58 +39,65 @@ There are two type fine-tuning.
 
 📌 **Example 1: Text Classification**
 
-Input text:
-“Reliance stock is going up because of strong quarterly results.”
+        Input text:
+        “Reliance stock is going up because of strong quarterly results.”
 
-Label:
-“Positive Sentiment”
+        Label:
+        “Positive Sentiment”
 
-This pair → (text, label) is labeled data.
+        This pair → (text, label) is labeled data.
 
 📌 **Example 2: Spam Detection**
 
-Email:
-“You won ₹1,00,000! Click to claim.”
+      Email:
+      “You won ₹1,00,000! Click to claim.”
 
-Label:
-“Spam”
+      Label:
+     “Spam”
 
-This helps the model learn how spam looks.
+     This helps the model learn how spam looks.
 
 📌 **Example 3: Chatbot Intent Detection**
 
-User message:
-“Book a flight from Delhi to Mumbai tomorrow.”
+     User message:
+     “Book a flight from Delhi to Mumbai tomorrow.”
 
-Label:
-“Flight Booking Intent”
+     Label:
+     “Flight Booking Intent”
 
 📌 **Example 4: Question → Answer (for LLM fine-tuning)**
 
-This is especially useful for training LLMs.
+    This is especially useful for training LLMs.
 
-Question:
-“What is the capital of India?”
-Answer:
-“New Delhi”
+    Question:
+    “What is the capital of India?”
+    Answer:
+    “New Delhi”
 
-This question-answer pair is labeled data.
+    This question-answer pair is labeled data.
 
 
 📌 **Example 5: Stock Market LLM Example**
 
-If you want an LLM for trading:
+     If you want an LLM for trading:
 
-Input:
-“Bank Nifty showing bearish divergence on RSI.”
-Label:
-“Sell Signal”
+    Input:
+    “Bank Nifty showing bearish divergence on RSI.”
+    Label:
+    “Sell Signal”
 
-or
+     or
 
-Input:
-“NIFTY50 broke major resistance with high volume.”
-Label:
-“Buy Signal”
+     Input:
+     “NIFTY50 broke major resistance with high volume.”
+     Label:
+    “Buy Signal”
 
-Your LLM learns trading patterns from such examples.
+     Your LLM learns trading patterns from such examples.
+
+
+## Why is labeled data important?
+
+✔ Teaches LLMs the correct behavior
+✔ Improves accuracy
+✔ Helps in fine-tuning to a specific domain (finance, medical, law, etc.)
