@@ -5,10 +5,9 @@
 
 <img width="772" height="432" alt="Screenshot 2025-11-21 at 9 56 24 AM" src="https://github.com/user-attachments/assets/ff77a0c4-ba7b-4ed6-ba2a-43563f422e38" />
 
-## Transformer Research Paper
+# Transformer Research Paper
 
-https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
-
+https://arxiv.org/pdf/1706.03762
 
 <img width="772" height="432" alt="Screenshot 2025-11-21 at 9 58 15 AM" src="https://github.com/user-attachments/assets/236d9b18-9eb3-45cd-9eaf-a138e44f3cc0" />
 
