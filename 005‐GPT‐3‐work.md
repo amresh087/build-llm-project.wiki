@@ -1,15 +1,5 @@
 <details>
-  <summary>What is Labeled Data?</summary>
-
-Labeled data is data that has input + correct output.  
-Example:  
-Text: "This stock is rising"  
-Label: "Positive Sentiment"
-</details>
-
-
-
-## Example for Labeled data
+<summary>Example for Labeled data</summary>
 
      Raw text=Regular text without any labeling information
 
@@ -23,8 +13,11 @@ There are two type fine-tuning.
 
 **2. Fine-tuning for classification task:**. Labeled dataset consists of text & associated labeles. For example email-spam
 
+</details>
 
-## Simple explained for Label Data
+<details>
+<summary>Simple explained for Label Data</summary>
+
 
      It’s the data that already has tags, answers, categories, or correct labels attached to it.
      Models learn patterns from these correct labels.
@@ -93,6 +86,10 @@ There are two type fine-tuning.
 ✔ Teaches LLMs the correct behavior
 ✔ Improves accuracy
 ✔ Helps in fine-tuning to a specific domain (finance, medical, law, etc.)
+
+
+</details>
+
 
 
 # How does GPT-3 really work
