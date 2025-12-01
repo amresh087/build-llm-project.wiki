@@ -91,8 +91,9 @@ There are two type fine-tuning.
 </details>
 
 
+<details>
+<summary>Research Paper 1</summary>
 
-# How does GPT-3 really work
 
 # [Research Paper 1](https://arxiv.org/pdf/1706.03762)
 
@@ -100,6 +101,12 @@ There are two type fine-tuning.
 
          In this architecture, encoder and decoder both present and this paper is published in 2017
 
+
+</details>
+
+
+<details>
+<summary>Research Paper 2</summary>
 
 # [Research Paper 2](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
 
@@ -126,4 +133,4 @@ When published Research Paper-2 then taken diagram from paper-1 removed encoder
 
 In this 
 
-
+</details>
