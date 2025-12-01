@@ -137,6 +137,7 @@ Our approach is a combination of two existing ideas: [transformers⁠](https://a
 
 <details>
 <summary>Research Paper 3</summary>
-# [Research Paper 3](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)
+
+# [Research Paper 3](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
 
 </details>
