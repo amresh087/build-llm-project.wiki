@@ -11,8 +11,7 @@
 <summary>Stage 1 for LLM</summary>
 
 1. ### Data prepareation and sampling
-2. ### Attension mechanism
-3. ### LLM architecture
+
 
 <img width="575" height="423" alt="Screenshot 2025-12-02 at 2 15 17 PM" src="https://github.com/user-attachments/assets/f7e66a4b-8841-4420-b250-f9570c24f8ff" />
 
@@ -25,5 +24,6 @@ After learing tokenzation and vector embedding. Here we will also learn posotion
 After that we need to lean how to construct batches of the data
 <img width="857" height="404" alt="Screenshot 2025-12-02 at 2 36 08 PM" src="https://github.com/user-attachments/assets/e1ba19da-ba96-41f7-bcd7-b60dc38f918f" />
 
-
+2. ### Attension mechanism
+3. ### LLM architecture
 </details>
