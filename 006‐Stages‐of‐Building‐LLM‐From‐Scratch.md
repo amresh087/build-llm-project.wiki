@@ -19,18 +19,27 @@ we need to learing tokenzation
 
 <img width="550" height="350" alt="Screenshot 2025-12-02 at 1 56 16 PM" src="https://github.com/user-attachments/assets/b5c22872-a49a-432d-b16c-a063e4587475" />
 
-After  and vector embedding. Here we will also learn posotional encoding
+After that vector embedding. Here we will also learn posotional encoding
 
 <img width="550" height="350" alt="Screenshot 2025-12-02 at 1 59 24 PM" src="https://github.com/user-attachments/assets/1dbf6391-59a2-455a-82b7-8d67ce7700ac" />
 
 
 After that we need to lean how to construct batches of the data
+
 <img width="550" height="350" alt="Screenshot 2025-12-02 at 2 36 08 PM" src="https://github.com/user-attachments/assets/e1ba19da-ba96-41f7-bcd7-b60dc38f918f" />
 
 2. ### Attension mechanism
 
+Now, we need to learn Attension mechanism
+
+<img width="550" height="350" alt="Screenshot 2025-12-02 at 2 50 07 PM" src="https://github.com/user-attachments/assets/a0ae9ca4-061e-4440-99d4-5a5dc3d2e80e" />
 
 3. ### LLM architecture
 
+Now, we need to learn LLM architecture
 
+</details>
+
+<details>
+<summary>Stage 2 for LLM</summary>
 </details>
