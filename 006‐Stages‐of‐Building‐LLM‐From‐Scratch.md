@@ -8,7 +8,7 @@
 <img width="700" height="311" alt="Screenshot 2025-12-02 at 1 59 24 PM" src="https://github.com/user-attachments/assets/1dbf6391-59a2-455a-82b7-8d67ce7700ac" />
 
 <details>
-<summary>Stage-1</summary>
+<summary>Stage 1 for LLM</summary>
 
 ## Data prepareation and sampling
 
