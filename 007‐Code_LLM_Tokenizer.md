@@ -11,3 +11,6 @@
 How can best split test to obtained the list of the tokens. For this we can use Python regular expression.
 
 <img width="750" height="328" alt="Screenshot 2025-12-02 at 8 39 02 PM" src="https://github.com/user-attachments/assets/6da6afdc-01c7-4c65-81b8-703dcdd65e24" />
+
+
+<img width="750" height="328" alt="Screenshot 2025-12-02 at 9 32 15 PM" src="https://github.com/user-attachments/assets/3ca54d66-c7cf-4518-88f1-ea85a8944dc1" />
