@@ -6,3 +6,6 @@
 
 
 <img width="750" height="328" alt="Screenshot 2025-12-02 at 5 58 01 PM" src="https://github.com/user-attachments/assets/90c758ae-c810-49e9-b556-d94baddbc5cb" />
+
+
+How can best split test to obtained the list of the tokens. For this we can use Python regular expression.
