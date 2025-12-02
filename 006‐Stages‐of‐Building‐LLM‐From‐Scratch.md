@@ -42,4 +42,7 @@ Now, we need to learn LLM architecture
 
 <details>
 <summary>Stage 2 for LLM</summary>
+
+<img width="550" height="350" alt="Screenshot 2025-12-02 at 2 55 43 PM" src="https://github.com/user-attachments/assets/07753f6b-0a48-49b0-ae1f-b29400237e51" />
+
 </details>
