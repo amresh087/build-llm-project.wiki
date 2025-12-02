@@ -10,6 +10,11 @@
 <details>
 <summary>Stage 1 for LLM</summary>
 
-## Data prepareation and sampling
+1. ### Data prepareation and sampling
+2. ### Attension mechanism
+3. ### LLM architecture
+
+<img width="575" height="423" alt="Screenshot 2025-12-02 at 2 15 17 PM" src="https://github.com/user-attachments/assets/f7e66a4b-8841-4420-b250-f9570c24f8ff" />
+
 
 </details>
