@@ -58,4 +58,10 @@ By using Training Loop, Model evaluation and Load pretrained weights build found
 
 <details>
 <summary>Stage 3 for LLM</summary>
+
+### Fintuning
+
+1. classifer
+2. personal Assitant
+
 </details>
