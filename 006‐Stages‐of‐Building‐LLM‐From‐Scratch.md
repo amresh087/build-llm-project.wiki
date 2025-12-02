@@ -68,3 +68,4 @@ By using Training Loop, Model evaluation and Load pretrained weights build found
 
 <img width="750" height="189" alt="Screenshot 2025-12-02 at 4 53 24 PM" src="https://github.com/user-attachments/assets/2a5f97c6-b1e2-4571-905e-00c615fcea95" />
 
+<img width="671" height="272" alt="Screenshot 2025-12-02 at 4 54 28 PM" src="https://github.com/user-attachments/assets/330191ab-3478-4fa4-920c-c2b076630cce" />
