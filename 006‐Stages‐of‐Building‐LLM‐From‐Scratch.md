@@ -53,6 +53,9 @@ Now, we need to learn LLM architecture
 
 By using Training Loop, Model evaluation and Load pretrained weights build foundation model. So main goal in stage2 is Pre-training ans LLM on unlablled data.
 
+</details>
 
 
+<details>
+<summary>Stage 3 for LLM</summary>
 </details>
