@@ -2,3 +2,14 @@
 <img width="415" height="312" alt="Screenshot 2025-12-02 at 1 49 58 PM" src="https://github.com/user-attachments/assets/a9857d31-c4de-4d7e-affa-0091e8303071" />
 
 <img width="415" height="312" alt="Screenshot 2025-12-02 at 1 53 26 PM" src="https://github.com/user-attachments/assets/cc44793c-6680-43e9-b7e3-c8f02fc07d59" />
+
+<img width="534" height="298" alt="Screenshot 2025-12-02 at 1 56 16 PM" src="https://github.com/user-attachments/assets/b5c22872-a49a-432d-b16c-a063e4587475" />
+
+<img width="700" height="311" alt="Screenshot 2025-12-02 at 1 59 24 PM" src="https://github.com/user-attachments/assets/1dbf6391-59a2-455a-82b7-8d67ce7700ac" />
+
+<details>
+<summary>Stage-1</summary>
+
+## Data prepareation and sampling
+
+</details>
