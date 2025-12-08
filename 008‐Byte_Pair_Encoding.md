@@ -11,3 +11,16 @@ In work based tokenizer every is a token
 <img width="761" height="284" alt="Screenshot 2025-12-08 at 1 19 35 PM" src="https://github.com/user-attachments/assets/9a1db654-afdf-4358-befe-26cc5737a8e0" />
 
 ### Another Problem in work based tokenizer
+
+        Let say boy and boys two word in the vocabulary each word have diff token. The problem is that thease word are very similar but
+        while doing the tokenization similary is not capture. If you think about boys the root word is boy idealy both word are very
+        similar to each other but this tokenization they are created diff token that similarity is not capture.
+
+
+## Character Based Tokenizer
+
+     This is also very popular tokenizer. Here insted of every word have token we are consider every character.
+     In this case vocabulary size is very small.
+
+
+<img width="761" height="284" alt="Screenshot 2025-12-08 at 1 38 15 PM" src="https://github.com/user-attachments/assets/925e6ef2-c56b-4910-8708-cc6918bbec17" />
