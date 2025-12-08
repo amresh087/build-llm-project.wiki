@@ -3,7 +3,7 @@
 
 <img width="761" height="284" alt="Screenshot 2025-12-04 at 1 09 58 AM" src="https://github.com/user-attachments/assets/28fca884-f508-4649-b2db-7bf3bff6daa1" />
 
-## Word Based Tokenizer
+## Word Based Tokenizer Algo
 
 In work based tokenizer every is a token
 
@@ -17,7 +17,7 @@ In work based tokenizer every is a token
         similar to each other but this tokenization they are created diff token that similarity is not capture.
 
 
-## Character Based Tokenizer
+## Character Based Tokenizer Algo
 
      This is also very popular tokenizer. Here insted of every word have token we are consider every character.
      In this case vocabulary size is very small.
@@ -27,3 +27,10 @@ In work based tokenizer every is a token
 
 <img width="761" height="350" alt="Screenshot 2025-12-08 at 1 41 54 PM" src="https://github.com/user-attachments/assets/e8b3a229-1d11-4a6c-add6-558f3a7dce6a" />
 
+
+## Sub-Word Based Tokenizer Algo
+      
+       Byte Pair Encoding is using Sub-Word Based Tokenizer
+
+
+<img width="761" height="350" alt="Screenshot 2025-12-08 at 1 56 39 PM" src="https://github.com/user-attachments/assets/aeca3f61-a991-459b-914a-4c1309da6c0a" />
