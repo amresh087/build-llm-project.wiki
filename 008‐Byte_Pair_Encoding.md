@@ -34,3 +34,7 @@ In work based tokenizer every is a token
 
 
 <img width="761" height="350" alt="Screenshot 2025-12-08 at 1 56 39 PM" src="https://github.com/user-attachments/assets/aeca3f61-a991-459b-914a-4c1309da6c0a" />
+
+<img width="761" height="350" alt="Screenshot 2025-12-08 at 2 00 03 PM" src="https://github.com/user-attachments/assets/b75e201c-63f4-4fc9-ae6a-2f2bf59aae6b" />
+
+
