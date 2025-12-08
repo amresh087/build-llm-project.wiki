@@ -7,4 +7,4 @@
 
 In work based tokenizer every is a token
 
-<img width="761" height="284" alt="Screenshot 2025-12-08 at 1 17 09 PM" src="https://github.com/user-attachments/assets/35fc23bc-3f14-4e89-a9cc-603d1bcc17e2" />
+<img width="761" height="350" alt="Screenshot 2025-12-08 at 1 17 09 PM" src="https://github.com/user-attachments/assets/35fc23bc-3f14-4e89-a9cc-603d1bcc17e2" />
