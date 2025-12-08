@@ -23,4 +23,4 @@ In work based tokenizer every is a token
      In this case vocabulary size is very small.
 
 
-<img width="761" height="284" alt="Screenshot 2025-12-08 at 1 38 15 PM" src="https://github.com/user-attachments/assets/925e6ef2-c56b-4910-8708-cc6918bbec17" />
+<img width="761" height="350" alt="Screenshot 2025-12-08 at 1 38 15 PM" src="https://github.com/user-attachments/assets/925e6ef2-c56b-4910-8708-cc6918bbec17" />
