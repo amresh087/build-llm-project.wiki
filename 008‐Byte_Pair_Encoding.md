@@ -69,13 +69,13 @@ In work based tokenizer every is a token
 <details>
 <summary>Let us create a example</summary>
 
-  Here word how many time occure like old 7 times and older 3 etc.
+              Here word how many time occure like old 7 times and older 3 etc.
 
 <img width="761" height="230" alt="Screenshot 2025-12-12 at 12 42 16 PM" src="https://github.com/user-attachments/assets/3b98a91b-e7d1-4398-b53e-5fc74df8401f" />
 
 <img width="761" height="230" alt="Screenshot 2025-12-12 at 12 44 54 PM" src="https://github.com/user-attachments/assets/703540f2-58c9-41dc-bbc6-93c80fc05ceb" />
 
-     Now, we are going to spilt the word into indivisual charecter
+         Now, we are going to spilt the word into indivisual charecter
 
 <img width="446" height="280" alt="Screenshot 2025-12-12 at 12 47 16 PM" src="https://github.com/user-attachments/assets/86068d23-7c7b-4ce0-8596-f1ef5536c6af" />
 
