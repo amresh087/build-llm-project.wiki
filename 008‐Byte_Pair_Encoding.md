@@ -5,7 +5,8 @@
 
 <details>
 <summary>Word Based Tokenizer Algo</summary>
-## Word Based Tokenizer Algo
+
+ ## Word Based Tokenizer Algo
 
 In work based tokenizer every is a token
 
@@ -22,6 +23,9 @@ In work based tokenizer every is a token
 
 </details>
 
+<details>
+<summary>Character Based Tokenizer Algo</summary>
+
 
 ## Character Based Tokenizer Algo
 
@@ -32,7 +36,10 @@ In work based tokenizer every is a token
 <img width="761" height="350" alt="Screenshot 2025-12-08 at 1 38 15 PM" src="https://github.com/user-attachments/assets/925e6ef2-c56b-4910-8708-cc6918bbec17" />
 
 <img width="761" height="350" alt="Screenshot 2025-12-08 at 1 41 54 PM" src="https://github.com/user-attachments/assets/e8b3a229-1d11-4a6c-add6-558f3a7dce6a" />
+</details>
 
+<details>
+<summary>Sub-Word Based Tokenizer Algo</summary>
 
 ## Sub-Word Based Tokenizer Algo
       
@@ -43,6 +50,10 @@ In work based tokenizer every is a token
 
 <img width="761" height="350" alt="Screenshot 2025-12-08 at 2 04 51 PM" src="https://github.com/user-attachments/assets/b7a6de8c-0e7b-49a9-866d-39873e3653ad" />
 
+</details>
+
+<details>
+<summary>BPE Algo</summary>
 
 <img width="671" height="350" alt="Screenshot 2025-12-08 at 2 28 57 PM" src="https://github.com/user-attachments/assets/0b32d05a-e82d-4e52-a101-c6c03f23a5cd" />
 
@@ -53,10 +64,21 @@ In work based tokenizer every is a token
 <img width="761" height="233" alt="Screenshot 2025-12-12 at 12 02 39 PM" src="https://github.com/user-attachments/assets/31caff63-fe11-4f3e-b0fd-1964a94149e4" />
 
 <img width="761" height="233" alt="Screenshot 2025-12-12 at 12 04 29 PM" src="https://github.com/user-attachments/assets/6e442f7b-dd42-4406-a1f2-f6f1b436c094" />
-
+</details>
 
 <details>
 <summary>Let us create a example</summary>
+
+  Here word how many time occure like old 7 times and older 3 etc.
+
+<img width="761" height="230" alt="Screenshot 2025-12-12 at 12 42 16 PM" src="https://github.com/user-attachments/assets/3b98a91b-e7d1-4398-b53e-5fc74df8401f" />
+
+<img width="761" height="230" alt="Screenshot 2025-12-12 at 12 44 54 PM" src="https://github.com/user-attachments/assets/703540f2-58c9-41dc-bbc6-93c80fc05ceb" />
+
+     Now, we are going to spilt the word into indivisual charecter
+
+<img width="446" height="280" alt="Screenshot 2025-12-12 at 12 47 16 PM" src="https://github.com/user-attachments/assets/86068d23-7c7b-4ce0-8596-f1ef5536c6af" />
+
 
 </details>
 
