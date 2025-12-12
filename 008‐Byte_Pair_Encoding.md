@@ -3,6 +3,8 @@
 
 <img width="761" height="284" alt="Screenshot 2025-12-04 at 1 09 58 AM" src="https://github.com/user-attachments/assets/28fca884-f508-4649-b2db-7bf3bff6daa1" />
 
+<details>
+<summary>Word Based Tokenizer Algo</summary>
 ## Word Based Tokenizer Algo
 
 In work based tokenizer every is a token
@@ -15,6 +17,10 @@ In work based tokenizer every is a token
         Let say boy and boys two word in the vocabulary each word have diff token. The problem is that thease word are very similar but
         while doing the tokenization similary is not capture. If you think about boys the root word is boy idealy both word are very
         similar to each other but this tokenization they are created diff token that similarity is not capture.
+
+
+
+</details>
 
 
 ## Character Based Tokenizer Algo
