@@ -105,7 +105,10 @@ In work based tokenizer every is a token
 
 ## Iteration 3 :
 
-           
+                  Now, we are checking 'est</w>' is 13 times
+
+
+<img width="649" height="280" alt="Screenshot 2025-12-12 at 5 41 43 PM" src="https://github.com/user-attachments/assets/07a9bbcb-8ac8-41d9-9de4-daa864861ec5" />
 
 </details>
 
