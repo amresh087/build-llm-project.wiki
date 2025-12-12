@@ -125,7 +125,9 @@ In work based tokenizer every is a token
 
 <img width="671" height="230" alt="Screenshot 2025-12-12 at 7 14 18 PM" src="https://github.com/user-attachments/assets/a96d4cf2-dedf-4a8f-a327-154b4ce6f1fb" />
 
+Let us reomved zero fequency 
 
+<img width="411" height="280" alt="Screenshot 2025-12-12 at 7 19 00 PM" src="https://github.com/user-attachments/assets/7bcf3bd8-a1fd-4904-9f94-8f07edeb4c43" />
 
 
 </details>
