@@ -123,7 +123,7 @@ In work based tokenizer every is a token
 
 <img width="430" height="280" alt="Screenshot 2025-12-12 at 7 09 25 PM" src="https://github.com/user-attachments/assets/fa153ee0-a7d6-4ae3-89d9-3eff16fd832b" />
 
-<img width="430" height="230" alt="Screenshot 2025-12-12 at 7 14 18 PM" src="https://github.com/user-attachments/assets/a96d4cf2-dedf-4a8f-a327-154b4ce6f1fb" />
+<img width="671" height="230" alt="Screenshot 2025-12-12 at 7 14 18 PM" src="https://github.com/user-attachments/assets/a96d4cf2-dedf-4a8f-a327-154b4ce6f1fb" />
 
 
 
