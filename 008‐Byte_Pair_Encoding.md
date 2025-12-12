@@ -136,6 +136,12 @@ Let us reomved zero fequency
 </details>
 
 
+### Now question is when we stop the merging or iteration. So we need to specified creiteria. 
+
+    The stoping creiteria can either be the token count or the number of iteration.   
+    In GPT-2 and GPT-3 using BPE algo
+
+
 Let us start coding
 
 
