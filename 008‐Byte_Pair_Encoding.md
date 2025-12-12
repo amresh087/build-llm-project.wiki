@@ -130,6 +130,9 @@ Let us reomved zero fequency
 <img width="411" height="280" alt="Screenshot 2025-12-12 at 7 19 00 PM" src="https://github.com/user-attachments/assets/7bcf3bd8-a1fd-4904-9f94-8f07edeb4c43" />
 
 
+## Final fequency table
+<img width="411" height="280" alt="Screenshot 2025-12-12 at 7 20 42 PM" src="https://github.com/user-attachments/assets/9547394e-2bf7-4fd0-83ed-14b5564ff158" />
+
 </details>
 
 
