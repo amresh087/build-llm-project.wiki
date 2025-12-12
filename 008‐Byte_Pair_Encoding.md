@@ -110,8 +110,21 @@ In work based tokenizer every is a token
 
 <img width="649" height="280" alt="Screenshot 2025-12-12 at 5 41 43 PM" src="https://github.com/user-attachments/assets/07a9bbcb-8ac8-41d9-9de4-daa864861ec5" />
 
-</details>
+        </w> is denoting this is ending sequence
 
+## Iteration 4 :
+
+           'o' and 'l' pair come 1o times
+
+
+<img width="432" height="280" alt="Screenshot 2025-12-12 at 5 57 05 PM" src="https://github.com/user-attachments/assets/98c8ea8c-82c7-4b98-87de-17108ffb9960" />
+
+## Iteration 5 :
+
+<img width="430" height="280" alt="Screenshot 2025-12-12 at 7 09 25 PM" src="https://github.com/user-attachments/assets/fa153ee0-a7d6-4ae3-89d9-3eff16fd832b" />
+
+
+</details>
 
 
 
