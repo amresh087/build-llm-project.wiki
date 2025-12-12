@@ -103,7 +103,9 @@ In work based tokenizer every is a token
          
 <img width="426" height="280" alt="Screenshot 2025-12-12 at 5 13 57 PM" src="https://github.com/user-attachments/assets/7510874d-0c71-4e6c-ba9a-a27724f74bab" />
 
+## Iteration 3 :
 
+           
 
 </details>
 
