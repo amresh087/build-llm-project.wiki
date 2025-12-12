@@ -48,3 +48,7 @@ In work based tokenizer every is a token
 
 <img width="761" height="233" alt="Screenshot 2025-12-12 at 12 04 29 PM" src="https://github.com/user-attachments/assets/6e442f7b-dd42-4406-a1f2-f6f1b436c094" />
 
+## Let us create a example
+
+
+
