@@ -81,7 +81,6 @@ In work based tokenizer every is a token
 
 <img width="761" height="230" alt="Screenshot 2025-12-12 at 12 58 21 PM" src="https://github.com/user-attachments/assets/376cfd77-74d2-458d-996d-aa3c8bfb499d" />
 
-<img width="761" height="230" alt="Screenshot 2025-12-12 at 3 56 18 PM" src="https://github.com/user-attachments/assets/87d56e30-08a3-4130-82ed-aed2c84e6c84" />
 
 
        Now, we can see there are 12 token
