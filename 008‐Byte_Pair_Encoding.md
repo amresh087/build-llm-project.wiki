@@ -93,11 +93,16 @@ In work based tokenizer every is a token
              Hence, we will add one new entry in frequency table and we will subtact in 'e' and 's'
 
 
-<img width="446" height="297" alt="Screenshot 2025-12-12 at 4 32 51 PM" src="https://github.com/user-attachments/assets/b117acdf-e42a-4927-b98d-6a7341553324" />
+<img width="446" height="280" alt="Screenshot 2025-12-12 at 4 32 51 PM" src="https://github.com/user-attachments/assets/b117acdf-e42a-4927-b98d-6a7341553324" />
 
 ## Iteration 2 :
+
+            Now we are checking 'est' most common token 9 times in finest and 4 times in lowest then 9+4=13. SO we will add new
+            entry and we are going subtract form 'es'
   
          
+<img width="426" height="280" alt="Screenshot 2025-12-12 at 5 13 57 PM" src="https://github.com/user-attachments/assets/7510874d-0c71-4e6c-ba9a-a27724f74bab" />
+
 
 
 </details>
