@@ -142,7 +142,11 @@ Let us reomved zero fequency
     In GPT-2 and GPT-3 using BPE algo
 
 
-Let us start coding
+
+Btye pair encoding is solved out of vocabulary problem
+
+
+Let us start coding for this we are using **tiktoken lib**
 
 
 
