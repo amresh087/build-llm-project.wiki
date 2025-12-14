@@ -10,3 +10,7 @@
      Here next word is output in every iteration previous output added in input. It is also called unsuperwise learning becuase here 
      we are not do special leveling. This is also called auto-regrative.
      while 
+
+
+
+## Now let us start code
