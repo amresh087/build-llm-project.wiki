@@ -3,8 +3,10 @@
 
              The last step before we create vector embedding is to create input target pair
 
-<img width="696" height="396" alt="Screenshot 2025-12-14 at 5 55 21 AM" src="https://github.com/user-attachments/assets/00dd84af-2308-4490-9c36-b66f38ee0d81" />
+
+<img width="589" height="320" alt="Screenshot 2025-12-14 at 6 23 51 AM" src="https://github.com/user-attachments/assets/31a317dc-f66e-4a43-9eab-eb966d203cb0" />
 
 
-
-     Here next word is output in every iteration previous output added in input
+     Here next word is output in every iteration previous output added in input. It is also called unsuperwise learning becuase here 
+     we are not do special leveling. This is also called auto-regrative.
+     while 
