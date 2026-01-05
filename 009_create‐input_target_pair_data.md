@@ -14,3 +14,14 @@
 
 
 ## Now let us start code
+
+ I have write code for context and input, output
+
+
+## Now we need Implement Data Loader
+
+ Before we implement it first we need to understand and visualzation 
+
+<img width="508" height="175" alt="Screenshot 2026-01-05 at 8 07 26 PM" src="https://github.com/user-attachments/assets/8f2f9336-d403-46ed-aa0f-7e00fa15ea1a" />
+
+
