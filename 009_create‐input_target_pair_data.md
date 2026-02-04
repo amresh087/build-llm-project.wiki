@@ -25,7 +25,11 @@
 <img width="508" height="175" alt="Screenshot 2026-01-05 at 8 07 26 PM" src="https://github.com/user-attachments/assets/8f2f9336-d403-46ed-aa0f-7e00fa15ea1a" />
 
 Now we are taking context size=4
+
 <img width="508" height="320" alt="Screenshot 2026-02-04 at 10 56 38 PM" src="https://github.com/user-attachments/assets/4d655ec7-fe10-4a14-8c40-eff89818b78f" />
+
+
+<img width="508" height="320" alt="Screenshot 2026-02-04 at 10 56 38 PM" src="https://github.com/user-attachments/assets/be063b09-647e-4099-8142-3d57f976145d" />
 
 
 
