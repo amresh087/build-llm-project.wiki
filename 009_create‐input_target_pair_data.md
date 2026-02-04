@@ -32,3 +32,6 @@ Now we are taking context size=4
 <img width="508" height="320" alt="Screenshot 2026-02-04 at 10 59 43 PM" src="https://github.com/user-attachments/assets/ce6c8272-b8b2-4f5a-86d7-df2ecf656962" />
 
 
+<img width="508" height="142" alt="Screenshot 2026-02-04 at 11 04 01 PM" src="https://github.com/user-attachments/assets/4a718116-9944-4549-b322-2b82b5734b7e" />
+
+
