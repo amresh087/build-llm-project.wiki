@@ -49,6 +49,9 @@ Dimension is determined the feature
 
 while creating vector if feature is present then value will be high and not present then value will be low
 
+<img width="700" height="300" alt="Screenshot 2026-02-05 at 7 14 01 PM" src="https://github.com/user-attachments/assets/9d8ce0fe-10fc-477f-b9cf-3fbaa3392d70" />
+
+
 
 
 
