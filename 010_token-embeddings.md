@@ -36,6 +36,7 @@ Embedding Matrix – a learned parameter of shape vocab_size × embedding_dim
 Training – embeddings are learned jointly with model parameters
 
 Semantic Structure – embeddings position similar tokens closely in vector space
+
 <img width="700" height="400" alt="Screenshot 2026-02-05 at 6 25 44 PM" src="https://github.com/user-attachments/assets/e8cb2fbf-1839-4345-894d-a11a90dbfed3" />
 
 
