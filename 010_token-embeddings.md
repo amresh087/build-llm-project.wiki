@@ -51,6 +51,7 @@ while creating vector if feature is present then value will be high and not pres
 
 <img width="700" height="300" alt="Screenshot 2026-02-05 at 7 14 01 PM" src="https://github.com/user-attachments/assets/9d8ce0fe-10fc-477f-b9cf-3fbaa3392d70" />
 
+## Creating Vector embadding We need to trained neural network model
 
 <img width="700" height="300" alt="Screenshot 2026-02-05 at 7 23 49 PM" src="https://github.com/user-attachments/assets/99879894-9cf3-4f98-a80a-189240cf634d" />
 
