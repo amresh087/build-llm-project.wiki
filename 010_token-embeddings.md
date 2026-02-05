@@ -37,6 +37,5 @@ Training – embeddings are learned jointly with model parameters
 
 Semantic Structure – embeddings position similar tokens closely in vector space
 
-<img width="700" height="400" alt="Screenshot 2026-02-05 at 6 25 44 PM" src="https://github.com/user-attachments/assets/e8cb2fbf-1839-4345-894d-a11a90dbfed3" />
-
+<img width="700" height="300" alt="Screenshot 2026-02-05 at 6 28 49 PM" src="https://github.com/user-attachments/assets/e27f12ef-bf66-40c2-b196-9d5f58e1c4a6" />
 
