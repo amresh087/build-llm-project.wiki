@@ -47,4 +47,8 @@ we can create two dimension ,3d,4d,5d ....nth d vector
 
 Dimension is determined the feature
 
+while creating vector if feature is present then value will be high and not present then value will be low
+
+
+
 
