@@ -1,5 +1,9 @@
 
-<img width="782" height="475" alt="Screenshot 2026-02-05 at 6 04 47 PM" src="https://github.com/user-attachments/assets/c16fbc7d-4678-4973-9f8b-d0933bc49a64" />
+<img width="590" height="300" alt="Screenshot 2026-02-05 at 6 04 47 PM" src="https://github.com/user-attachments/assets/c16fbc7d-4678-4973-9f8b-d0933bc49a64" />
+
+
+<img width="590" height="300" alt="Screenshot 2026-02-05 at 6 17 40 PM" src="https://github.com/user-attachments/assets/92f786b3-4a5f-4f78-8c9e-fde8f6cc284a" />
+
 
 ## What Token Embeddings Are
 
