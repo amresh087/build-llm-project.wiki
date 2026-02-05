@@ -1,8 +1,8 @@
 
-<img width="590" height="300" alt="Screenshot 2026-02-05 at 6 04 47 PM" src="https://github.com/user-attachments/assets/c16fbc7d-4678-4973-9f8b-d0933bc49a64" />
+<img width="790" height="400" alt="Screenshot 2026-02-05 at 6 04 47 PM" src="https://github.com/user-attachments/assets/c16fbc7d-4678-4973-9f8b-d0933bc49a64" />
 
 
-<img width="590" height="300" alt="Screenshot 2026-02-05 at 6 17 40 PM" src="https://github.com/user-attachments/assets/92f786b3-4a5f-4f78-8c9e-fde8f6cc284a" />
+<img width="790" height="400" alt="Screenshot 2026-02-05 at 6 17 40 PM" src="https://github.com/user-attachments/assets/92f786b3-4a5f-4f78-8c9e-fde8f6cc284a" />
 
 
 ## What Token Embeddings Are
@@ -36,3 +36,6 @@ Embedding Matrix – a learned parameter of shape vocab_size × embedding_dim
 Training – embeddings are learned jointly with model parameters
 
 Semantic Structure – embeddings position similar tokens closely in vector space
+<img width="700" height="400" alt="Screenshot 2026-02-05 at 6 25 44 PM" src="https://github.com/user-attachments/assets/e8cb2fbf-1839-4345-894d-a11a90dbfed3" />
+
+
