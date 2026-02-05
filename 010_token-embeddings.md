@@ -56,6 +56,9 @@ while creating vector if feature is present then value will be high and not pres
 While training it will take more time and money. So, google is created some trained vector. He is created 300 dimenation.
 
     pip install gensim
+    conda activate torch311
+    conda install -c conda-forge gensim -y
+
 
 <img width="700" height="300" alt="Screenshot 2026-02-05 at 7 23 49 PM" src="https://github.com/user-attachments/assets/99879894-9cf3-4f98-a80a-189240cf634d" />
 
