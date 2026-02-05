@@ -39,3 +39,4 @@ Semantic Structure – embeddings position similar tokens closely in vector spac
 
 <img width="700" height="300" alt="Screenshot 2026-02-05 at 6 28 49 PM" src="https://github.com/user-attachments/assets/e27f12ef-bf66-40c2-b196-9d5f58e1c4a6" />
 
+<img width="700" height="300" alt="Screenshot 2026-02-05 at 6 34 23 PM" src="https://github.com/user-attachments/assets/5043c026-524c-499b-9590-faf17994af3b" />
