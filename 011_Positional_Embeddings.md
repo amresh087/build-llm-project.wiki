@@ -4,6 +4,9 @@
 <img width="700" height="222" alt="Screenshot 2026-02-14 at 11 23 03 AM" src="https://github.com/user-attachments/assets/462206c0-7001-4c1f-b747-e89fca169c6c" />
 
 
+<img width="656" height="242" alt="Screenshot 2026-02-14 at 11 45 44 AM" src="https://github.com/user-attachments/assets/d543b530-30ba-493e-af66-6d19b2185574" />
+
+
 <h2 data-start="582" data-end="611"><strong data-start="585" data-end="611">🎯 Learning Objectives</strong></h2>
 <p data-start="613" data-end="664">After completing this lecture, you will be able to:</p>
 <ul data-start="666" data-end="955">
