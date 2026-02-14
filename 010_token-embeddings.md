@@ -67,3 +67,4 @@ While training it will take more time and money. So, google is created some trai
 
 <img width="700" height="311" alt="Screenshot 2026-02-14 at 10 44 33 AM" src="https://github.com/user-attachments/assets/2ebef5bc-38dc-4c96-9f35-f16a6686343b" />
 
+<img width="700" height="311" alt="Screenshot 2026-02-14 at 11 11 02 AM" src="https://github.com/user-attachments/assets/59717a46-45af-4ca6-be8e-be83971a13e4" />
