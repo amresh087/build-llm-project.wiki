@@ -23,3 +23,28 @@ It focuses on why positional information is required, different types of positio
 * Understand embedding dimensions and shapes
 
 * Prepare final input embeddings for Transformer models
+
+
+
+🧠 Recap: Token Embeddings
+1. Tokenization
+
+Input text is split into tokens
+
+Token ≠ word (subword tokenization is common)
+
+2. Vocabulary & Token IDs
+
+Each token maps to a unique token ID
+
+Example: GPT models have ~50k tokens
+
+3. Token Embeddings
+
+Token IDs are converted to dense vectors
+
+Purpose:
+
+Capture semantic meaning
+
+Preserve relationships between words
