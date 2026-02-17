@@ -295,3 +295,10 @@ Positional Embeddings
 </span><span><span class="hljs-selector-tag">Input</span></span><span> Embeddings
   ↓
 Transformer Model</span></span></code></div></div></pre>
+
+
+<img width="639" height="361" alt="Screenshot 2026-02-17 at 7 05 20 PM" src="https://github.com/user-attachments/assets/3d2c333b-0033-49e4-aa54-156398242bb1" />
+
+<img width="730" height="402" alt="Screenshot 2026-02-17 at 7 07 28 PM" src="https://github.com/user-attachments/assets/9a691c35-af8d-4914-a192-e1ab91822e4f" />
+
+
