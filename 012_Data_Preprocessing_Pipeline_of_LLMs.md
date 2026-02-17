@@ -1,7 +1,7 @@
 
-<img width="500" height="273" alt="Screenshot 2026-02-17 at 7 40 59 PM" src="https://github.com/user-attachments/assets/623ec7e8-b4db-4f4a-8807-55b0113d2b5d" />
+<img width="700" height="289" alt="Screenshot 2026-02-17 at 7 45 50 PM" src="https://github.com/user-attachments/assets/8b04e2a0-d3a5-4a88-9af2-ee68e8efd25c" />
 
-<img width="208" height="273" alt="Screenshot 2026-02-17 at 7 41 29 PM" src="https://github.com/user-attachments/assets/1ea71423-5059-4bce-9c26-40c0ca03eaaf" />
+
 
 <h1 data-start="226" data-end="274">📘 Building the LLM Data Processing Pipeline</h1>
 <h3 data-start="275" data-end="330">From Raw Text to Transformer-Ready Input Embeddings</h3>
