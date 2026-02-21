@@ -117,7 +117,7 @@ Correct translation: <strong data-start="1831" data-end="1850">Can you help me</
 </ul>
 <p data-start="2164" data-end="2250">The encoder produces a <strong data-start="2187" data-end="2205">Context Vector</strong> (final hidden state), passed to the decoder.</p>
 
-<img width="700" height="263" alt="Screenshot 2026-02-21 at 9 08 46 AM" src="https://github.com/user-attachments/assets/ad826a4c-7546-4c16-9ce3-d0b673750908" />
+<img width="900" height="263" alt="Screenshot 2026-02-21 at 9 08 46 AM" src="https://github.com/user-attachments/assets/ad826a4c-7546-4c16-9ce3-d0b673750908" />
 
 
 <hr data-start="2252" data-end="2255">
