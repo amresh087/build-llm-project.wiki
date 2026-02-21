@@ -198,6 +198,10 @@ Correct translation: <strong data-start="1831" data-end="1850">Can you help me</
 </ul>
 </li>
 </ul>
+
+<img width="1200" height="300" alt="Screenshot 2026-02-21 at 9 16 49 AM" src="https://github.com/user-attachments/assets/ff9d4aca-3176-4d4a-9e91-9f820a4b4c60" />
+
+
 <hr data-start="3398" data-end="3401">
 <h3 data-start="3403" data-end="3437">Key Concept: <strong data-start="3420" data-end="3437">Dynamic Focus</strong></h3>
 <ul data-start="3439" data-end="3583">
@@ -211,10 +215,6 @@ Correct translation: <strong data-start="1831" data-end="1850">Can you help me</
 <p data-start="3536" data-end="3583">Enables learning of <strong data-start="3556" data-end="3583">long-range dependencies</strong></p>
 </li>
 </ul>
-
-<img width="1200" height="300" alt="Screenshot 2026-02-21 at 9 16 49 AM" src="https://github.com/user-attachments/assets/ff9d4aca-3176-4d4a-9e91-9f820a4b4c60" />
-
-
 <hr data-start="3585" data-end="3588">
 <h2 data-start="3590" data-end="3615">5. Impact of Attention</h2>
 <h3 data-start="3617" data-end="3632">Advantages:</h3>
