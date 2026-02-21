@@ -1,52 +1,6 @@
 <h1>Self-Attention Mechanism (Simplified)</h1>
 
-<p><strong>Without Trainable Weights</strong><br>
-Foundation for understanding Transformers and Large Language Models</p>
 
-<hr>
-
-<h2>1. Introduction</h2>
-<p>
-This document explains the <strong>Self-Attention mechanism</strong> from first principles.
-The goal is to build intuition <strong>before</strong> introducing trainable parameters such as
-<strong>Query, Key, and Value</strong>.
-</p>
-
-<p>Self-attention solves major problems of older models (RNNs/LSTMs):</p>
-<ul>
-  <li>Poor handling of long-range dependencies</li>
-  <li>Sequential computation (slow)</li>
-  <li>Loss of global context</li>
-</ul>
-
-<hr>
-
-<h2>2. Objective</h2>
-<p>By the end of this document, you will understand:</p>
-<ul>
-  <li>How attention scores are computed</li>
-  <li>How attention weights are normalized</li>
-  <li>How context vectors are generated</li>
-  <li>Why matrix multiplication is critical</li>
-  <li>Why trainable weights are necessary</li>
-</ul>
-
-<hr>
-
-<h2>3. Example Sentence</h2>
-<p>We use the sentence:</p>
-
-<blockquote>
-  <strong>Your journey starts with one step</strong>
-</blockquote>
-
-<ul>
-  <li>Total tokens: <strong>6</strong></li>
-  <li>Each token is converted into an <strong>embedding vector</strong></li>
-  <li>For simplicity, embeddings are <strong>3-dimensional</strong></li>
-</ul>
-
-<hr>
 
 <h2>4. Why Attention Is Needed</h2>
 <p>
