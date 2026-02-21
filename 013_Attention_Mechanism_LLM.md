@@ -204,6 +204,9 @@ Correct translation: <strong data-start="1831" data-end="1850">Can you help me</
 
 <img width="1000" height="382" alt="Screenshot 2026-02-21 at 9 24 42 AM" src="https://github.com/user-attachments/assets/6178f2e2-3026-4d30-be25-949a004c7019" />
 
+<img width="653" height="449" alt="Screenshot 2026-02-21 at 9 50 58 AM" src="https://github.com/user-attachments/assets/d5ff086f-aa03-47a4-a6ba-745e1236cb0d" />
+
+
 
 <hr data-start="3398" data-end="3401">
 <h3 data-start="3403" data-end="3437">Key Concept: <strong data-start="3420" data-end="3437">Dynamic Focus</strong></h3>
