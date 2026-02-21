@@ -291,6 +291,9 @@ Year | Advancement
 </li>
 </ul>
 <p data-start="4599" data-end="4641">Self-attention enables this understanding.</p>
+
+<img width="402" height="327" alt="Screenshot 2026-02-21 at 9 55 00 AM" src="https://github.com/user-attachments/assets/c05acb22-9a2b-41c0-aa7e-d83b15b17fcd" />
+
 <hr data-start="4643" data-end="4646">
 <h2 data-start="4648" data-end="4697">7. Types of Attention (Planned Lecture Series)</h2>
 <p data-start="4699" data-end="4772">The attention mechanism will be taught <strong data-start="4738" data-end="4754">step by step</strong>, not all at once:</p>
