@@ -1,3 +1,7 @@
+
+<img width="602" height="243" alt="Screenshot 2026-02-21 at 9 52 56 AM" src="https://github.com/user-attachments/assets/67621c6f-6aa0-44c4-826d-5852bfec9209" />
+
+
 <h1 data-start="249" data-end="312">Attention Mechanism – Foundations for Large Language Models</h1>
 <p data-start="313" data-end="373"><em data-start="313" data-end="373">(Build Large Language Models from Scratch – Lecture Notes)</em></p>
 <hr data-start="375" data-end="378">
