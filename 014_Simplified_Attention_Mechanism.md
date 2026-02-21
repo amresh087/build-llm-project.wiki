@@ -55,15 +55,23 @@ In this lecture, we use <b>3-dimensional embeddings</b> for clarity.
 
 <img width="600" height="500" alt="Screenshot 2026-02-21 at 10 50 50 AM" src="https://github.com/user-attachments/assets/dd4a1108-058c-42ef-9310-faa5ba8d184d" />
 
-
 <img width="703" height="278" alt="Screenshot 2026-02-21 at 5 32 11 PM" src="https://github.com/user-attachments/assets/b13054c6-29b1-4495-87c3-dfeaf68e21a7" />
 
+<div class="note">
+<b>Mathematically :</b><br>
+<ul>
+    <li>If two vector line are pallel or angle more close then mean both are similar</li>
+    <li>Dot Product vector</li>
+</ul>
 
+
+</div>
 
 <div class="note">
 <b>Important Limitation:</b><br>
 Embeddings capture semantic meaning but do not capture context.
 </div>
+
 
 <h2>4. What Self-Attention Does</h2>
 <p>
@@ -119,6 +127,15 @@ Scoreᵢ = X₂ · Xᵢ
     <li>Large score → strong relevance</li>
     <li>Small score → weak relevance</li>
 </ul>
+
+<img width="217" height="84" alt="Screenshot 2026-02-21 at 7 18 02 PM" src="https://github.com/user-attachments/assets/1ac66ad7-e53b-4d6c-ab9c-c5b4c807c164" />
+
+<img width="223" height="50" alt="Screenshot 2026-02-21 at 7 18 28 PM" src="https://github.com/user-attachments/assets/9eeaf91e-70a9-4902-931b-3234d84b05e4" />
+
+<img width="641" height="271" alt="Screenshot 2026-02-21 at 7 18 44 PM" src="https://github.com/user-attachments/assets/4b494fb5-e30c-4c21-9cfd-90787b58a4be" />
+
+https://www.geeksforgeeks.org/maths/dot-product/
+
 
 <h2>8. From Attention Scores to Attention Weights</h2>
 <p>
