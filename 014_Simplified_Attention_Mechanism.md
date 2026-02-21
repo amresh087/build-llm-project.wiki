@@ -53,6 +53,9 @@ In real LLMs, embeddings are 500–1000+ dimensions.<br>
 In this lecture, we use <b>3-dimensional embeddings</b> for clarity.
 </p>
 
+<img width="700" height="400" alt="Screenshot 2026-02-21 at 10 50 50 AM" src="https://github.com/user-attachments/assets/dd4a1108-058c-42ef-9310-faa5ba8d184d" />
+
+
 <div class="note">
 <b>Important Limitation:</b><br>
 Embeddings capture semantic meaning but do not capture context.
