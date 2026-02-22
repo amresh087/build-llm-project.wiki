@@ -178,6 +178,9 @@ we can implement our softmax but pytorch is provided its self like below
 Z₂ = Σᵢ₌₁ⁿ α₂,ᵢ · Xᵢ
 </div>
 
+<img width="651" height="296" alt="Screenshot 2026-02-22 at 4 39 58 PM" src="https://github.com/user-attachments/assets/9176cf41-3f8e-412e-85e1-7e9162e685e2" />
+
+
 <p>
 The context vector is a weighted sum of all embeddings.
 </p>
