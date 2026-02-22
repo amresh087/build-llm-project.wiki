@@ -1,4 +1,4 @@
-<h1>Self-Attention Mechanism</h1>
+<h1>Simplified-Self-Attention Mechanism</h1>
 <h2>Complete Documentation (Simplified Version Without Trainable Weights)</h2>
 
 <h2>1. Introduction and Motivation</h2>
