@@ -171,6 +171,9 @@ we can implement our softmax but pytorch is provided its self like below
 
 <h2>10. Computing a Single Context Vector</h2>
 
+<img width="468" height="397" alt="Screenshot 2026-02-22 at 4 31 13 PM" src="https://github.com/user-attachments/assets/977b528c-7ea2-4089-a7f5-91da5c9d929d" />
+
+
 <div class="formula">
 Z₂ = Σᵢ₌₁ⁿ α₂,ᵢ · Xᵢ
 </div>
