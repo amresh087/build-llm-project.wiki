@@ -161,6 +161,14 @@ softmax(xᵢ) = eˣᵢ / Σⱼ eˣⱼ
     <li>Outputs probabilities</li>
 </ul>
 
+<img width="662" height="349" alt="Screenshot 2026-02-22 at 3 27 37 PM" src="https://github.com/user-attachments/assets/c6d80916-cfe5-4d6d-9083-6ee773c9345a" />
+
+we can implement our softmax but pytorch is provided its self like below
+
+<img width="662" height="349" alt="Screenshot 2026-02-22 at 3 27 37 PM" src="https://github.com/user-attachments/assets/8216d7d0-07da-43f5-a80a-07e315db78a1" />
+
+
+
 <h2>10. Computing a Single Context Vector</h2>
 
 <div class="formula">
