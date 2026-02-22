@@ -180,8 +180,7 @@ Z₂ = Σᵢ₌₁ⁿ α₂,ᵢ · Xᵢ
 
 <img width="651" height="296" alt="Screenshot 2026-02-22 at 4 39 58 PM" src="https://github.com/user-attachments/assets/9176cf41-3f8e-412e-85e1-7e9162e685e2" />
 
-<img width="512" height="286" alt="Screenshot 2026-02-22 at 4 44 48 PM" src="https://github.com/user-attachments/assets/9fdd994b-32cb-4f37-84f2-142debe9b69c" />
-
+<img width="582" height="335" alt="Screenshot 2026-02-22 at 4 47 52 PM" src="https://github.com/user-attachments/assets/d80ca1b7-914e-4135-9bd0-63df3fdf1473" />
 
 <p>
 The context vector is a weighted sum of all embeddings.
