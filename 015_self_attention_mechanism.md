@@ -1,5 +1,5 @@
 <h1>Self-Attention with Trainable Weights</h1>
-<h2>Scaled Dot-Product Attention — Complete Unified Guide</h2>
+<h2>It is also known as Scaled Dot-Product Attention — Complete Unified Guide</h2>
 
 <hr>
 
