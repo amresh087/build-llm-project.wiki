@@ -204,6 +204,9 @@ Columns → keys
 <h2>13. Efficient Computation Using Matrix Multiplication</h2>
 
 <div class="formula">
+
+Here we are using input vector 3 dimension
+
 AttentionScores = X · Xᵀ
 </div>
 
