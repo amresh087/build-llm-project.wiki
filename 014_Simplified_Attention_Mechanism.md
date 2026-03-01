@@ -234,6 +234,8 @@ Z has shape 6 × 3, where each row is a context vector.
 
 <img width="500" height="300" alt="Screenshot 2026-03-01 at 11 24 48 AM" src="https://github.com/user-attachments/assets/b8f650d0-3689-45dd-9c54-5e6fa405bd53" />
 
+Input vector is 3 dinmension hence 6X3
+
 
 <h2>16. Complete Self-Attention Pipeline</h2>
 <ol>
