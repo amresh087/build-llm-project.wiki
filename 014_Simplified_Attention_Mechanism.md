@@ -1,5 +1,5 @@
-<h1>Simplified-Self-Attention Mechanism</h1>
-<h2>Complete Documentation (Simplified Version Without Trainable Weights)</h2>
+<h1>Self-Attention without Trainable Weights</h1>
+<h2>Simplified Version Without Trainable Weights</h2>
 
 <h2>1. Introduction and Motivation</h2>
 <p>
