@@ -1,11 +1,3 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="UTF-8">
-    <title>Self-Attention with Trainable Weights</title>
-</head>
-<body>
-
 <h1>Self-Attention with Trainable Weights</h1>
 <h2>Scaled Dot-Product Attention — Complete Unified Guide</h2>
 
@@ -297,6 +289,3 @@ dot products, and softmax.
 <p>
 If you understand this document, you understand the core of GPT-style models.
 </p>
-
-</body>
-</html>
