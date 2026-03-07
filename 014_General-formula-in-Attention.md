@@ -1,12 +1,62 @@
 
 
-<h1>Understanding Query, Key, Value Matrix Dimensions</h1>
+<h2>General Formula in Attention</h2>
 
-<h2>1. Input Matrix</h2>
+<p>You asked about the general formula in Attention:</p>
 
-<p>Suppose we have the sentence:</p>
+<p>If</p>
 
-<p><b>The clever fox jumped on lazy fox</b></p>
+<p>
+X ∈ R<sup>(n × d<sub>model</sub>)</sup>
+</p>
+
+<p>Then</p>
+
+<p>
+W<sub>Q</sub> ∈ R<sup>(d<sub>model</sub> × d<sub>q</sub>)</sup><br>
+W<sub>K</sub> ∈ R<sup>(d<sub>model</sub> × d<sub>k</sub>)</sup><br>
+W<sub>V</sub> ∈ R<sup>(d<sub>model</sub> × d<sub>v</sub>)</sup>
+</p>
+
+<p>with constraint</p>
+
+<p>
+d<sub>q</sub> = d<sub>k</sub>
+</p>
+
+<h2>1. Meaning of Each Symbol</h2>
+
+<h3>Input Matrix</h3>
+
+<p>
+X ∈ R<sup>(n × d<sub>model</sub>)</sup>
+</p>
+
+<p>Where:</p>
+
+<table border="1">
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+
+<tr>
+<td>n</td>
+<td>number of tokens (words)</td>
+</tr>
+
+<tr>
+<td>d<sub>model</sub></td>
+<td>embedding dimension</td>
+</tr>
+
+</table>
+
+<h3>Example Sentence</h3>
+
+<p>
+"The clever fox jumped on lazy fox"
+</p>
 
 <p>Tokens:</p>
 
@@ -20,28 +70,27 @@
 <li>fox</li>
 </ul>
 
-<p>Number of tokens:</p>
+<p>
+n = 7 tokens
+</p>
 
-<p>n = 7</p>
+<p>
+Suppose embedding size:
+</p>
 
-<p>Assume embedding dimension:</p>
+<p>
+d<sub>model</sub> = 5
+</p>
 
-<p>d_model = 5</p>
+<p>
+So
+</p>
 
-<p>So the input matrix is:</p>
+<p>
+X = 7 × 5
+</p>
 
-<p>X ∈ ℝ^(7 × 5)</p>
-
-<p>This means:</p>
-
-<ul>
-<li>7 rows → tokens</li>
-<li>5 columns → embedding features</li>
-</ul>
-
-<hr>
-
-<h2>2. Input Matrix Representation</h2>
+<h3>Matrix Form</h3>
 
 <table border="1">
 <tr>
@@ -53,141 +102,379 @@
 <th>f5</th>
 </tr>
 
-<tr><td>The</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>clever</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>fox</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>jumped</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>on</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>lazy</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>fox</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr>
+<td>The</td>
+<td></td><td></td><td></td><td></td><td></td>
+</tr>
+
+<tr>
+<td>clever</td>
+<td></td><td></td><td></td><td></td><td></td>
+</tr>
+
+<tr>
+<td>fox</td>
+<td></td><td></td><td></td><td></td><td></td>
+</tr>
+
+<tr>
+<td>jumped</td>
+<td></td><td></td><td></td><td></td><td></td>
+</tr>
+
+<tr>
+<td>on</td>
+<td></td><td></td><td></td><td></td><td></td>
+</tr>
+
+<tr>
+<td>lazy</td>
+<td></td><td></td><td></td><td></td><td></td>
+</tr>
+
+<tr>
+<td>fox</td>
+<td></td><td></td><td></td><td></td><td></td>
+</tr>
+
 </table>
 
-<hr>
+<p>Each word has 5 features.</p>
 
-<h2>3. Why Query, Key, Value Are Needed</h2>
+<h2>2. Why We Need Q, K, V</h2>
 
-<p>Self-attention allows each word to find which other words are important.</p>
+<p>Self-attention works like this:</p>
+
+<p>Each word asks:</p>
+
+<p><b>Which other words are important for me?</b></p>
+
+<p>To do this we compute:</p>
 
 <ul>
-<li>Query → what the word is searching for</li>
-<li>Key → what information each word contains</li>
-<li>Value → information passed to the output</li>
+<li><b>Query (Q)</b> → what I am searching for</li>
+<li><b>Key (K)</b> → what I contain</li>
+<li><b>Value (V)</b> → information to pass</li>
 </ul>
 
-<hr>
+<h2>3. Linear Projection</h2>
 
-<h2>4. Linear Projection</h2>
+<p>We transform embeddings using weight matrices.</p>
 
-<p>Queries, Keys and Values are computed using matrix multiplication.</p>
+<p>
+Q = XW<sub>Q</sub>
+</p>
 
-<p>Q = X × WQ</p>
-<p>K = X × WK</p>
-<p>V = X × WV</p>
+<p>
+K = XW<sub>K</sub>
+</p>
 
-<hr>
+<p>
+V = XW<sub>V</sub>
+</p>
 
-<h2>5. Matrix Multiplication Rule</h2>
+<h2>4. Why is W<sub>Q</sub> = d<sub>model</sub> × d<sub>q</sub> ?</h2>
 
-<p>(m × n) × (n × p) = (m × p)</p>
+<p>Matrix multiplication rule:</p>
 
-<p>Since:</p>
+<p>
+(m × n) × (n × p) = (m × p)
+</p>
 
-<p>X = (7 × 5)</p>
+<p>We want:</p>
 
-<p>Then WQ must start with 5 rows.</p>
+<p>
+X (7 × 5) × W<sub>Q</sub> (5 × d<sub>q</sub>) = Q (7 × d<sub>q</sub>)
+</p>
 
-<p>So:</p>
+<p>
+So:
+</p>
 
-<p>WQ = (5 × d_q)</p>
+<p>
+d<sub>model</sub> = 5
+</p>
 
-<hr>
+<p>
+Therefore W<sub>Q</sub> rows must be 5.
+</p>
 
-<h2>6. Choosing Query Dimension</h2>
+<p>
+So
+</p>
 
-<p>The query dimension is a design choice (hyperparameter).</p>
+<p>
+W<sub>Q</sub> = (5 × d<sub>q</sub>)
+</p>
 
-<p>Example:</p>
+<h2>5. Choosing Query Dimension d<sub>q</sub></h2>
 
-<p>d_q = 3</p>
+<p>This is a design choice (hyperparameter).</p>
 
-<p>Then:</p>
+<p>We can choose:</p>
 
-<p>WQ = (5 × 3)</p>
-
-<p>Now compute Query:</p>
-
-<p>Q = X × WQ</p>
-
-<p>(7 × 5) × (5 × 3) = (7 × 3)</p>
-
-<p>So every token now has a 3-dimension Query vector.</p>
-
-<hr>
-
-<h2>7. Key Matrix</h2>
-
-<p>K = X × WK</p>
-
-<p>If:</p>
-
-<p>WK = (5 × 3)</p>
-
-<p>Then:</p>
-
-<p>K = (7 × 3)</p>
-
-<hr>
-
-<h2>8. Value Matrix</h2>
-
-<p>V = X × WV</p>
-
-<p>If:</p>
-
-<p>WV = (5 × 4)</p>
-
-<p>Then:</p>
-
-<p>V = (7 × 4)</p>
-
-<hr>
-
-<h2>9. Why dq = dk</h2>
-
-<p>Attention score is computed using dot product:</p>
-
-<p>Score = Q × Kᵀ</p>
-
-<p>Dot product requires vectors of the same dimension.</p>
+<ul>
+<li>d<sub>q</sub> = 2</li>
+<li>d<sub>q</sub> = 3</li>
+<li>d<sub>q</sub> = 5</li>
+<li>d<sub>q</sub> = 8</li>
+</ul>
 
 <p>Example:</p>
 
-<p>Query = [0.5, 0.2, 0.8]</p>
+<p>
+Choose d<sub>q</sub> = 3
+</p>
 
-<p>Key = [0.1, 0.9, 0.4]</p>
+<p>
+Then
+</p>
 
-<p>Both vectors are 3-dimensional.</p>
+<p>
+W<sub>Q</sub> = 5 × 3
+</p>
 
-<p>So:</p>
+<p>
+So
+</p>
 
-<p>d_q = d_k</p>
+<p>
+Q = 7 × 3
+</p>
 
-<hr>
+<p>Meaning each word now has 3 query features.</p>
 
-<h2>10. Summary</h2>
+<h2>6. Why Reduce Dimension?</h2>
 
-<p>If:</p>
+<p>Original embedding:</p>
 
-<p>X ∈ ℝ^(n × d_model)</p>
+<p>
+5 features
+</p>
 
-<p>Then:</p>
+<p>But attention comparison may only need a few important features.</p>
 
-<p>WQ ∈ ℝ^(d_model × d_q)</p>
-<p>WK ∈ ℝ^(d_model × d_k)</p>
-<p>WV ∈ ℝ^(d_model × d_v)</p>
+<table border="1">
+<tr>
+<th>Feature</th>
+<th>Meaning</th>
+</tr>
 
-<p>Condition:</p>
+<tr>
+<td>f1</td>
+<td>noun</td>
+</tr>
 
-<p>d_q = d_k</p>
+<tr>
+<td>f2</td>
+<td>verb</td>
+</tr>
 
-<p>This is required because attention uses dot product between Query and Key.</p>
+<tr>
+<td>f3</td>
+<td>action</td>
+</tr>
+
+<tr>
+<td>f4</td>
+<td>position</td>
+</tr>
+
+<tr>
+<td>f5</td>
+<td>grammar</td>
+</tr>
+
+</table>
+
+<p>Attention might only need:</p>
+
+<ul>
+<li>action</li>
+<li>object</li>
+<li>subject</li>
+</ul>
+
+<p>So projection compresses features.</p>
+
+<h2>7. Why Must d<sub>q</sub> = d<sub>k</sub> ?</h2>
+
+<p>Attention score is computed using dot product.</p>
+
+<p>
+Score = Q · K<sup>T</sup>
+</p>
+
+<p>Dot product requires same dimension.</p>
+
+<p>Example:</p>
+
+<p>
+Query = [0.5, 0.2, 0.8]<br>
+Key = [0.1, 0.9, 0.4]
+</p>
+
+<p>Both are 3D vectors.</p>
+
+<p>If dimensions differ:</p>
+
+<p>
+Query = 3<br>
+Key = 4
+</p>
+
+<p>Dot product is impossible.</p>
+
+<p>So we enforce</p>
+
+<p>
+d<sub>q</sub> = d<sub>k</sub>
+</p>
+
+<h2>8. Full Example</h2>
+
+<p>Sentence:</p>
+
+<p>
+The clever fox jumped on lazy fox
+</p>
+
+<p>Tokens:</p>
+
+<p>
+n = 7
+</p>
+
+<p>Embedding size:</p>
+
+<p>
+d<sub>model</sub> = 5
+</p>
+
+<p>Input matrix:</p>
+
+<p>
+X = 7 × 5
+</p>
+
+<p>Choose</p>
+
+<p>
+d<sub>q</sub> = 3<br>
+d<sub>k</sub> = 3<br>
+d<sub>v</sub> = 4
+</p>
+
+<table border="1">
+<tr>
+<th>Matrix</th>
+<th>Size</th>
+</tr>
+
+<tr>
+<td>WQ</td>
+<td>5 × 3</td>
+</tr>
+
+<tr>
+<td>WK</td>
+<td>5 × 3</td>
+</tr>
+
+<tr>
+<td>WV</td>
+<td>5 × 4</td>
+</tr>
+
+</table>
+
+<h3>Compute</h3>
+
+<p>
+Q = XW<sub>Q</sub>
+</p>
+
+<p>
+(7×5) × (5×3) = 7×3
+</p>
+
+<p>
+K = XW<sub>K</sub>
+</p>
+
+<p>
+(7×5) × (5×3) = 7×3
+</p>
+
+<p>
+V = XW<sub>V</sub>
+</p>
+
+<p>
+(7×5) × (5×4) = 7×4
+</p>
+
+<h2>9. Why Value Can Have Different Dimension?</h2>
+
+<p>Because values are not used for similarity comparison.</p>
+
+<p>Only Q and K compute attention score.</p>
+
+<p>So constraint:</p>
+
+<p>
+d<sub>q</sub> = d<sub>k</sub>
+</p>
+
+<p>but</p>
+
+<p>
+d<sub>v</sub> can be anything
+</p>
+
+<h2>10. Intuition</h2>
+
+<p>Think of a library search system.</p>
+
+<ul>
+<li>Query = what you search</li>
+<li>Key = tags of each book</li>
+<li>Value = book content</li>
+</ul>
+
+<p>Search compares</p>
+
+<p>
+Query vs Key
+</p>
+
+<p>But the returned information is</p>
+
+<p>
+Value
+</p>
+
+<h2>11. Summary</h2>
+
+<p>If</p>
+
+<p>
+X ∈ R<sup>(n × d<sub>model</sub>)</sup>
+</p>
+
+<p>Then</p>
+
+<p>
+W<sub>Q</sub> ∈ R<sup>(d<sub>model</sub> × d<sub>q</sub>)</sup><br>
+W<sub>K</sub> ∈ R<sup>(d<sub>model</sub> × d<sub>k</sub>)</sup><br>
+W<sub>V</sub> ∈ R<sup>(d<sub>model</sub> × d<sub>v</sub>)</sup>
+</p>
+
+<p><b>Condition:</b></p>
+
+<p>
+d<sub>q</sub> = d<sub>k</sub>
+</p>
+
+<p>Because of dot product attention.</p>
+
