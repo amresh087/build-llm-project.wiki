@@ -97,6 +97,8 @@ Compute a context vector for each token using trainable weights so the model can
 
 <hr>
 
+
+
 <h2>6. Step 1: Input Embeddings</h2>
 
 <p>
