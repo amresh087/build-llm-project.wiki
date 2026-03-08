@@ -175,11 +175,11 @@ f3 | action
 => (6X3) X (3 X 2)=Query=6X2
 
 => Input X Wk
-=> (6X3) X (3 X 2)=Key=6X2
+=> (6X3) X (3 X 2)=Keys=6X2
 
 
 => Input X Wv
-=> (6X3) X (3 X 2)=Value=6X2
+=> (6X3) X (3 X 2)=Values=6X2
 
 
 
