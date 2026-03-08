@@ -158,8 +158,7 @@ Feature |   Meaning
 f1 | noun
 f2 | verb
 f3 | action
-f4 | position
-f5 | grammar
+
 
 <p>Attention might only need:</p>
 <ul>
@@ -170,6 +169,21 @@ f5 | grammar
 <hr>
 
 <h2>8. Step 3: Compute Queries, Keys, Values</h2>
+
+=> Input X Wq
+=> (6X3) X (3 X 2)
+Query=6X2
+
+=> Input X Wk
+=> (6X3) X (3 X 2)
+Key=6X2
+
+
+=> Input X Wv
+=> (6X3) X (3 X 2)
+Value=6X2
+
+
 
 <pre>
 Q = X · WQ   → (6 × 2)
