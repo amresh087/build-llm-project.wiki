@@ -140,7 +140,33 @@ your | journey | starts | with | one | step
 <p>
 These matrices are learned during training.
 </p>
+we know matrix multipilcation 
 
+(m × n) × (n × p) = (m × p)
+
+mean n we can take 2 or 3 or 4, 5 ...... becuase while we are trained model by using Trainable then may be not for all 
+
+Original embedding:
+
+3 features
+
+But attention comparison may only need a few important features
+
+
+Feature |   Meaning
+--      |   --
+f1 | noun
+f2 | verb
+f3 | action
+f4 | position
+f5 | grammar
+
+<p>Attention might only need:</p>
+<ul>
+<li>action</li>
+<li>object</li>
+<li>subject</li>
+</ul>
 <hr>
 
 <h2>8. Step 3: Compute Queries, Keys, Values</h2>
