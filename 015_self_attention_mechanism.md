@@ -167,8 +167,6 @@ f3 | action
 <li>subject</li>
 </ul>
 
-<img width="713" height="450" alt="Screenshot 2026-03-08 at 2 24 12 PM" src="https://github.com/user-attachments/assets/489dde07-368e-4989-a66f-6eb4db140e4d" />
-
 <hr>
 
 <h2>8. Step 3: Compute Queries, Keys, Values</h2>
@@ -194,6 +192,8 @@ V = X · WV   → (6 × 2)
 <p>
 Each token now has a query, key, and value vector.
 </p>
+
+<img width="713" height="450" alt="Screenshot 2026-03-08 at 2 24 12 PM" src="https://github.com/user-attachments/assets/489dde07-368e-4989-a66f-6eb4db140e4d" />
 
 <hr>
 
