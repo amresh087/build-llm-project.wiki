@@ -1,1 +1,1 @@
-https://github.com/amresh087/Question/wiki/135%E2%80%90python
+[All core point in python](https://github.com/amresh087/Question/wiki/135%E2%80%90python)
