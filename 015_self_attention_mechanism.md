@@ -219,6 +219,8 @@ AttentionScores = Q · Kᵀ
 
 <h2>10. Step 5: Scaling the Scores</h2>
 
+<img width="713" height="450" alt="Screenshot 2026-04-05 at 9 30 12 PM" src="https://github.com/user-attachments/assets/9f064299-7d54-4ba2-8aaa-87af4b0bcb7a" />
+
 <pre>
 ScaledScores = (Q · Kᵀ) / √dₖ
 </pre>
