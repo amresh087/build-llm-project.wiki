@@ -197,6 +197,9 @@ Each token now has a query, key, and value vector.
 
 Here, we have place some random values in the K, Q, V matrix. While we will trained the model then replace the actual value
 
+
+<img width="713" height="450" alt="Screenshot 2026-04-05 at 9 07 49 PM" src="https://github.com/user-attachments/assets/866e1e7d-7c49-4e9a-a62f-6bd120c6d708" />
+
 <hr>
 
 <h2>9. Step 4: Attention Scores</h2>
