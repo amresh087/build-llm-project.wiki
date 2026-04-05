@@ -257,6 +257,9 @@ Properties:
 
 <h2>12. Step 7: Context Vectors</h2>
 
+<img width="713" height="450" alt="Screenshot 2026-04-05 at 9 33 11 PM" src="https://github.com/user-attachments/assets/7d5d8319-5e77-46d5-9e42-022d42e6e154" />
+
+
 <pre>
 Context = AttentionWeights · V
 </pre>
