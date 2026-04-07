@@ -3,8 +3,55 @@
 
 Causal Self Attention Mechanism
 
-
-
-
 <img width="1563" height="500" alt="Screenshot 2026-04-07 at 2 01 53 PM" src="https://github.com/user-attachments/assets/4dad76db-4955-4ad5-954e-15167fc0a464" />
+
+## Problem with Standard Self-Attention
+
+Self-attention allows:
+👉 A token to see future tokens
+
+Example:
+
+"journey" can see "step"
+
+❌ This is wrong for language generation
+(you shouldn't know the future)
+
+##  What is Causal Attention?
+Definition
+
+Causal Attention ensures:
+
+👉 A token can only attend to:
+
+Itself
+Previous tokens
+🔍 Example
+
+Sentence:
+
+your journey begins with one step
+
+For token "journey":
+
+✅ Can attend: your, journey
+❌ Cannot attend: begins, with, step
+
+## Causal Mask
+
+We enforce this using a mask matrix
+
+Lower Triangular Mask
+
+`1   0   0   0   0   0`
+
+`1   1   0   0   0   0`
+
+`1   1   1   0   0   0`
+
+`1   1   1   1   0   0`
+
+...
+
+👉 Everything above diagonal = masked
 
