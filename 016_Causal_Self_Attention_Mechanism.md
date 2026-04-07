@@ -97,3 +97,9 @@ No leakage
 1. Scale 
 1. Softmax
 1. Multiply with V
+
+## Dropout in Attention
+
+What is Dropout?
+
+Randomly disables some weights during training
