@@ -117,4 +117,5 @@ Improves generalization
 In transformers:
 
 After attention weights ✅ (most common)
+
 After output (optional)
