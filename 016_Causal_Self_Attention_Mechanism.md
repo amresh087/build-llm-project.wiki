@@ -103,3 +103,11 @@ No leakage
 What is Dropout?
 
 Randomly disables some weights during training
+
+## Why?
+
+Prevents overfitting
+
+Avoids "lazy neurons"
+
+Improves generalization
