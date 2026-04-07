@@ -139,5 +139,7 @@ We use batches:
 ## Example:
 
 [2 x 6 x 3]
+
 Output Shape
+
 [2 x 6 x d_out]
