@@ -89,3 +89,11 @@ Masks future tokens
 Keeps row sum = 1
 
 No leakage
+
+## Final Pipeline (Causal Attention)
+1. Compute Q, K, V
+1. Compute scores 𝑄𝐾𝑇
+1. Apply mask (set future → -∞)
+1. Scale 
+1. Softmax
+1. Multiply with V
