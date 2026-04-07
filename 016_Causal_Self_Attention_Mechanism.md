@@ -55,6 +55,6 @@ Lower Triangular Mask
 
 👉 Everything above diagonal = masked mean zero
 
-<img width="1354" height="659" alt="Screenshot 2026-04-07 at 4 52 33 PM" src="https://github.com/user-attachments/assets/fcc2d95a-08d6-477c-8cf4-cb607a6d6c55" />
+<img width="700" height="300" alt="Screenshot 2026-04-07 at 4 52 33 PM" src="https://github.com/user-attachments/assets/fcc2d95a-08d6-477c-8cf4-cb607a6d6c55" />
 
 
