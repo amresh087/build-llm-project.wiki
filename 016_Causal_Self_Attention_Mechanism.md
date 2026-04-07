@@ -111,3 +111,10 @@ Prevents overfitting
 Avoids "lazy neurons"
 
 Improves generalization
+
+## Where Applied?
+
+In transformers:
+
+After attention weights ✅ (most common)
+After output (optional)
