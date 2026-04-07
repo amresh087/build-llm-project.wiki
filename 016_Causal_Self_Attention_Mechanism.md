@@ -119,3 +119,25 @@ In transformers:
 After attention weights ✅ (most common)
 
 After output (optional)
+
+## Example (50% dropout)
+
+Randomly sets ~50% weights to 0
+
+Remaining weights scaled up
+
+## Batch Processing
+
+Instead of single sentence:
+
+[6 x 3] → (tokens x embedding)
+
+We use batches:
+
+[batch_size x tokens x embedding]
+
+## Example:
+
+[2 x 6 x 3]
+Output Shape
+[2 x 6 x d_out]
