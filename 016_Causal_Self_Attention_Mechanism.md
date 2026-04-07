@@ -72,4 +72,20 @@ Renormalize
 
 Future tokens already influenced softmax
 
+## Correct Approach (Used in GPT)
 
+Step 1: Apply Mask BEFORE Softmax
+
+      Replace future positions with: −∞
+
+Step 2: Apply Softmax
+
+     softmax(−∞)=0
+
+✅ Automatically:
+
+Masks future tokens
+
+Keeps row sum = 1
+
+No leakage
