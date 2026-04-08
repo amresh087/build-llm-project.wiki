@@ -141,6 +141,9 @@ This leads to co-dependency, where not all neurons learn properly.
 
 To solve this, we use Dropout. Dropout randomly deactivates (turns off) some neurons during training. Because of this, all neurons are forced to learn and handle the task independently.
 
+<img width="500" height="200" alt="Screenshot 2026-04-08 at 2 32 38 PM" src="https://github.com/user-attachments/assets/7077f6e3-fef3-491b-b0e8-bd5698ea2eec" />
+
+
 As a result:
 1. The model becomes more robust
 1. Overfitting is reduced
