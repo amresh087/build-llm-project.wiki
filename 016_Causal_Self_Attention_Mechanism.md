@@ -131,7 +131,7 @@ Randomly sets ~50% weights to 0
 
 Remaining weights scaled up
 
-Dropout Algo is used in DL for underfinting and overfiting problem.
+**Dropout Algo is used in DL for underfinting and overfiting problem.**
 
 <img width="500" height="200" alt="Screenshot 2026-04-08 at 2 22 05 PM" src="https://github.com/user-attachments/assets/c4e5322f-8a98-4e61-8394-f173a57a89d5" />
 
