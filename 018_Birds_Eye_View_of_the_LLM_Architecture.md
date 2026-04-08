@@ -194,3 +194,39 @@ Example: (1024 × 768)
 
          Logits
 
+
+## Training Insight
+
+All weights initialized randomly
+
+Learned using backpropagation
+
+Optimized during pre-training
+
+
+## Why Attention is Core?
+
+Without attention:
+
+Model becomes like old models (RNN, LSTM)
+
+With attention:
+
+Understands relationships between all words
+
+👉 That’s why:
+
+“Attention is the heart of Transformers”
+
+## GPT Model Sizes
+
+Model | Layers | Embedding | Parameters
+--    |   --   |    --     |  --
+Small | 12 | 768 | 124M
+Medium | 24 | 1024 | 355M
+Large | 36 | 1280 | 774M
+Extra Large | 48 | 1600 | 1.5B
+
+
+
+
