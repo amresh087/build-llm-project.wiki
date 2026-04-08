@@ -63,4 +63,58 @@ Concatenation is done along last dimension
 
 Number of rows stays same
 
+## Implementation Idea
+
+Step 1: Create multiple attention heads
+
+`for each head:`
+    `output = CausalAttention(x)`
+
+Step 2: Concatenate outputs
+
+`final_output = torch.cat([head(x) for head in heads], dim=-1)`
+
+## Multi-Head Wrapper Class (Concept)
+
+Inputs:
+
+d_in → input dimension
+
+d_out → output per head
+
+num_heads → number of heads
+
+**Output Shape:**
+
+(batch_size, tokens, d_out × num_heads)
+
+##vExample
+
+Given:
+
+`batch_size = 2`
+`tokens = 6`
+`d_out = 2`
+`heads = 2`
+
+Output:
+
+(2, 6, 4)
+
+## Limitation of This Approach
+
+Heads are computed sequentially
+
+Inefficient for large models
+
+## Real-World Optimization
+
+Modern LLMs (like GPT) use:
+
+Parallel computation
+
+Weight splitting technique
+
+👉 Covered in next lecture
+
 
