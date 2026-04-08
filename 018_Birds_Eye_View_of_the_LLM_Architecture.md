@@ -85,3 +85,49 @@ The Transformer Block is the core building unit of LLM.
               ↓
 
            Output
+
+
+## GPT-2 Configuration
+
+Parameter |     Value
+--        |     --
+Vocabulary Size | 50,257
+Context Length | 1024 tokens
+Embedding Size | 768
+Number of Heads | 12
+Number of Layers | 12
+Parameters | ~124 Million
+
+## Model Architecture (Simplified)
+
+
+        Input Tokens
+
+              ↓
+
+          Embedding Layer
+
+                ↓
+
+         Positional Encoding
+
+                ↓
+
+              Dropout
+
+                 ↓
+
+      [ Transformer Block × 12 ]
+
+                 ↓
+
+          Final LayerNorm
+
+               ↓
+
+      Linear Layer (Output Head)
+
+               ↓
+
+      Logits (Vocabulary Size)
+
