@@ -5,28 +5,28 @@
 ## Big Picture: LLM Pipeline
 
              
- Input Text
+          Input Text
 
-   ↓
+               ↓
 
-Tokenization
+          Tokenization
 
-   ↓
+               ↓
 
-Token IDs
+             Token IDs
 
-   ↓
+                 ↓
 
 Token Embeddings + Positional Embeddings
 
-   ↓
+                 ↓
 
-Transformer Blocks (Core)
+      Transformer Blocks (Core)
 
-   ↓
+                ↓
 
-Output Layer (Logits)
+        Output Layer (Logits)
 
-   ↓
+                ↓
 
-Next Word Prediction
+       Next Word Prediction
