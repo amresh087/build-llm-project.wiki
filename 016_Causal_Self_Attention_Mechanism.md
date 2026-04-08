@@ -74,6 +74,8 @@ Future tokens already influenced softmax
 
 ## Correct Approach (Used in GPT)
 
+<img width="600" height="150" alt="Screenshot 2026-04-08 at 1 24 42 PM" src="https://github.com/user-attachments/assets/bcc3faba-9a57-415c-86ad-7614417924c4" />
+
 Step 1: Apply Mask BEFORE Softmax
 
       Replace future positions with: −∞
