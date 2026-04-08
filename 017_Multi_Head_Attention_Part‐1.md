@@ -21,3 +21,10 @@ Learns multiple patterns:
 1. Semantics
 1. Position relationships
 1. Long/short dependencies
+
+## Multi-Head Attention (Concept)
+
+🔁 For each head:
+Compute Q, K, V
+Compute attention
+Get context vector
