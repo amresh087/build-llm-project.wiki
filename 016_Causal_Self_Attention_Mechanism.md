@@ -125,12 +125,12 @@ After output (optional)
 ## Example (50% dropout)
 
 
-<img width="500" height="200" alt="Screenshot 2026-04-08 at 1 52 18 PM" src="https://github.com/user-attachments/assets/6dd6f35b-619a-4b1c-a03e-2a1dbe2b8eed" />
+<img width="710" height="500" alt="Screenshot 2026-04-08 at 1 52 18 PM" src="https://github.com/user-attachments/assets/6dd6f35b-619a-4b1c-a03e-2a1dbe2b8eed" />
 
 Dropout Algo is used in DL for underfinting and overfiting problem.
 
 
-<img width="710" height="533" alt="Screenshot 2026-04-08 at 2 22 05 PM" src="https://github.com/user-attachments/assets/c4e5322f-8a98-4e61-8394-f173a57a89d5" />
+<img width="500" height="200" alt="Screenshot 2026-04-08 at 2 22 05 PM" src="https://github.com/user-attachments/assets/c4e5322f-8a98-4e61-8394-f173a57a89d5" />
 
 In the above diagram, a problem like underfitting or overfitting may occur. In neural networks, since there are multiple neurons, some neurons may become lazy and think that the task will be handled by other neurons.
 
