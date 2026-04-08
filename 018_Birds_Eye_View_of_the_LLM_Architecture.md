@@ -5,6 +5,11 @@
 <img width="626" height="521" alt="Screenshot 2026-04-09 at 12 56 19 AM" src="https://github.com/user-attachments/assets/cf763ad3-7c87-48de-9670-4d202b8e07cc" />
 
 
+Research Paper
+
+https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
+
+
 
 Introduction to LLM Architecture (GPT)
 
