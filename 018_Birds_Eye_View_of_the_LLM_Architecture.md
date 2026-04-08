@@ -17,7 +17,7 @@
 
                  ↓
 
-Token Embeddings + Positional Embeddings
+    Token Embeddings + Positional Embeddings
 
                  ↓
 
