@@ -25,6 +25,9 @@ Learns multiple patterns:
 ## Multi-Head Attention (Concept)
 
 🔁 For each head:
+
 Compute Q, K, V
+
 Compute attention
+
 Get context vector
