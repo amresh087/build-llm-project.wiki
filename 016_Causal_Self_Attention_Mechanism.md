@@ -125,7 +125,7 @@ After output (optional)
 ## Example (50% dropout)
 
 
-<img width="700" height="300" alt="Screenshot 2026-04-08 at 1 52 18 PM" src="https://github.com/user-attachments/assets/6dd6f35b-619a-4b1c-a03e-2a1dbe2b8eed" />
+<img width="500" height="200" alt="Screenshot 2026-04-08 at 1 52 18 PM" src="https://github.com/user-attachments/assets/6dd6f35b-619a-4b1c-a03e-2a1dbe2b8eed" />
 
 Dropout Algo is used in DL for underfinting and overfiting problem.
 
