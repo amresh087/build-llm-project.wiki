@@ -1,3 +1,6 @@
+
+<img width="696" height="417" alt="Screenshot 2026-04-08 at 11 26 26 PM" src="https://github.com/user-attachments/assets/90e8df9b-c3ea-4b57-99e4-495c34b4d421" />
+
 ## What is Multi-Head Attention?
 💡 Core Idea
 
