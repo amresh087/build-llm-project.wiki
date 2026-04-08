@@ -127,8 +127,11 @@ After output (optional)
 
 <img width="710" height="500" alt="Screenshot 2026-04-08 at 1 52 18 PM" src="https://github.com/user-attachments/assets/6dd6f35b-619a-4b1c-a03e-2a1dbe2b8eed" />
 
-Dropout Algo is used in DL for underfinting and overfiting problem.
+Randomly sets ~50% weights to 0
 
+Remaining weights scaled up
+
+Dropout Algo is used in DL for underfinting and overfiting problem.
 
 <img width="500" height="200" alt="Screenshot 2026-04-08 at 2 22 05 PM" src="https://github.com/user-attachments/assets/c4e5322f-8a98-4e61-8394-f173a57a89d5" />
 
@@ -139,16 +142,9 @@ This leads to co-dependency, where not all neurons learn properly.
 To solve this, we use Dropout. Dropout randomly deactivates (turns off) some neurons during training. Because of this, all neurons are forced to learn and handle the task independently.
 
 As a result:
-
-The model becomes more robust
-
-Overfitting is reduced
-
-Generalization improves
-
-Randomly sets ~50% weights to 0
-
-Remaining weights scaled up
+1. The model becomes more robust
+1. Overfitting is reduced
+1. Generalization improves
 
 ## Batch Processing
 
