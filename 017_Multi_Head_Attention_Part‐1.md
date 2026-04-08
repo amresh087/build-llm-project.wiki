@@ -66,6 +66,23 @@ Concatenation is done along last dimension
 
 Number of rows stays same
 
+
+
+mean Concatenation is not addtion it is touching
+
+
+**Addition**
+
+<img width="445" height="215" alt="Screenshot 2026-04-08 at 11 36 50 PM" src="https://github.com/user-attachments/assets/d999b9fc-809f-42aa-bfde-16a5e3bb9d2c" />
+
+**Concatenation**
+
+
+<img width="489" height="390" alt="Screenshot 2026-04-08 at 11 38 22 PM" src="https://github.com/user-attachments/assets/5d12639f-83d6-4f54-b073-22c2699f17f0" />
+
+
+
+
 ## Implementation Idea
 
 Step 1: Create multiple attention heads
