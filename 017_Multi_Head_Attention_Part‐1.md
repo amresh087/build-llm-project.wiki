@@ -31,3 +31,17 @@ Compute Q, K, V
 Compute attention
 
 Get context vector
+
+## Example: 2 Heads
+
+Each head produces:
+
+(6, 2)
+
+After concatenation:
+
+(6, 4)
+
+👉 Formula:
+
+Final dimension = d_out × number_of_heads
