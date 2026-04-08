@@ -131,3 +131,66 @@ Parameters | ~124 Million
 
       Logits (Vocabulary Size)
 
+
+## What Are Logits?
+
+Raw output values (not probabilities yet)
+
+Later converted using Softmax
+
+logits → softmax → probabilities
+
+## Key Insight
+
+👉 For each token, model predicts:
+
+“What is the next word
+
+## Embedding Layer Details
+
+Token Embedding Matrix:
+
+Shape: (vocab_size × embedding_dim)
+
+Example: (50,257 × 768)
+
+👉 Acts as lookup table
+
+Positional Embedding Matrix:
+
+Shape: (context_length × embedding_dim)
+
+Example: (1024 × 768)
+
+## Forward Pass (Simplified)
+
+            Token IDs
+
+                ↓
+
+      Token Embedding Lookup
+
+               ↓
+
+      Add Positional Embedding
+
+              ↓
+
+          Dropout
+
+             ↓
+
+       Transformer Blocks
+
+             ↓
+
+        LayerNorm
+
+            ↓
+
+       Linear Layer
+
+            ↓
+
+         Logits
+
