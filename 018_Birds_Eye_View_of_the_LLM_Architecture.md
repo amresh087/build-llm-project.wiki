@@ -30,3 +30,12 @@
                 ↓
 
        Next Word Prediction
+
+
+## Key Concept: Context Vectors
+
+Embeddings = meaning of word
+
+Context vectors = meaning + relationship with other words
+
+👉 Generated using Multi-Head Attention
