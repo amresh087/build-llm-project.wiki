@@ -1,4 +1,8 @@
- Introduction to LLM Architecture (GPT)
+ 
+<img width="1038" height="432" alt="Screenshot 2026-04-09 at 12 46 43 AM" src="https://github.com/user-attachments/assets/63a67d30-6618-47d1-b40a-8dd64613dd5f" />
+
+
+Introduction to LLM Architecture (GPT)
 
 👉 Bird’s-eye view of how everything connects
 
