@@ -2,6 +2,10 @@
 <img width="1038" height="432" alt="Screenshot 2026-04-09 at 12 46 43 AM" src="https://github.com/user-attachments/assets/63a67d30-6618-47d1-b40a-8dd64613dd5f" />
 
 
+<img width="626" height="521" alt="Screenshot 2026-04-09 at 12 56 19 AM" src="https://github.com/user-attachments/assets/cf763ad3-7c87-48de-9670-4d202b8e07cc" />
+
+
+
 Introduction to LLM Architecture (GPT)
 
 👉 Bird’s-eye view of how everything connects
