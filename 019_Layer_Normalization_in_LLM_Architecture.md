@@ -40,6 +40,40 @@ Capture relationships between words
       Multi-head attention finds relationships, but it does NOT know order.
       Positional embedding gives the order (sequence).
 
+### What Multi-Head Attention Does
+
+It learns: Which words are related. How strongly they influence each other
+
+Example:
+      "dog bites man"
+
+Attention can learn:
+
+"dog" → related to "bites"
+
+"man" → related to "bites"
+
+✅ So yes — it captures relationships
+
+### But what it DOESN’T know
+
+Attention treats input like a set (bag of words)
+
+So these look SAME to attention:
+
+"dog bites man"
+"man bites dog"
+
+👉 Relationships exist in both
+
+👉 But meaning is completely different ❌
+
+### Role of Positional Embedding
+
+Positional embedding adds:
+
+👉 "Who comes first, second, third..."
+
 ## LLM Architecture (Bird’s Eye View)
 
        Input Text
