@@ -189,8 +189,9 @@
 <hr data-start="2906" data-end="2909">
 <h2 data-start="2911" data-end="2952"><strong data-start="2914" data-end="2952">⚖️ Absolute vs Relative Comparison</strong></h2>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+
 Feature | Absolute | Relative
--- | -- | --
+  --    |  --      |  --
 Exact position info | ✅ | ❌
 Long sequence generalization | ❌ | ✅
 Used in GPT models | ✅ | ❌
