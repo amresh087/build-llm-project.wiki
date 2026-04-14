@@ -66,3 +66,18 @@ For each layer output:
 📌 Formula
 
 <img width="405" height="191" alt="Screenshot 2026-04-14 at 8 05 23 PM" src="https://github.com/user-attachments/assets/284d48c1-58ec-4f19-b26c-e14853aea68b" />
+
+## 🔍 Example
+
+Given outputs:
+
+x = [1.1, 0.8, 2.3, 4.4]
+
+Steps:
+
+1. Compute mean = 2.15
+1. Compute variance
+1. Apply normalization
+### 🎯 Result:
+Mean ≈ 0
+Variance ≈ 1
