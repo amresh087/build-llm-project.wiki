@@ -46,3 +46,14 @@ Training deep neural networks can be unstable due to:
 ### 3. Internal Covariate Shift
 * Input distribution to layers keeps changing during training
 * Slows down convergence
+
+## ✅ Benefits of Layer Normalization
+
+Benefit    |    Explanation
+--         |    --
+Stable Training | Prevents exploding/vanishing gradients
+Faster Convergence | Reduces internal covariate shift
+Batch Independent | Works even with small batch sizes
+Better for Transformers | Ideal for sequential models like GPT
+
+</div></div>
