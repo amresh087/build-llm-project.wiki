@@ -194,6 +194,7 @@ do not confuse every token having multiple features
 <img width="700" height="400" alt="Screenshot 2026-04-14 at 7 24 43 PM" src="https://github.com/user-attachments/assets/aab75e3f-fa00-43f4-869b-25dc615cbd21" />
 
 
+<img width="700" height="400" alt="Screenshot 2026-04-14 at 7 26 37 PM" src="https://github.com/user-attachments/assets/41301b67-a686-4349-beba-73f0ed684bb5" />
 
 
 
