@@ -43,6 +43,9 @@ In GPT models, Layer Normalization appears multiple times inside Transformer blo
 **After apply Normalization we will get mean will be 0 and variance will be 1**
 
 
+<img width="700" height="400" alt="Screenshot 2026-04-15 at 1 32 16 AM" src="https://github.com/user-attachments/assets/1b231063-2f39-4697-947a-b6ba32ffbab6" />
+
+
 
 Training deep neural networks can be unstable due to:
 
