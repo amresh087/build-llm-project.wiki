@@ -64,3 +64,5 @@ For each layer output:
 1. Compute Variance (σ²)
 1. Normalize each value
 📌 Formula
+
+<img width="405" height="191" alt="Screenshot 2026-04-14 at 8 05 23 PM" src="https://github.com/user-attachments/assets/284d48c1-58ec-4f19-b26c-e14853aea68b" />
