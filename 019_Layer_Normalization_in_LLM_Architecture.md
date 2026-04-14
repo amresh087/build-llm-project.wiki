@@ -80,3 +80,20 @@ Steps:
 ### 🎯 Result:
 Mean ≈ 0
 Variance ≈ 1
+
+## 🧪 Batch-Level Behavior
+
+For a batch:
+
+* Each row is normalized independently
+* Normalization is applied across features (columns)
+
+Example:
+
+Batch shape: (2, 5)
+Output shape: (2, 6)
+
+Each row:
+
+* Mean → 0
+* Variance → 1
