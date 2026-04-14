@@ -155,6 +155,38 @@ go down ⬇️ faster or slower
 Forword is responsible to return next word or you can say it is predicting next word and return back to you
 
 
+Forword method is return called **logits**
+
+### Let us explain logits
+
+Logits = raw output scores from a model (before converting to probabilities)
+
+In simple terms:
+
+The model does NOT directly give probabilities
+
+It first gives scores → called logits
+
+### Simple Example
+
+Input:
+
+    "I love"
+
+Model output (logits):
+
+       you   → 2.5  
+       pizza → 1.2  
+       code  → 0.5
+
+👉 These are not probabilities
+
+👉 Just raw scores
+
+
+
+<img width="483" height="432" alt="Screenshot 2026-04-14 at 7 15 32 PM" src="https://github.com/user-attachments/assets/793153df-435f-4167-a99b-1e8458b62301" />
+
 
 
 
