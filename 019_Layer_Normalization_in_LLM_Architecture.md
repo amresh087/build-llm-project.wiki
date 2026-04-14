@@ -37,6 +37,10 @@ Richer than embeddings
 
 Capture relationships between words
 
+**Multi-head attention finds relationships, but it does NOT know order.**
+
+**Positional embedding gives the order (sequence).**
+
 ## LLM Architecture (Bird’s Eye View)
 
        Input Text
