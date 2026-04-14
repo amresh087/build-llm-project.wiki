@@ -91,6 +91,7 @@ For a batch:
 Example:
 
 Batch shape: (2, 5)
+
 Output shape: (2, 6)
 
 Each row:
