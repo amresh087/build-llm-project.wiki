@@ -187,6 +187,13 @@ Model output (logits):
 
 ## Let us know how internal work logits
 
+logits will check in all vocabalry mean token size=vocabalry size
+
+do not confuse every token having multiple features
+
+<img width="700" height="400" alt="Screenshot 2026-04-14 at 7 24 43 PM" src="https://github.com/user-attachments/assets/aab75e3f-fa00-43f4-869b-25dc615cbd21" />
+
+
 
 
 
