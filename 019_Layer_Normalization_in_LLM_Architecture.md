@@ -138,5 +138,24 @@ Normalization Axis | Features | Batch
 * Works with variable sequence lengths
 * Better for distributed training
 
+## 📌 Where It Appears in GPT
+
+Layer Normalization is used:
+
+1. Before Multi-Head Attention
+1. After Multi-Head Attention
+1. Before Output Layer
+
+👉 Total: 3 times per Transformer block flow
+
+## 🧩 Summary
+* Layer Normalization ensures:
+   *  Mean = 0
+   *  Variance = 1
+* Stabilizes training
+* Prevents gradient issues
+* Speeds up convergence
+* Essential in Transformer architecture
+
 
 
