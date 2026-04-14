@@ -120,4 +120,4 @@ Layer Normalization includes two trainable parameters:
 <img width="554" height="156" alt="Screenshot 2026-04-14 at 8 12 28 PM" src="https://github.com/user-attachments/assets/40d9d87b-f635-4a45-8d1c-7c51f3efc9e4" />
 
 
-<img width="554" height="378" alt="Screenshot 2026-04-14 at 8 15 07 PM" src="https://github.com/user-attachments/assets/2be8860c-9a60-44a0-bed2-bbbcd1a0f226" />
+<img width="500" height="300" alt="Screenshot 2026-04-14 at 8 15 07 PM" src="https://github.com/user-attachments/assets/2be8860c-9a60-44a0-bed2-bbbcd1a0f226" />
