@@ -199,3 +199,6 @@ Now comes gradient 👇
 👉 We calculate:
 
 “How much each weight affected the loss?”
+
+
+If Gradient magnitude is big training is unstable if Gradient magnitude then it is good
