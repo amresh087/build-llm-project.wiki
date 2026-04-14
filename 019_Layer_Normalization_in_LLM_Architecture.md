@@ -17,6 +17,10 @@ Example:
 
       token_id → 768-dimensional vector
 
+<img width="400" height="200" alt="Screenshot 2026-04-14 at 6 36 44 PM" src="https://github.com/user-attachments/assets/1b8617eb-3850-4a6e-8e91-e0ff80f54523" />
+
+<img width="400" height="200" alt="Screenshot 2026-04-14 at 6 37 25 PM" src="https://github.com/user-attachments/assets/cab87c80-1d9e-4225-99e7-fc4a9d2d2ea6" />
+
 ### 3. Positional Embeddings
 
 Adds position awareness
@@ -25,8 +29,7 @@ Important because transformers don’t understand sequence order naturally
 
 **Positional Embeddings is really depend on context size**
 
-<img width="409" height="299" alt="Screenshot 2026-04-14 at 6 34 07 PM" src="https://github.com/user-attachments/assets/c4fe07d7-8df2-4758-ad06-0887a261b323" />
-
+<img width="400" height="200" alt="Screenshot 2026-04-14 at 6 52 11 PM" src="https://github.com/user-attachments/assets/5be1eb2f-1143-4e46-9501-afa41a71cd12" />
 
 ### 4. Attention Mechanism (Core Concept)
 
