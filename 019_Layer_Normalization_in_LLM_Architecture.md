@@ -1,7 +1,4 @@
 
-<img width="700" height="400" alt="Screenshot 2026-04-14 at 2 55 27 PM" src="https://github.com/user-attachments/assets/e6916873-53b6-4504-ace8-4fb12336fc9a" />
-
-
 ## Overview
 
 Layer Normalization is a core component of Transformer-based architectures such as GPT. It is used to stabilize and accelerate training by normalizing the outputs of neural network layers.
@@ -161,5 +158,42 @@ Layer Normalization is used:
 * Speeds up convergence
 * Essential in Transformer architecture
 
+# How neural networks Trained
 
+<img width="700" height="400" alt="Screenshot 2026-04-14 at 2 55 27 PM" src="https://github.com/user-attachments/assets/e6916873-53b6-4504-ace8-4fb12336fc9a" />
 
+## Gradient = how much each weight contributed to the error
+
+👉 It tells:
+
+* Which weight is wrong
+* How much to change it
+* In which direction
+
+## 1️⃣ Forward Pass
+
+`Input → Hidden Layers → Output`
+
+Model makes prediction
+
+Example:
+
+`Input → [Layer1] → [Layer2] → Output`
+
+## 2️⃣ Compute Loss
+
+Compare prediction vs actual value
+
+Example:
+
+* Predicted = 0.8  
+* Actual = 1  
+* Loss = error
+
+## 3️⃣ Backward Pass (Gradient Calculation)
+
+Now comes gradient 👇
+
+👉 We calculate:
+
+“How much each weight affected the loss?”
