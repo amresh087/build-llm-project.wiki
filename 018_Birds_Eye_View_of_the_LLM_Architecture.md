@@ -72,38 +72,6 @@ The Transformer Block is the core building unit of LLM.
 
 <img width="712" height="693" alt="Screenshot 2026-04-09 at 1 13 35 AM" src="https://github.com/user-attachments/assets/77bae752-325c-44c7-b891-8573b0feedfc" />
 
-## Flow Inside Transformer Block
-
-        Input Embeddings
-
-              ↓
-
-          LayerNorm
-
-             ↓
-
-       Multi-Head Attention
-
-               ↓
-
-       Add (Residual Connection)
-
-              ↓
-
-         LayerNorm
-
-             ↓
-
-    Feed Forward Network (GELU)
-
-             ↓
-
-     Add (Residual Connection)
-
-              ↓
-
-           Output
-
 
 ## GPT-2 Configuration
 
