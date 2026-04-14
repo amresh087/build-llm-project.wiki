@@ -56,4 +56,11 @@ Faster Convergence | Reduces internal covariate shift
 Batch Independent | Works even with small batch sizes
 Better for Transformers | Ideal for sequential models like GPT
 
-</div></div>
+## ⚙️ Core Idea of Layer Normalization
+
+For each layer output:
+
+1. Compute Mean (μ)
+1. Compute Variance (σ²)
+1. Normalize each value
+📌 Formula
