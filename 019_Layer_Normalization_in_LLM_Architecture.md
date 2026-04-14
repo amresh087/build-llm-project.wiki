@@ -29,3 +29,20 @@ In GPT models, Layer Normalization appears multiple times inside Transformer blo
 * Before attention
 * After attention
 * Before output layer
+
+
+## Why Do We Need Layer Normalization?
+
+Training deep neural networks can be unstable due to:
+
+### 1. Vanishing Gradient Problem
+* Gradients become too small
+* Learning stops
+
+### 2. Exploding Gradient Problem
+* Gradients become too large
+* Training becomes unstable
+
+### 3. Internal Covariate Shift
+* Input distribution to layers keeps changing during training
+* Slows down convergence
