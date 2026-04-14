@@ -1,3 +1,76 @@
+## What You Have Learned So Far
+
+### 1. Tokenization
+
+Converts raw text into tokens
+
+Example:
+
+       "Every effort moves you"
+     → ["Every", "effort", "moves", "you"]
+
+### 2. Token Embeddings
+
+Converts tokens → vectors
+
+Example:
+
+      token_id → 768-dimensional vector
+
+### 3. Positional Embeddings
+
+Adds position awareness
+
+Important because transformers don’t understand sequence order naturally
+
+### 4. Attention Mechanism (Core Concept)
+
+Self-attention
+
+Causal attention
+
+Multi-head attention
+
+👉 Output: Context Vectors
+
+Richer than embeddings
+
+Capture relationships between words
+
+## LLM Architecture (Bird’s Eye View)
+
+       Input Text
+            ↓ 
+       Tokenization
+            ↓
+       Token IDs
+            ↓
+      Token Embedding + Positional Embedding
+            ↓
+      Transformer Blocks (multiple layers)
+            ↓
+      Output Layer (Logits)
+            ↓
+      Next Token Prediction
+
+
+## Key Idea
+
+     LLM = Deep Neural Network made of stacked Transformer Blocks
+
+## Transformer Block (Core Building Unit)
+
+Each Transformer Block contains:
+
+1. Layer Normalization
+1. Masked Multi-Head Attention
+1. Dropout
+1. Residual (Shortcut) Connection
+1. Feed Forward Neural Network
+1. GELU Activation
+1. Another Dropout + Residual
+
+
 
 <img width="698" height="690" alt="Screenshot 2026-04-14 at 3 39 20 PM" src="https://github.com/user-attachments/assets/639b13e1-64f2-4861-b6ac-5f0e0e541dd1" />
 
