@@ -23,6 +23,8 @@ Adds position awareness
 
 Important because transformers don’t understand sequence order naturally
 
+**Positional Embeddings is really depend on context size**
+
 ### 4. Attention Mechanism (Core Concept)
 
 Self-attention
