@@ -121,3 +121,22 @@ Layer Normalization includes two trainable parameters:
 
 
 <img width="500" height="300" alt="Screenshot 2026-04-14 at 8 15 07 PM" src="https://github.com/user-attachments/assets/2be8860c-9a60-44a0-bed2-bbbcd1a0f226" />
+
+
+## 🔄 Layer Normalization vs Batch Normalization
+
+Feature | Layer Norm | Batch Norm
+  --    | --         |      --
+Depends on Batch Size | ❌ No | ✅ Yes
+Works with Small Batches | ✅ Yes | ❌ No
+Used in Transformers | ✅ Yes | ❌ Rare
+Normalization Axis | Features | Batch
+
+
+## 👉 Layer Norm is preferred in LLMs because
+
+* Works with variable sequence lengths
+* Better for distributed training
+
+
+
