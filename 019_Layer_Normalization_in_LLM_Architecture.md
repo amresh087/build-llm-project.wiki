@@ -183,9 +183,9 @@ Model output (logits):
 
 👉 Just raw scores
 
-
-
 <img width="483" height="432" alt="Screenshot 2026-04-14 at 7 15 32 PM" src="https://github.com/user-attachments/assets/793153df-435f-4167-a99b-1e8458b62301" />
+
+## Let us know how internal work logits
 
 
 
