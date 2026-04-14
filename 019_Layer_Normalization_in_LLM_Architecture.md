@@ -37,9 +37,8 @@ Richer than embeddings
 
 Capture relationships between words
 
-**Multi-head attention finds relationships, but it does NOT know order.**
-
-**Positional embedding gives the order (sequence).**
+      Multi-head attention finds relationships, but it does NOT know order.
+      Positional embedding gives the order (sequence).
 
 ## LLM Architecture (Bird’s Eye View)
 
@@ -73,7 +72,6 @@ Each Transformer Block contains:
 1. Feed Forward Neural Network
 1. GELU Activation
 1. Another Dropout + Residual
-
 
 
 <img width="698" height="690" alt="Screenshot 2026-04-14 at 3 39 20 PM" src="https://github.com/user-attachments/assets/639b13e1-64f2-4861-b6ac-5f0e0e541dd1" />
