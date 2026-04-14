@@ -38,6 +38,9 @@ In GPT models, Layer Normalization appears multiple times inside Transformer blo
 
 <img width="700" height="500" alt="Screenshot 2026-04-15 at 1 19 31 AM" src="https://github.com/user-attachments/assets/04a85f68-13a0-46fd-9ca7-a5346527cff8" />
 
+<img width="700" height="323" alt="Screenshot 2026-04-15 at 1 23 39 AM" src="https://github.com/user-attachments/assets/cacefa60-9152-461b-a395-200003f104f1" />
+
+
 
 Training deep neural networks can be unstable due to:
 
