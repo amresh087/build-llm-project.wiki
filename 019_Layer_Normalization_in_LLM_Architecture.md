@@ -34,6 +34,11 @@ In GPT models, Layer Normalization appears multiple times inside Transformer blo
 
 ## Why Do We Need Layer Normalization?
 
+
+
+<img width="700" height="500" alt="Screenshot 2026-04-15 at 1 19 31 AM" src="https://github.com/user-attachments/assets/04a85f68-13a0-46fd-9ca7-a5346527cff8" />
+
+
 Training deep neural networks can be unstable due to:
 
 ### 1. Vanishing Gradient Problem
