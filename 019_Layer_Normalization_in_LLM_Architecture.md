@@ -25,6 +25,9 @@ Important because transformers don’t understand sequence order naturally
 
 **Positional Embeddings is really depend on context size**
 
+<img width="409" height="299" alt="Screenshot 2026-04-14 at 6 34 07 PM" src="https://github.com/user-attachments/assets/c4fe07d7-8df2-4758-ad06-0887a261b323" />
+
+
 ### 4. Attention Mechanism (Core Concept)
 
 Self-attention
