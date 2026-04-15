@@ -34,6 +34,7 @@ In GPT models, Layer Normalization appears multiple times inside Transformer blo
 
 ## Why Do We Need Layer Normalization?
 
+<img width="700" height="300" alt="Screenshot 2026-04-15 at 12 42 23 PM" src="https://github.com/user-attachments/assets/2b032ee4-76b5-472e-ba79-2360b2f7f3e5" />
 
 
 <img width="700" height="500" alt="Screenshot 2026-04-15 at 1 19 31 AM" src="https://github.com/user-attachments/assets/04a85f68-13a0-46fd-9ca7-a5346527cff8" />
