@@ -135,7 +135,7 @@ Layer Normalization includes two trainable parameters:
 <img width="554" height="156" alt="Screenshot 2026-04-14 at 8 12 28 PM" src="https://github.com/user-attachments/assets/40d9d87b-f635-4a45-8d1c-7c51f3efc9e4" />
 
 
-<img width="500" height="300" alt="Screenshot 2026-04-14 at 8 15 07 PM" src="https://github.com/user-attachments/assets/2be8860c-9a60-44a0-bed2-bbbcd1a0f226" />
+<img width="600" height="300" alt="Screenshot 2026-04-14 at 8 15 07 PM" src="https://github.com/user-attachments/assets/2be8860c-9a60-44a0-bed2-bbbcd1a0f226" />
 
 
 ## 🔄 Layer Normalization vs Batch Normalization
@@ -220,6 +220,9 @@ Now comes gradient 👇
 
 
 ## 📌 What is ReLU?
+
+
+<img width="670" height="425" alt="Screenshot 2026-04-15 at 12 53 38 PM" src="https://github.com/user-attachments/assets/74879aa8-0aa9-4aad-a64d-1a538ea7368c" />
 
 ReLU is an activation function used in neural networks to introduce non-linearity.
 
