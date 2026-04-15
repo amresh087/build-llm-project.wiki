@@ -46,7 +46,33 @@ In GPT models, Layer Normalization appears multiple times inside Transformer blo
 
 <img width="700" height="400" alt="Screenshot 2026-04-15 at 1 32 16 AM" src="https://github.com/user-attachments/assets/1b231063-2f39-4697-947a-b6ba32ffbab6" />
 
+### 🧠 Correct Understanding
+### 🔷 nn.Linear(5, 6) means:
+* 👉 5 input features
+* 👉 6 neurons
+* 👉 each neuron sees ALL 5 inputs
 
+### 📐 What each neuron actually does
+
+Each neuron computes:
+
+<img width="591" height="198" alt="Screenshot 2026-04-15 at 2 16 33 PM" src="https://github.com/user-attachments/assets/acebdc64-b751-4e18-9ca6-3e13e06312f4" />
+
+Each neuron learns 1 pattern from all 5 inputs
+
+### 🔢 So what are 6 neurons doing?
+Each neuron learns a different pattern
+
+Neuron | Learns
+--     |  --
+1 | pattern A from 5 inputs
+2 | pattern B from 5 inputs
+3 | pattern C from 5 inputs
+4 | pattern D from 5 inputs
+5 | pattern E from 5 inputs
+6 | pattern F from 5 inputs
+
+</div></div>
 
 Training deep neural networks can be unstable due to:
 
