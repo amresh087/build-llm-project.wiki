@@ -216,3 +216,47 @@ Now comes gradient 👇
 
 
         If Gradient magnitude is big training is unstable if Gradient magnitude then it is good
+
+
+
+## 📌 What is ReLU?
+
+ReLU is an activation function used in neural networks to introduce non-linearity.
+
+It decides:
+👉 “Should this neuron fire or not?”
+
+### 📐 Formula
+
+ReLU(x)=max(0,x)
+
+### 🧠 Meaning of Formula
+
+If input is positive → keep it 
+
+If input is negative → make it 0
+
+📊 Example
+
+Input (x) | ReLU(x)
+ --       |   --
+-3 | 0
+-1 | 0
+0 | 0
+2 | 2
+5 | 5
+
+
+non-linear transformation
+
+👉 So stacking layers becomes powerful:
+
+* can learn curves
+* patterns
+* complex decision boundaries
+
+### 🧠 Simple analogy
+* Linear network = ruler 📏
+  *   Only straight lines
+* Non-linear network = flexible wire 🧵
+  *   Can bend and fit any shape
