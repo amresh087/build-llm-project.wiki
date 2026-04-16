@@ -300,3 +300,29 @@ Another way to think:
 * dim=0 → go vertically ↓
 * dim=1 → go horizontally →
 * dim=-1 → last direction
+
+### 🎓 Student Marks Sheet Example
+        [
+          [80, 70, 90],   ← Student A
+          [60, 85, 75]    ← Student B
+        ]
+
+Rows → Students
+
+Columns → Subjects (Math, Science, English)
+
+
+## 🔍 What each dim means
+### ✅ dim = 0 → ↓ Compare students (vertical)
+
+👉 Look down the column
+
+Math:    80 vs 60
+Science: 70 vs 85
+English: 90 vs 75
+
+ You are comparing Student A vs Student B Per subject
+
+🧠 Meaning:
+
+“Across students”
