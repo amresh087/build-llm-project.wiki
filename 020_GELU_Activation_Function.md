@@ -34,3 +34,21 @@ For negative 𝑥
 x: small non-zero values (not zero)
 
 👉 Meaning: Instead of abruptly cutting values (like ReLU), GELU smoothly scales them
+
+## 🧠 Feed Forward Neural Network (FFN)
+### 📌 Purpose
+* Processes each token independently
+* Enhances representation power
+* Works after attention layer
+
+## 🏗️ Architecture
+
+The FFN consists of:
+
+Input → Linear → GELU → Linear → Output
+
+## 🔢 Dimensions (Example from GPT-2)
+* Input embedding size: 768
+* Expanded size: 4 × 768 = 3072
+* Output size: 768
+
