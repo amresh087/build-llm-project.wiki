@@ -110,3 +110,30 @@ Think of a team solving a problem:
 
 * Expansion = everyone gives ideas
 * Contraction = best ideas are selected
+
+
+### 🔹 Key Difference (Very Important)
+Component | What it does
+--        |    --
+Feed Forward Network | Modifies internal features of one token
+Multi-Head Attention | Captures relationships between tokens
+
+### 🧠 Multi-Head Attention
+      "bank" looks at:
+      "approved"
+      "loan"
+Understands meaning = financial institution
+
+👉 Context understanding happens here
+
+### 🔧 Feed Forward Network
+* Takes token "bank" (vector of size 768)
+* Modifies its internal representation:
+   * Enhances relevant features
+   * Suppresses irrelevant ones
+
+👉 No interaction with other tokens here
+
+### 🔹 Simple Analogy
+* Attention = conversation between words
+* FFN = internal thinking of each word
