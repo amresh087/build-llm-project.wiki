@@ -103,3 +103,10 @@ Together:
 * Contraction filters them
 
 👉 This leads to richer feature learning
+
+### 🔹 Real-world analogy
+
+Think of a team solving a problem:
+
+* Expansion = everyone gives ideas
+* Contraction = best ideas are selected
