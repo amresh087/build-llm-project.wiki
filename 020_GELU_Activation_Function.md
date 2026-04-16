@@ -59,4 +59,4 @@ Input → Linear → GELU → Linear → Output
 * Output size: 768
 
 
-<img width="1028" height="389" alt="Screenshot 2026-04-16 at 3 58 39 PM" src="https://github.com/user-attachments/assets/d896162b-b556-4862-b10a-334508fe1db7" />
+<img width="653" height="457" alt="Screenshot 2026-04-16 at 4 29 52 PM" src="https://github.com/user-attachments/assets/154b8d58-44d8-45af-856f-f46d91827e0d" />
