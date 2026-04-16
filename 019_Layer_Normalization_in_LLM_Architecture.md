@@ -289,3 +289,14 @@ non-linear transformation
   *   Only straight lines
 * Non-linear network = flexible wire 🧵
   *   Can bend and fit any shape
+
+
+## 🎯 Key Rule
+
+👉 dim = the axis you reduce or operate along
+
+Another way to think:
+
+* dim=0 → go vertically ↓
+* dim=1 → go horizontally →
+* dim=-1 → last direction
