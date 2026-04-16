@@ -211,4 +211,8 @@ Inside a Transformer architecture:
 
 👉 “Keep only useful info”
 
+# Linear Layer
+
+ we can say adding neuron. if we are adding more neuron then more fature and more pattern
+
 
