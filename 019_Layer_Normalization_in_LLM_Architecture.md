@@ -351,3 +351,8 @@ dim = -1 == dim = 1
 ### 🧠 Meaning:
 
 “Go inside each row and compare values”
+
+
+## keepdim=TRUE
+
+mean data wil show like matrix if you put false then 
