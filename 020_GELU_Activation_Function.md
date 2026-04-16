@@ -141,3 +141,19 @@ Understands meaning = financial institution
 * FFN = internal thinking of each word
 
 
+## 🔹 What is a Linear Layer? (Easy Way)
+
+Think of a linear layer like a smart mixer.
+
+* 👉 You give it numbers (your token vector),
+* 👉 It mixes them using learned rules,
+* 👉 And gives you new numbers.
+
+Mathematically it is:
+
+      𝑦=𝑊𝑥+𝑏
+
+
+<img width="776" height="246" alt="Screenshot 2026-04-16 at 11 27 52 PM" src="https://github.com/user-attachments/assets/f339329c-a8a4-42b4-9fa2-417c2e078dd9" />
+
+
