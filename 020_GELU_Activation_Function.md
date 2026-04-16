@@ -80,7 +80,7 @@ Dimension = 512
 
 1. Expansion
 
-       512 → 2048. mean input*4
+       512 → 2048 mean input*4 () when we are expansion mean adding more neuron if more neuron then it will capture more feature
 
 2. Non-linearity (ReLU/GELU)
 
@@ -89,3 +89,17 @@ Adds complexity (important!)
 3. Contraction
 
      2048 → 512
+
+### 🔹 Why this works (key insight)
+
+Without expansion:
+* Model is limited → less expressive
+
+Without contraction:
+* Model becomes noisy and inefficient
+
+Together:
+* Expansion explores possibilities
+* Contraction filters them
+
+👉 This leads to richer feature learning
