@@ -326,3 +326,28 @@ Columns → Subjects (Math, Science, English)
 ### 🧠 Meaning:
 
 “Across students”
+
+### ✅ dim = 1 → → Compare subjects (horizontal)
+
+👉 Look across the row
+
+* Student A: 80 → 70 → 90
+* Student B: 60 → 85 → 75
+
+✔️ You are comparing subjects within a student
+
+### 🧠 Meaning:
+
+“Within each student”
+
+### ✅ dim = -1 → same as dim = 1
+
+👉 Last dimension = subjects
+
+✔️ So:
+
+dim = -1 == dim = 1
+
+### 🧠 Meaning:
+
+“Go inside each row and compare values”
