@@ -317,12 +317,12 @@ Columns → Subjects (Math, Science, English)
 
 👉 Look down the column
 
-Math:    80 vs 60
-Science: 70 vs 85
-English: 90 vs 75
+* Math:    80 vs 60
+* Science: 70 vs 85
+* English: 90 vs 75
 
  You are comparing Student A vs Student B Per subject
 
-🧠 Meaning:
+### 🧠 Meaning:
 
 “Across students”
