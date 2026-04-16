@@ -137,3 +137,5 @@ Understands meaning = financial institution
 ### 🔹 Simple Analogy
 * Attention = conversation between words
 * FFN = internal thinking of each word
+
+<img width="700" height="500" alt="Screenshot 2026-04-16 at 11 17 27 PM" src="https://github.com/user-attachments/assets/7b67a3ec-e340-4c8a-afba-db31dc2b7467" />
