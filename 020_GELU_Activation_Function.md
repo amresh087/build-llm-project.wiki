@@ -156,4 +156,59 @@ Mathematically it is:
 
 <img width="776" height="246" alt="Screenshot 2026-04-16 at 11 27 52 PM" src="https://github.com/user-attachments/assets/f339329c-a8a4-42b4-9fa2-417c2e078dd9" />
 
+## 🔹 Simple Analogy
+
+### 🎨 Like mixing colors
+
+Input:
+
+* Red = 1
+* Blue = 2
+* Green = 3
+
+Linear layer:
+
+Mixes them in different proportions
+
+Output:
+
+* Purple-ish = 4.5
+* Dark tone = -1.2
+* Bright tone = 7.8
+
+👉 Each output is a combination of all inputs
+
+## 🔹 In Neural Network (Token Example)
+
+A token (word) is like:
+
+     [768 numbers]
+
+Linear layer does:
+* Takes all 768 numbers
+* Mixes them
+* Produces new numbers
+
+👉 It changes how the model “understands” the word
+
+### 🔹 In Feed Forward Network
+
+Inside a Transformer architecture:
+
+### Step 1: First Linear Layer (Expand)
+
+768 → 3072
+
+👉 “Let’s think in more detail”
+
+### Step 2: Activation
+
+👉 Adds intelligence (non-linearity)
+
+### Step 3: Second Linear Layer (Shrink)
+
+3072 → 768
+
+👉 “Keep only useful info”
+
 
