@@ -3,6 +3,9 @@
 <img width="700" height="400" alt="Screenshot 2026-04-16 at 3 45 09 PM" src="https://github.com/user-attachments/assets/5a14e3ce-c104-4489-96c8-3cd0f4beb83e" />
 
 
+<img width="700" height="324" alt="Screenshot 2026-04-16 at 3 50 44 PM" src="https://github.com/user-attachments/assets/2e3a5ee4-9032-4ebf-927e-2867e529396b" />
+
+
 
 ## ⚡ GELU Activation Function
 ### 📌 Definition
