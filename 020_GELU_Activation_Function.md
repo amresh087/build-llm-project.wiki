@@ -60,3 +60,32 @@ Input → Linear → GELU → Linear → Output
 
 
 <img width="653" height="457" alt="Screenshot 2026-04-16 at 4 29 52 PM" src="https://github.com/user-attachments/assets/154b8d58-44d8-45af-856f-f46d91827e0d" />
+
+
+## What “expansion and contraction” means
+
+In neural networks (especially modern architectures), this usually refers to:
+
+### Expansion: Increasing the dimensionality (more neurons/features)
+
+### Contraction: Reducing dimensionality (compressing information)
+
+In a Transformer architecture, this happens inside the feed-forward layer:
+
+### Step-by-step flow:
+
+Input vector:
+
+Dimension = 512
+
+1. Expansion
+
+       512 → 2048. mean input*4
+
+2. Non-linearity (ReLU/GELU)
+
+Adds complexity (important!)
+
+3. Contraction
+
+     2048 → 512
