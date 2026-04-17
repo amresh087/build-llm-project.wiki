@@ -242,5 +242,25 @@ L=(y−t)<sup>2</sup>
 
 👉 This measures error
 
+### 🔁 3. Backward Pass (Derivatives)
+
+Goal:
+
+👉 Find how loss changes w.r.t weight w
+
+### 🔥 Apply Chain Rule
+
+We compute:
+
+$\frac{dL}{dw}$​
+	​
+
+Using chain rule:
+
+$\frac{dL}{dw}=\frac{dL}{dy}.\frac{dy}{dz}.\frac{dz}{dw}$​
+
+
+
+
 
 
