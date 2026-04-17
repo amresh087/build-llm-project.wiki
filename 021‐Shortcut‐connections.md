@@ -141,3 +141,29 @@ If shortcut is disabled:
   * Layer 1: ~0.002 (near zero)
 
 👉 Vanishing gradient observed
+
+### With shortcut connections:
+* Gradients remain stable across layers
+* Example:
+  * Layer 4: ~1.32
+  * Layer 1: ~0.22
+
+👉 No vanishing gradient
+
+## 10. Key Benefits
+
+Shortcut connections:
+
+* Prevent vanishing gradients
+* Stabilize training in deep networks
+* Enable very deep architectures (ResNets, Transformers)
+* Improve optimization efficiency
+* Smooth loss landscape
+
+## 11. Importance in Transformers / GPT
+
+In Transformer models:
+
+* Every block uses residual connections
+* Essential for training large-scale LLMs
+* Enables stacking many layers without degradation
