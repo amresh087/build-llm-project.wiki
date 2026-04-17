@@ -234,4 +234,13 @@ Assume:
         y = output
 
 
+### 🔴 Loss Function
+
+Assume true value = t
+
+L=(y−t)2
+
+👉 This measures error
+
+
 
