@@ -1,3 +1,20 @@
+## Vanishing Gradient Problem (Simple Explanation)
+
+### 🔴 What is the problem?
+
+In deep networks:
+
+During backpropagation, gradients are passed from the output layer to earlier layers
+At each layer, gradients are multiplied by small values (often < 1)
+After many layers, the gradient becomes very close to zero
+
+👉 As a result:
+
+Early layers receive almost no learning signal
+They stop learning effectively
+
+The vanishing gradient problem is a common issue in training deep neural networks where the gradients become extremely small as they are propagated backward through layers.
+
 
 <img width="400" height="595" alt="Screenshot 2026-04-17 at 2 01 07 PM" src="https://github.com/user-attachments/assets/cf1ac550-2768-4ddb-a40e-c700a6ec3277" />
 
