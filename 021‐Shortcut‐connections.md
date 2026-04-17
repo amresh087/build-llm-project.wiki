@@ -60,6 +60,47 @@ They are represented by the “+” symbols in architecture diagrams:
                              ↓
                          Output
 
+
+<img width="955" height="727" alt="Screenshot 2026-04-17 at 4 38 24 PM" src="https://github.com/user-attachments/assets/e15a7422-aa1b-41fe-a492-151828a7e512" />
+
+
+<img width="955" height="642" alt="Screenshot 2026-04-17 at 5 29 57 PM" src="https://github.com/user-attachments/assets/5581c576-1db7-48c9-bcd0-e6ceb35ca584" />
+
+## Backpropagation (Simple Explanation)
+
+Backpropagation is the main algorithm used to train neural networks. It tells the network how to update its weights to reduce error.
+
+## 🧠 Core idea
+
+Backpropagation = “Learn from mistakes and correct weights backward”
+
+## 📌 Step-by-step process
+
+1. Forward pass
+
+* Input goes through the network layer by layer
+* Each layer applies weights + activation
+* Final output (prediction) is produced
+
+👉 Example: model predicts ₹80, actual is ₹100
+
+2. Loss calculation
+
+* We calculate error using a loss function
+* Example: difference between prediction and actual value
+
+👉 Loss = how wrong the model is
+
+3. Backward pass (Backpropagation)
+
+Now the magic happens:
+
+* Error is sent backward from output → input
+* Each weight gets a gradient (how much it contributed to error)
+* This uses chain rule of calculus
+
+
+
 ## 3. Why Shortcut Connections Are Needed
 ### 3.1 Vanishing Gradient Problem
 
@@ -76,7 +117,7 @@ The model fails to learn effectively in deep architectures.
 
 ## 4. Intuition of Vanishing Gradients
 
-During backpropagation:
+### During backpropagation:
 
 * Gradient flows from output → input
 * Each layer multiplies gradients
@@ -99,50 +140,7 @@ Shortcut connections:
 * Add the input of a layer directly to its output
 * Provide a direct path for gradients
 * Reduce dependency on deep multiplication chains
-### Core idea:
 
-Output = F(x) + x
-
-Where:
-
-F(x) = transformation by the layer
-
-x = original input (shortcut path)
-
-## 6. Mathematical Intuition
-
-Let:
-
-* Layer input: yl
-* Transformation: F(yl)
-
-Without shortcut:
-
-        y_{l+1} = F(y_l)
-
-With shortcut:
-
-      y_{l+1} = F(y_l) + y_l
-
-## Backpropagation effect:
-
-Using chain rule:
-
-       ∂L/∂y_l = ∂L/∂y_{l+1} * (∂F/∂y_l + 1)
-
-Key Insight:
-
-The “+1” term ensures gradient always flows
-
-Even if:
-
-* ∂F/∂y_l → 0
-
-Still:
-
-* Gradient ≠ 0
-
-👉 This prevents vanishing gradients.
 
 ## 7. Geometric Interpretation (Loss Landscape)
 
