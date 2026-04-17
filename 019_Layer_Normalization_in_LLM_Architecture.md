@@ -202,7 +202,7 @@ Layer Normalization is used:
 
 <img width="700" height="400" alt="Screenshot 2026-04-14 at 2 55 27 PM" src="https://github.com/user-attachments/assets/e6916873-53b6-4504-ace8-4fb12336fc9a" />
 
-## Gradient(Slope) = how much each weight contributed to the error
+## Gradient(Slope)ढलान / परिवर्तन की दर (rate of change) = how much each weight contributed to the error
 
 <img width="500" height="300" alt="Screenshot 2026-04-14 at 10 19 52 PM" src="https://github.com/user-attachments/assets/1570c25d-b1bc-4702-85c4-da20773bac4e" />
 
