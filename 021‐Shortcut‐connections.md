@@ -225,13 +225,13 @@ Assume:
 
         y=f(wx+b)
 
-Where:
+        Where:
 
-* x = input
-* w = weight
-* b = bias
-* f = activation function
-* y = output
+        x = input
+        w = weight
+        b = bias
+        f = activation function
+        y = output
 
 
 
