@@ -148,6 +148,11 @@ Research shows:
 
 <img width="700" height="400" alt="Screenshot 2026-04-17 at 8 02 58 PM" src="https://github.com/user-attachments/assets/39a57c89-ffb9-4c39-b23c-6556eb5c0864" />
 
+## with shortcut
+
+<img width="1263" height="540" alt="Screenshot 2026-04-17 at 8 02 58 PM" src="https://github.com/user-attachments/assets/5589722a-a15f-41ef-98a4-0fd89875009b" />
+
+
 
 ### 🧠 1. Simple Neural Network (1 neuron)
 
