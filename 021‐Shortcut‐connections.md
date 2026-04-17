@@ -1,7 +1,7 @@
 ## Vanishing Gradient Problem (Simple Explanation)
 
-<img width="700" height="500" alt="Screenshot 2026-04-17 at 3 59 27 PM" src="https://github.com/user-attachments/assets/94d9f329-5975-4993-b996-e44f82512266" />
 
+<img width="700" height="500" alt="Screenshot 2026-04-17 at 4 20 05 PM" src="https://github.com/user-attachments/assets/4a885743-68a8-4354-adb2-d8209c212ac5" />
 
 ### 🔴 What is the problem?
 
