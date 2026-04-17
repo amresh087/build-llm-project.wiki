@@ -1,3 +1,7 @@
+
+<img width="400" height="595" alt="Screenshot 2026-04-17 at 2 01 07 PM" src="https://github.com/user-attachments/assets/cf1ac550-2768-4ddb-a40e-c700a6ec3277" />
+
+
 ## 1. Overview
 
 Shortcut connections (also called skip connections or residual connections) are a key architectural component in deep neural networks, especially in Transformer models like GPT.
