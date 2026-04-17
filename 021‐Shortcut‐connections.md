@@ -1,5 +1,8 @@
 ## Vanishing Gradient Problem (Simple Explanation)
 
+<img width="700" height="500" alt="Screenshot 2026-04-17 at 3 59 27 PM" src="https://github.com/user-attachments/assets/94d9f329-5975-4993-b996-e44f82512266" />
+
+
 ### 🔴 What is the problem?
 
 In deep networks:
@@ -14,6 +17,21 @@ Early layers receive almost no learning signal
 They stop learning effectively
 
 The vanishing gradient problem is a common issue in training deep neural networks where the gradients become extremely small as they are propagated backward through layers.
+
+
+### 📉 Simple intuition
+
+Imagine passing a message through many people:
+
+Each person slightly reduces the volume of the message
+After many steps → the message becomes almost silent
+
+Same happens with gradients.
+
+### ⚠️ Why it is a problem?
+* Early layers don’t learn useful features
+* Training becomes very slow or stuck
+* Deep networks fail to improve performance
 
 
 <img width="400" height="595" alt="Screenshot 2026-04-17 at 2 01 07 PM" src="https://github.com/user-attachments/assets/cf1ac550-2768-4ddb-a40e-c700a6ec3277" />
