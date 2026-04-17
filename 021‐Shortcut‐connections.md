@@ -71,6 +71,9 @@ They are represented by the “+” symbols in architecture diagrams:
 
 <img width="955" height="642" alt="Screenshot 2026-04-17 at 5 29 57 PM" src="https://github.com/user-attachments/assets/5581c576-1db7-48c9-bcd0-e6ceb35ca584" />
 
+
+[Research Papper for Visualizing the Loss Landscape of Neural Nets](https://arxiv.org/pdf/1712.09913)
+
 ## Backpropagation (Simple Explanation)
 
 Backpropagation is the main algorithm used to train neural networks. It tells the network how to update its weights to reduce error.
