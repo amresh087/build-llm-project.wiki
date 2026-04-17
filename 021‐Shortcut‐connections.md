@@ -238,7 +238,7 @@ Assume:
 
 Assume true value = t
 
-L=(y−t)2
+L=(y−t)x<sup>2</sup>
 
 👉 This measures error
 
