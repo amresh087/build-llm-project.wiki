@@ -212,3 +212,26 @@ In Transformer models:
 * Every block uses residual connections
 * Essential for training large-scale LLMs
 * Enables stacking many layers without degradation
+
+# Coding part
+## without shortcut
+
+<img width="700" height="400" alt="Screenshot 2026-04-17 at 8 02 58 PM" src="https://github.com/user-attachments/assets/39a57c89-ffb9-4c39-b23c-6556eb5c0864" />
+
+
+### 🧠 1. Simple Neural Network (1 neuron)
+
+Assume:
+
+        y=f(wx+b)
+
+Where:
+
+* x = input
+* w = weight
+* b = bias
+* f = activation function
+* y = output
+
+
+
