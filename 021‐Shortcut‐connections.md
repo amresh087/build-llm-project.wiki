@@ -259,6 +259,45 @@ Using chain rule:
 
 $\frac{dL}{dw}=\frac{dL}{dy}.\frac{dy}{dz}.\frac{dz}{dw}$​
 
+## Step-by-step derivatives
+
+### 1. Loss derivative
+
+$\frac{dy}{dL}$=2(y-t)
+
+### 2. Activation derivative
+
+$\frac{dz}{dy}$=f'(z)
+
+
+### 3. Linear derivative
+$\frac{dw}{dz}$=x
+
+### 🔗 Combine all
+
+$\frac{dw}{dL}$=2(y−t)⋅f'(z)⋅x
+
+### 🔧 4. Weight Update
+
+w=w−η⋅ $\frac{dw}{dL}$
+
+Where:
+
+η = learning rate
+
+
+### 🧠 Intuition of math
+
+Each term means:
+
+2(y−t) → error कितना है
+
+f′(z) → activation कितना sensitive है
+
+x → input कितना influence करता है
+
+👉 Multiply all → total impact on weight
+
 
 
 
