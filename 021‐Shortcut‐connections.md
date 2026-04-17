@@ -82,48 +82,8 @@ Backpropagation is the main algorithm used to train neural networks. It tells th
 
 Backpropagation = “Learn from mistakes and correct weights backward”
 
-## 📌 Step-by-step process
 
-1. Forward pass
-
-* Input goes through the network layer by layer
-* Each layer applies weights + activation
-* Final output (prediction) is produced
-
-👉 Example: model predicts ₹80, actual is ₹100
-
-2. Loss calculation
-
-* We calculate error using a loss function
-* Example: difference between prediction and actual value
-
-👉 Loss = how wrong the model is
-
-3. Backward pass (Backpropagation)
-
-Now the magic happens:
-
-* Error is sent backward from output → input
-* Each weight gets a gradient (how much it contributed to error)
-* This uses chain rule of calculus
-
-
-
-## 3. Why Shortcut Connections Are Needed
-### 3.1 Vanishing Gradient Problem
-
-In deep neural networks:
-
-* Gradients shrink as they move backward through layers
-* Earlier layers receive extremely small gradients
-* Weight updates become negligible
-* Training becomes slow or stops
-
-Result:
-
-The model fails to learn effectively in deep architectures.
-
-## 4. Intuition of Vanishing Gradients
+## 3. Simple explaintion of Vanishing Gradients
 
 ### During backpropagation:
 
@@ -141,7 +101,7 @@ Eventually:
 * Weight updates stop
 * Learning stagnates
 
-## 5. What Shortcut Connections Do
+## 4. What Shortcut Connections Do
 
 Shortcut connections:
 
@@ -150,7 +110,7 @@ Shortcut connections:
 * Reduce dependency on deep multiplication chains
 
 
-## 7. Geometric Interpretation (Loss Landscape)
+## 5. Geometric Interpretation (Loss Landscape)
 
 Research shows:
 
@@ -163,21 +123,8 @@ Research shows:
 * Fewer sharp minima
 * Easier optimization
 
-## 8. PyTorch Implementation Concept
 
-A deep neural network can optionally include shortcut connections:
-
-Forward pass logic:
-
-For each layer:
-
-       x = x + layer(x)
-
-If shortcut is disabled:
-
-       x = layer(x)
-
-## 9. Gradient Flow Experiment
+## 6. Gradient Flow Experiment
 ### Without shortcut connections:
 
 * Gradients decrease layer by layer
@@ -194,9 +141,6 @@ If shortcut is disabled:
   * Layer 1: ~0.22
 
 👉 No vanishing gradient
-
-
-
 
 
 # Coding part
