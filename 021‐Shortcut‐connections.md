@@ -1,3 +1,8 @@
+## why
+
+ why we add shortcut Connections in deep learning awesome so now we have understood why shortcut connections are implemented right it this is because they create an alternative path for the gradient to flow they keep the gradient flowing because of the addition of the plus one term which we saw earlier and these shortcut connections are also called as skip connections
+
+
 ## Vanishing Gradient Problem (Simple Explanation)
 
 
