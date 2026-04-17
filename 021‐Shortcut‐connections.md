@@ -195,23 +195,9 @@ If shortcut is disabled:
 
 👉 No vanishing gradient
 
-## 10. Key Benefits
 
-Shortcut connections:
 
-* Prevent vanishing gradients
-* Stabilize training in deep networks
-* Enable very deep architectures (ResNets, Transformers)
-* Improve optimization efficiency
-* Smooth loss landscape
 
-## 11. Importance in Transformers / GPT
-
-In Transformer models:
-
-* Every block uses residual connections
-* Essential for training large-scale LLMs
-* Enables stacking many layers without degradation
 
 # Coding part
 ## without shortcut
