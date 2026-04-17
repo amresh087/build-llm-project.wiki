@@ -52,3 +52,92 @@ Eventually:
 * Gradient ≈ 0
 * Weight updates stop
 * Learning stagnates
+
+## 5. What Shortcut Connections Do
+
+Shortcut connections:
+
+* Add the input of a layer directly to its output
+* Provide a direct path for gradients
+* Reduce dependency on deep multiplication chains
+### Core idea:
+
+Output = F(x) + x
+
+Where:
+
+F(x) = transformation by the layer
+
+x = original input (shortcut path)
+
+## 6. Mathematical Intuition
+
+Let:
+
+* Layer input: yl
+* Transformation: F(yl)
+
+Without shortcut:
+
+        y_{l+1} = F(y_l)
+
+With shortcut:
+
+      y_{l+1} = F(y_l) + y_l
+
+## Backpropagation effect:
+
+Using chain rule:
+
+       ∂L/∂y_l = ∂L/∂y_{l+1} * (∂F/∂y_l + 1)
+
+Key Insight:
+
+The “+1” term ensures gradient always flows
+
+Even if:
+
+* ∂F/∂y_l → 0
+
+Still:
+
+* Gradient ≠ 0
+
+👉 This prevents vanishing gradients.
+
+## 7. Geometric Interpretation (Loss Landscape)
+
+Research shows:
+
+## Without skip connections:
+* Loss surface is highly irregular
+* Many local minima and sharp valleys
+* Difficult optimization
+## With skip connections:
+* Smooth loss landscape
+* Fewer sharp minima
+* Easier optimization
+
+## 8. PyTorch Implementation Concept
+
+A deep neural network can optionally include shortcut connections:
+
+Forward pass logic:
+
+For each layer:
+
+       x = x + layer(x)
+
+If shortcut is disabled:
+
+       x = layer(x)
+
+## 9. Gradient Flow Experiment
+### Without shortcut connections:
+
+* Gradients decrease layer by layer
+* Example:
+  * Layer 4: ~0.05
+  * Layer 1: ~0.002 (near zero)
+
+👉 Vanishing gradient observed
