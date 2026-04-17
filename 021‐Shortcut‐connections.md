@@ -24,7 +24,7 @@ They stop learning effectively
 The vanishing gradient problem is a common issue in training deep neural networks where the gradients become extremely small as they are propagated backward through layers.
 
 
-### 📉 Simple intuition
+### 📉 Simple Explanation
 
 Imagine passing a message through many people:
 
@@ -83,7 +83,7 @@ Backpropagation is the main algorithm used to train neural networks. It tells th
 Backpropagation = “Learn from mistakes and correct weights backward”
 
 
-## 3. Simple explaintion of Vanishing Gradients
+## 3. Simple Explanation of Vanishing Gradients
 
 ### During backpropagation:
 
@@ -152,8 +152,6 @@ Research shows:
 
 <img width="1263" height="540" alt="Screenshot 2026-04-17 at 8 02 58 PM" src="https://github.com/user-attachments/assets/5589722a-a15f-41ef-98a4-0fd89875009b" />
 
-
-
 ### 🧠 1. Simple Neural Network (1 neuron)
 
 Assume:
@@ -221,7 +219,7 @@ Where:
 η = learning rate
 
 
-### 🧠 Intuition of math
+### 🧠 Simple Explanation of math
 
 Each term means:
 
