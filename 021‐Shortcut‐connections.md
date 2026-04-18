@@ -232,6 +232,22 @@ x → input कितना influence करता है
 👉 Multiply all → total impact on weight
 
 
+# Final Conclusion
+
+## 🔍 Key Differences beetween Multi-Head Attention and Feed Forward
+
+Feature | Multi-Head Attention | Feed Forward
+--      |       --             |  --
+Purpose | Understand relationships between tokens | Transform features of each token
+Works on | Across tokens (sequence-level) | Per token (independent)
+Input dependency | Each token looks at other tokens | Each token processed alone
+Operation | Query-Key-Value attention | Linear → GELU → Linear
+Role | Context building | Feature refinement
+
+
+
+
+
 
 
 
