@@ -231,9 +231,6 @@ x → input कितना influence करता है
 
 👉 Multiply all → total impact on weight
 
-
-# Final Conclusion
-
 ## 🔍 Key Differences beetween Multi-Head Attention and Feed Forward
 
 Feature | Multi-Head Attention | Feed Forward
