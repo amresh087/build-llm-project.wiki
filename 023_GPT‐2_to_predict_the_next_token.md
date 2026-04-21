@@ -1,3 +1,129 @@
+
+## 🔁 Core Idea: Iterative Token Generation
+
+A GPT model generates text one token at a time:
+
+* Take input tokens
+* Predict next token
+* Append predicted token to input
+* Repeat until limit reached
+
+### Example
+
+Input:
+
+           Hello I am
+
+Iterations:
+
+           Hello I am → a  
+           Hello I am a → model  
+           Hello I am a model → ready  
+           Hello I am a model ready → to  
+           Hello I am a model ready to → help  
+
+Final Output:
+
+           Hello I am a model ready to help.
+
+## 📏 Important Concept: Context Size
+* Context size = maximum number of tokens model can look at
+* Example: GPT-2 context size = 1024 tokens
+
+If input exceeds context size:
+
+          Only last N tokens are considered
+
+## Recap: GPT Architecture Flow
+
+           Text Input
+              ↓
+           Token IDs
+              ↓
+           Token Embeddings
+              ↓
+           + Positional Embeddings
+              ↓
+           Dropout
+              ↓
+           Transformer Blocks
+              ↓
+           LayerNorm
+              ↓
+           Output Head (Linear Layer)
+              ↓
+           Logits Tensor
+
+
+## 📊 Output Tensor Shape
+
+Final output tensor:
+
+        (batch_size, num_tokens, vocab_size)
+
+Example:
+
+        (1, 4, 50257)
+        4 → number of input tokens
+        50257 → vocabulary size
+
+## 🎯 Key Insight: Multiple Predictions
+
+For input:
+
+        every effort moves you
+
+Model predicts:
+
+
+Input Context | Target Prediction
+--            |   --
+every         |  effort
+every effort  |  moves
+every effort moves | you
+every effort moves you | forward
+
+
+👉 We only use the last row for next token generation.
+
+
+## Step 1: Get Output Tensor
+
+From GPT model:
+
+logits → (batch, tokens, vocab_size)
+
+## Step 2: Extract Last Token Logits
+
+We only care about last token:
+
+logits = logits[:, -1, :]
+
+Now shape:
+
+(batch, vocab_size)
+
+## Step 3: Convert Logits → Probabilities
+
+Using Softmax:
+
+        probs = softmax(logits)
+          * Converts values into probabilities
+          * Sum of probabilities = 1
+
+## Step 4: Select Next Token
+       * next_token = argmax(probs)
+       * Picks token with highest probability
+
+
+
+
+
+
+
+
+
+
 <img width="900" height="713" alt="Screenshot 2026-04-18 at 11 53 32 AM" src="https://github.com/user-attachments/assets/251f0072-cacf-434d-bb95-a03ce89b4a61" />
 
 
