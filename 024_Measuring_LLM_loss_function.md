@@ -76,3 +76,14 @@ Single line does everything:
 * Computes mean
 * Applies negative
 
+## 🔄 Tensor Transformation
+
+Before loss calculation:
+
+### Logits:
+        (2, 3, 50257)
+### Flattened:
+        (6, 50257)
+### Targets:
+        (2, 3) → (6)
+
