@@ -87,3 +87,19 @@ Before loss calculation:
 ### Targets:
         (2, 3) → (6)
 
+## 🎯 Objective
+
+Minimize:
+
+      Cross Entropy Loss → 0
+
+👉 Means:
+
+Model is predicting correct tokens with high confidence
+
+## 🤯 Perplexity (More Intuitive Metric)
+
+Perplexity = exponent of loss:
+
+Perplexity=e<sup>loss</sup>
+
