@@ -40,3 +40,39 @@ We compare:
 
 Goal:
 👉 Make predicted probabilities of correct tokens close to 1
+
+## 📊 Cross Entropy Loss
+### Step-by-step idea:
+
+Extract probabilities of correct tokens:
+
+             P11, P12, P13, ..., P23
+Apply log:
+
+            log(P11), log(P12), ...
+
+Take mean:
+
+mean(log(P))
+
+Apply negative:
+
+Loss = - mean(log(P))
+
+
+<img width="583" height="208" alt="Screenshot 2026-04-21 at 2 04 53 PM" src="https://github.com/user-attachments/assets/183966d5-f243-4dbe-9496-868e0e95698c" />
+
+
+## 🧮 PyTorch Implementation
+
+Single line does everything:
+
+          torch.nn.functional.cross_entropy(logits, targets)
+
+### Internally it:
+* Applies Softmax
+* Picks correct probabilities
+* Takes log
+* Computes mean
+* Applies negative
+
