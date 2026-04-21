@@ -115,6 +115,36 @@ Using Softmax:
        * next_token = argmax(probs)
        * Picks token with highest probability
 
+## Step 5: Append Token
+      idx = concatenate(idx, next_token)
+
+## Step 6: Repeat
+
+Loop until:
+
+      Max new tokens reached
+
+## 🔄 Complete Algorithm
+          for _ in range(max_new_tokens):
+
+              # 1. Crop context
+              idx_cond = idx[:, -context_size:]
+
+              # 2. Forward pass
+              logits = model(idx_cond)
+
+              # 3. Get last token logits
+              logits = logits[:, -1, :]
+
+              # 4. Convert to probabilities
+              probs = softmax(logits)
+
+              # 5. Get next token
+              idx_next = argmax(probs)
+
+              # 6. Append
+              idx = concat(idx, idx_next)
+
 
 
 
