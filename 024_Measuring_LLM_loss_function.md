@@ -77,6 +77,44 @@ Loss = - mean(log(P))
 <img width="583" height="208" alt="Screenshot 2026-04-21 at 2 04 53 PM" src="https://github.com/user-attachments/assets/183966d5-f243-4dbe-9496-868e0e95698c" />
 
 
+
+## Probabilities are very small numbers
+
+In models (like language models), we multiply many probabilities:
+
+P(sentence)=P(w1)×P(w2)×P(w3)×...........
+
+Example:
+
+       0.01 × 0.02 × 0.005 × ...
+
+### 👉 This quickly becomes extremely tiny (close to 0)
+### 👉 Computers struggle with this → underflow problem
+
+
+## Log converts multiplication → addition
+
+This is the main reason:
+
+         log(a×b×c)=loga+logb+logc
+
+         log(a⋅b⋅c)=loga+logb+logc
+
+So instead of:
+
+          0.01 × 0.02 × 0.005
+
+We compute:
+
+        log(0.01) + log(0.02) + log(0.005)
+
+### 👉 Much more numerically stable
+
+* Log is monotonic → doesn’t change the result
+* But makes gradients smoother
+* Easier for algorithms like gradient descent
+
+
 ## 🧮 PyTorch Implementation
 
 Single line does everything:
