@@ -115,6 +115,27 @@ We compute:
 * Easier for algorithms like gradient descent
 
 
+<img width="700" height="500" alt="Screenshot 2026-04-22 at 1 48 39 PM" src="https://github.com/user-attachments/assets/9e1f4f60-c2be-49e2-8531-9f51d8eb72fd" />
+
+<img width="700" height="273" alt="Screenshot 2026-04-22 at 1 49 53 PM" src="https://github.com/user-attachments/assets/2387911c-323a-4749-bd80-054b75d10b01" />
+
+### 🔹 What does flatten mean?
+
+👉 Flatten = convert multi-dimensional data into a 1D (single row) vector
+
+### 🔹 Example
+
+Suppose you have a matrix (2D):
+
+[[1, 2, 3],
+ [4, 5, 6]]
+
+After flatten:
+
+[1, 2, 3, 4, 5, 6]
+
+👉 You just “unroll” everything into one line.
+
 ## 🧮 PyTorch Implementation
 
 Single line does everything:
