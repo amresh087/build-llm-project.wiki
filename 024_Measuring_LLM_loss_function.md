@@ -1,3 +1,8 @@
+
+<img width="814" height="335" alt="Screenshot 2026-04-22 at 11 33 54 AM" src="https://github.com/user-attachments/assets/f8d2f303-25a7-4895-831d-baae52593542" />
+
+
+
 ### 👉 How do we measure if generated text is good or bad?
 
        The answer: Loss Function (Cross Entropy Loss)
