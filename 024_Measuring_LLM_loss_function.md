@@ -49,6 +49,15 @@ Goal:
 ## 📊 Cross Entropy Loss
 ### Step-by-step idea:
 
+<img width="700" height="250" alt="Screenshot 2026-04-22 at 11 33 54 AM" src="https://github.com/user-attachments/assets/93a6285e-32bb-419e-b441-b1fe48f0b8b0" />
+
+<img width="700" height="250" alt="Screenshot 2026-04-22 at 1 13 55 PM" src="https://github.com/user-attachments/assets/9b5a76d9-aafd-48b0-b573-444df4dd5ac5" />
+
+<img width="700" height="250" alt="Screenshot 2026-04-22 at 1 14 29 PM" src="https://github.com/user-attachments/assets/b7a0cac3-ec94-4d1a-94f2-7182ef215e35" />
+
+<img width="700" height="250" alt="Screenshot 2026-04-22 at 1 16 59 PM" src="https://github.com/user-attachments/assets/223f3594-74f8-4f35-913a-7016a2523a7c" />
+
+
 Extract probabilities of correct tokens:
 
              P11, P12, P13, ..., P23
