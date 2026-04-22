@@ -176,3 +176,8 @@ Perplexity = exponent of loss:
 
 Perplexity=e<sup>loss</sup>
 
+### Perplexity बताता है कि मॉडल कितना confused है
+
+* अगर perplexity कम है → मॉडल confident है (अच्छा)
+* अगर perplexity ज्यादा है → मॉडल confused है (खराब)
+
