@@ -196,3 +196,64 @@ Useful for:
 * idea generation
 
 
+## Real-Life Analogy
+
+Think of job interview answers.
+
+### Low Temperature Person
+
+Interviewer asks:
+
+        “Tell me about yourself”
+
+Candidate says:
+
+        “I am a software engineer with 5 years experience.”
+
+Clear. Safe. Predictable.
+
+### High Temperature Person
+
+Candidate says:
+
+        “I see myself as a builder of digital experiences…”
+
+Creative. Interesting. Risky.
+
+## Why Not Always Use Low Temperature?
+
+Because then LLM becomes:
+
+Too repetitive
+
+Example:
+
+Ask:
+
+Write 10 story ideas
+
+It may generate:
+
+* Boy meets dragon
+* Boy meets dragon again
+* Boy meets dragon in forest
+
+Very boring.
+
+## Why Not Always Use High Temperature?
+
+Because then LLM becomes:
+
+Too unreliable
+
+Example:
+
+Ask:
+
+Write SQL query
+
+It may generate wrong syntax.
+
+Dangerous.
+
+
