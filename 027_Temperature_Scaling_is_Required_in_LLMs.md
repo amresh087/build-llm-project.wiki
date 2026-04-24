@@ -38,12 +38,44 @@ Higher score = model thinks more likely.
 
 ## Step 2: Softmax Converts Scores to Probability
 
-
-$$
-P_i = \frac{e^{z_i}}{\sum_j e^{z_j}}
-$$	​
-
-	​
-
+<img width="385" height="114" alt="Screenshot 2026-04-24 at 4 27 34 PM" src="https://github.com/user-attachments/assets/5d1094e6-8e74-496e-9a57-5bb9b4b58927" />
 
 This converts logits into:
+
+
+Word | Probability
+--   |  --
+tea | 60%
+coffee | 35%
+water | 4%
+laptop | 1%
+
+Now model can choose a word.
+
+### Problem Without Temperature
+
+If we always choose highest probability:
+
+Output becomes boring
+
+Example:
+
+Every time:
+
+     tea
+     tea
+     tea
+     tea
+
+No creativity.
+
+This is bad for:
+
+      stories
+      chatting
+      brainstorming
+      poetry
+      natural conversation
+
+The model becomes robotic.
+
