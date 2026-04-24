@@ -256,4 +256,33 @@ It may generate wrong syntax.
 
 Dangerous.
 
+## Real Requirement
+Different tasks need different behavior.
 
+Task | Best Temperature
+--   |  --
+Coding | Low
+Math | Low
+Medical QA | Low
+Story Writing | High
+Marketing | High
+Brainstorming | High
+
+That is why temperature is required.
+
+
+## Deep Truth
+
+Temperature does NOT change knowledge.
+
+It changes:
+
+Decision style
+
+Not:
+
+Intelligence
+
+Same brain
+
+Different behavior
