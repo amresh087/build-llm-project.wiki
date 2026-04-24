@@ -40,3 +40,26 @@ This is the full pre-training loop.
 
                  tokens_seen += input_batch.numel()
                  global_step += 1
+
+
+## Step 1 — Read Data
+
+for input_batch, target_batch in train_loader:
+
+This means:
+
+Take small batches from dataset
+
+Example Sentence
+
+      I love deep learning
+
+Create:
+
+Input
+       I love deep
+
+Target
+      love deep learning
+
+The model must predict the next word.
