@@ -165,4 +165,34 @@ Useful for:
 * calculations
 * factual answers
 
+### Case 2: High Temperature (T > 1)
+
+Example:
+
+T = 2
+
+Then:
+
+8/2=4
+
+7.5/2=3.75
+
+The gap becomes SMALLER.
+
+Now probabilities become more balanced.
+
+Result:
+
+More creative output
+
+Like:
+
+“Maybe tea, maybe coffee.”
+
+Useful for:
+
+* storytelling
+* creative writing
+* idea generation
+
 
