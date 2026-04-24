@@ -277,11 +277,11 @@ Temperature does NOT change knowledge.
 
 It changes:
 
-Decision style
+### Decision style
 
 Not:
 
-Intelligence
+### Intelligence
 
 Same brain
 
