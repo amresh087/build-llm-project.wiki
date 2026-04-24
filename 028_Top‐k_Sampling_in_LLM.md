@@ -84,3 +84,15 @@ Top-k helps by:
 * removing bad choices
 * keeping only good candidates
 * making text more natural
+
+### Very Simple Analogy
+
+Imagine ordering food in a restaurant.
+
+There are 500 items on the menu.
+
+You don’t check all 500.
+
+You only look at the Top 5 recommended dishes.
+
+That is Top-k sampling.
