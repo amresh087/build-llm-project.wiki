@@ -96,3 +96,31 @@ You don’t check all 500.
 You only look at the Top 5 recommended dishes.
 
 That is Top-k sampling.
+
+## Small k vs Large k
+
+Small k (like k=3)
+
+Very safe output
+
+Example:
+
+The weather is nice today
+
+Less creative
+
+More predictable
+
+## Large k (like k=50)
+
+More creative output
+
+But may become strange
+
+Example:
+
+The weather is singing purple clouds
+
+More variety
+
+More risk
