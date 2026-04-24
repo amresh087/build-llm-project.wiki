@@ -35,3 +35,15 @@ These are not probabilities yet.
 They are just confidence scores.
 
 Higher score = model thinks more likely.
+
+## Step 2: Softmax Converts Scores to Probability
+
+
+$$
+P_i = \frac{e^{z_i}}{\sum_j e^{z_j}}
+$$	​
+
+	​
+
+
+This converts logits into:
