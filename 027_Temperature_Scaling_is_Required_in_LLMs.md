@@ -79,3 +79,51 @@ This is bad for:
 
 The model becomes robotic.
 
+Another Problem
+
+If probabilities are too flat:
+
+Word | Probability
+--   |  --
+tea | 30%
+coffee | 28%
+laptop | 20%
+dinosaur | 22%
+
+Now model may choose nonsense.
+
+This is bad for:
+
+      coding
+      math
+      legal answers
+      medical tasks
+      Too much randomness = dangerous.
+
+### So We Need Control
+
+We need a way to say:
+
+### “Be more confident”
+
+OR
+
+### “Be more creative”
+
+That control is called:
+
+### Temperature
+
+
+What Temperature Actually Does
+
+It changes logits before softmax:
+	​
+<img width="385" height="114" alt="Screenshot 2026-04-24 at 4 27 34 PM" src="https://github.com/user-attachments/assets/f10f303f-c381-4fa7-a7d8-0a6943e3f0c5" />
+
+where:
+
+z = original score
+T = temperature
+
+
