@@ -140,6 +140,7 @@ T = 0.5
 Then:
 
 8/0.5=16
+
 7.5/0.5=15
 
 The gap becomes BIGGER.
@@ -147,6 +148,7 @@ The gap becomes BIGGER.
 So:
 
 top word becomes much stronger
+
 weak words become weaker
 
 Result:
