@@ -127,4 +127,40 @@ z = original score
 
 T = temperature
 
+## Why Divide by T?
+
+This is the key idea.
+
+### Case 1: Low Temperature (T < 1)
+
+Example:
+
+T = 0.5
+
+Then:
+
+8/0.5=16
+7.5/0.5=15
+
+The gap becomes BIGGER.
+
+So:
+
+top word becomes much stronger
+weak words become weaker
+
+Result:
+
+More confident output
+
+Like:
+
+“Definitely tea.”
+
+Useful for:
+
+* code generation
+* calculations
+* factual answers
+
 
