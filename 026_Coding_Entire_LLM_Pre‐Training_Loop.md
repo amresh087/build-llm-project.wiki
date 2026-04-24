@@ -50,7 +50,7 @@ This means:
 
 Take small batches from dataset
 
-Example Sentence
+### Example Sentence
 
       I love deep learning
 
@@ -76,7 +76,7 @@ This means:
 
 Send data where model is running
 
-Example:
+### Example:
 
         Model → GPU
         Data → GPU
@@ -92,7 +92,7 @@ This means:
 
 Forget old mistakes
 
-Real Example
+### Real Example
 
 Yesterday mistakes should not mix with today’s mistakes.
 
@@ -107,7 +107,7 @@ This is called:
 Forward Pass
 
 
-Example
+### Example
 
 Input:
 
@@ -133,7 +133,7 @@ This checks:
 How wrong is the model?
 
 
-Example
+### Example
 
 Correct answer:
 
@@ -162,7 +162,7 @@ loss.backward()
 
 This is:
 
-Backpropagation
+### Backpropagation
 
 It calculates:
 
@@ -183,7 +183,7 @@ Update weights
 
 Make model smarter.
 
-Example
+### Example
 
 Before:
 
@@ -205,7 +205,7 @@ This counts:
 How many tokens model has read
 
 
-Example
+### Example
 
 If batch shape:
 
@@ -223,8 +223,6 @@ Model processed 2048 tokens.
 global_step += 1
 
 This counts:
-
-
 
 ## Full Visual Flow
 
