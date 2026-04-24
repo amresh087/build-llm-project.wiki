@@ -124,6 +124,7 @@ It changes logits before softmax:
 where:
 
 z = original score
+
 T = temperature
 
 
