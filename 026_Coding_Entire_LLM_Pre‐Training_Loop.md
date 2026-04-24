@@ -54,12 +54,14 @@ Example Sentence
 
       I love deep learning
 
-Create:
+**Create:**
 
-Input
+**Input**
+
        I love deep
 
-Target
+**Target**
+
       love deep learning
 
 The model must predict the next word.
