@@ -204,3 +204,118 @@ But sometimes:
 can also win.
 
 This is exactly multinomial sampling.
+
+
+## Common Scenarios
+
+### 1. Chatbots (like ChatGPT)
+
+When you ask:
+
+Tell me a joke
+
+If argmax is used:
+
+      Same joke every time
+
+With multinomial sampling:
+
+      Different jokes each time
+
+This makes conversation feel natural.
+
+
+### 2. Story Generation
+
+Example:
+
+Write a story about a king
+
+The model should generate different creative stories, not one fixed story.
+
+Multinomial helps here.
+
+### 3. Code Suggestion (Sometimes)
+
+In coding assistants, sometimes multiple valid answers exist.
+
+Example:
+
+How to write loop in Python
+
+There may be different valid solutions.
+
+Multinomial allows variation.
+
+(Though for strict coding tasks, lower randomness is often preferred.)
+
+
+### 4. Content Writing
+
+Example:
+
+* email generation
+* blog writing
+* marketing content
+* captions
+* product descriptions
+
+Different wording improves quality.
+
+### 5. Question Answering with Natural Style
+
+Instead of repeating the exact same sentence every time, the model can answer differently while keeping meaning same.
+
+### 6. Poetry / Lyrics / Creative Writing
+
+Very important here because creativity matters most.
+
+Without multinomial, poetry becomes robotic.
+
+## When It Is NOT Preferred
+
+1. Mathematical Answers
+
+Example:
+
+      2 + 2 = ?
+
+We want exact answer:
+
+     4
+
+not random answers.
+
+## 2. Medical / Legal / Financial Systems
+
+High accuracy is needed.
+
+Too much randomness is dangerous.
+
+Usually lower temperature or argmax is used.
+
+## 3. Production APIs Requiring Stable Output
+
+Sometimes companies want same predictable output every time.
+
+Then deterministic decoding is preferred.
+
+## Simple Rule
+## If creativity is needed → Use Multinomial
+## If accuracy is needed → Use Argmax / Low Temperature
+
+## Full LLM Flow
+
+         Logits
+            ↓
+         Top-K / Top-P
+            ↓
+         Temperature Scaling
+            ↓
+         Softmax
+            ↓
+         Multinomial Sampling
+            ↓
+         Next Token
+
+Multinomial is usually the final selection step.
