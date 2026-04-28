@@ -124,3 +124,83 @@ The weather is singing purple clouds
 More variety
 
 More risk
+
+
+## Multinomial Sampling
+
+Multinomial sampling is used in LLMs to choose the next token (next word) based on probability.
+
+Instead of always picking the word with the highest probability, the model samples randomly according to probabilities.
+
+This helps the model generate more natural and creative text.
+
+### Simple Example
+Suppose the model predicts the next word after:
+
+Word | Probability
+--   | --
+forward | 0.60
+ahead | 0.25
+beyond | 0.10
+pizza. | 0.05
+
+## Argmax Method (Old Method)
+
+Argmax means:
+
+Always choose the highest probability word
+
+So the model always selects:
+
+            forward
+
+Every single time.
+
+This becomes:
+
+* repetitive
+* boring
+* less creative
+
+## Multinomial Sampling (Better Method)
+
+Instead of always choosing forward, we do:
+
+Choose randomly based on probability
+
+This means:
+
+* forward gets selected most often
+* ahead sometimes
+* beyond rarely
+* pizza very rarely
+
+
+## Real Life Example (Lottery)
+
+Think like a lottery.
+
+Suppose:
+
+* forward has 60 tickets
+* ahead has 25 tickets
+* beyond has 10 tickets
+* pizza has 5 tickets
+
+Total = 100 tickets
+
+Now we pick 1 random ticket.
+
+Who has the highest chance?
+
+Of course:
+
+         forward
+
+But sometimes:
+
+        ahead
+
+can also win.
+
+This is exactly multinomial sampling.
