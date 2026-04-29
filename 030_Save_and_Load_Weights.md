@@ -165,3 +165,33 @@ No reset needed.
            )
 
            model.train()
+
+
+## Why model.train()?
+
+This sets model to:
+
+Training Mode
+
+Used before:
+
+* forward pass
+* backward pass
+* optimizer step
+
+It does NOT start training automatically.
+
+It only prepares the model for training.
+
+## Full Resume Training Flow
+
+         Load checkpoint
+         ↓
+         Load model weights
+         ↓
+         Load optimizer state
+         ↓
+         Set model.train()
+         ↓
+         Continue training
+
