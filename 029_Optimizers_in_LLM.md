@@ -7,106 +7,47 @@ Think of it like this:
 * Gradient = what went wrong
 * Optimizer = teacher deciding how to improve
 
+
+### Loss says:
+
+     "You are wrong"
+
+Example:
+* Input → "I love to eat"
+* Prediction → "car"
+* Correct → "pizza"
+
+So loss becomes high.
+
+### Gradient says:
+
+       "Move weights in this direction"
+
+Example:
+* Prediction is too wrong, so gradient says:
+* Increase some weights, decrease others
+
+
+### Optimizer says:
+        "Okay, I will update the weights"
+Example:
+
+## $$w_{new} = w_{old} - \eta \cdot gradient$$
+
+If:
+
+* Old weight = 5
+* Learning rate = 0.1
+* Gradient = 2
+
+Then:
+
+## $w_{new} = 5 - 0.1*2 =4.8 $
+
+Now model becomes better.
+
+
 ## Type of optimizer
 
-<details>
- <summary><strong>1. SGD (Stochastic(Random) Gradient Descent)</strong></summary>
 
-### Idea
-
-Take a small step after every mistake.
-
-### Example
-
-If prediction is wrong:
-
-* adjust weights a little
-* try again
-* repeat millions of times
-
-### Formula
-
-Same basic formula above.
-
-### Problem
-
-SGD can be:
-
-* slow
-* unstable
-* stuck in bad positions
-
-Like walking downhill very slowly.
-
-</details>
-
-<details>
- <summary><strong>2. Momentum</strong></summary>
-
-Problem with SGD
-
-Imagine pushing a heavy ball.
-
-### Without momentum:
-
-* stop
-* start
-* stop
-* start
-
-Very slow.
-
-### Solution
-
-Momentum remembers previous direction.
-
-If direction was good before,
-keep moving faster.
-
-### Real Life Example
-
-### Cycling:
-
-Even if you stop pedaling,
-bike keeps moving.
-
-That is momentum.
-
-### Benefit
-* faster convergence
-* less zig-zg movement
-
-</details>
-
-<details>
- <summary><strong>3. AdaGrad</strong></summary>
-
-### Idea
-
-Different weights need different learning speeds.
-
-Some weights:
-
-need big updates
-
-Some:
-
-need tiny updates
-
-AdaGrad adjusts automatically.
-
-### Example
-
-Rare words in NLP:
-
-like “quantum”
-
-should learn differently than common words like “the”.
-
-### Problem
-
-Learning rate becomes too small later.
-
-Then learning almost stops.
-</details>
-
+<img width="1024" height="1536" alt="7160dbf5-dfb8-478c-ac35-262dc8deb165" src="https://github.com/user-attachments/assets/0dab28a2-1386-445c-8696-f2ed17ed9637" />
