@@ -9,6 +9,9 @@ Think of it like this:
 
 ## Type of optimizer
 
+<details>
+<summary>1. SGD (Stochastic(Random) Gradient Descent)</summary>
+
 ### 1. SGD (Stochastic(Random) Gradient Descent)
 
 **Idea**
@@ -36,6 +39,8 @@ SGD can be:
 * stuck in bad positions
 
 Like walking downhill very slowly.
+
+</details>
 
 ### 2. Momentum
 
