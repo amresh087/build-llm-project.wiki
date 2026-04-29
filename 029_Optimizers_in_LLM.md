@@ -10,9 +10,7 @@ Think of it like this:
 ## Type of optimizer
 
 <details>
-<summary>### 1. SGD (Stochastic(Random) Gradient Descent)</summary>
-
-### 1. SGD (Stochastic(Random) Gradient Descent)
+ <summary><strong>1. SGD (Stochastic(Random) Gradient Descent)</strong></summary>
 
 **Idea**
 
@@ -42,7 +40,8 @@ Like walking downhill very slowly.
 
 </details>
 
-### 2. Momentum
+<details>
+ <summary><strong>2. Momentum</strong></summary>
 
 Problem with SGD
 
@@ -77,3 +76,4 @@ That is momentum.
 * faster convergence
 * less zig-zg movement
 
+</details>
