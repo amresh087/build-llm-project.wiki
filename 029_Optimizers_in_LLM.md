@@ -37,3 +37,38 @@ SGD can be:
 
 Like walking downhill very slowly.
 
+### 2. Momentum
+
+Problem with SGD
+
+Imagine pushing a heavy ball.
+
+Without momentum:
+
+* stop
+* start
+* stop
+* start
+
+Very slow.
+
+Solution
+
+Momentum remembers previous direction.
+
+If direction was good before,
+keep moving faster.
+
+Real Life Example
+
+Cycling:
+
+Even if you stop pedaling,
+bike keeps moving.
+
+That is momentum.
+
+Benefit
+* faster convergence
+* less zig-zg movement
+
