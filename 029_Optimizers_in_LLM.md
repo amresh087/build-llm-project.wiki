@@ -10,7 +10,7 @@ Think of it like this:
 ## Type of optimizer
 
 <details>
-<summary> ### 1. SGD (Stochastic(Random) Gradient Descent)</summary>
+<summary>### 1. SGD (Stochastic(Random) Gradient Descent)</summary>
 
 ### 1. SGD (Stochastic(Random) Gradient Descent)
 
