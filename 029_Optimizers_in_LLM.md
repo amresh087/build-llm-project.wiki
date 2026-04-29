@@ -47,16 +47,16 @@ Then:
 Now model becomes better.
 
 
-Optimizer | One-Line Summary | Pro | Con
---        |        --        |  -- |   --
-SGD | Updates weights using the current gradient only (simple step-by-step learning). | Simple and low memory | Slow and can zig-zag
-Momentum | Uses past gradients also, so learning becomes faster and smoother. | Faster than SGD | May overshoot
-AdaGrad | Gives each parameter its own learning rate based on past gradients | Good for sparse data | Learning rate becomes too small
-RMSProp | Uses recent gradients to keep learning stable and avoid very small learning rates. | Fixes AdaGrad slowdown | Needs careful tuning
-Adam | Combines Momentum + RMSProp for smart, fast, and stable learning. | Fast, stable, widely used | Can overfit sometimes
-AdamW | Adam + proper weight decay, best for modern LLMs like GPT and BERT. | Best for LLMs and transformers | Slightly more complex
-Nadam | Adam + Nesterov Momentum, predicts future movement for better updates. | Smarter future-aware updates | More computation
-Adadelta | Improved AdaGrad that prevents learning rate from becoming too small. | Avoids tiny learning rates | Less used in modern LLMs
+Optimizer | One-Line Summary | Pro | Con | Real-Time Example
+--        |        --        |  -- |  -- | ---
+SGD | Updates weights using the current gradient only (simple step-by-step learning). | Simple and low memory | Slow and can zig-zag | Walking downhill step by step
+Momentum | Uses past gradients also, so learning becomes faster and smoother. | Faster than SGD | May overshoot | Rolling a ball downhill
+AdaGrad | Gives each parameter its own learning rate based on past gradients | Good for sparse data | Learning rate becomes too small | Learning rare words faster in NLP
+RMSProp | Uses recent gradients to keep learning stable and avoid very small learning rates. | Fixes AdaGrad slowdown | Needs careful tuning |  Focusing on recent mistakes in exams
+Adam | Combines Momentum + RMSProp for smart, fast, and stable learning. | Fast, stable, widely used | Can overfit sometimes | Smart driving using speed + road conditions
+AdamW | Adam + proper weight decay, best for modern LLMs like GPT and BERT. | Best for LLMs and transformers | Slightly more complex | Preparing for exam smartly without bad habits
+Nadam | Adam + Nesterov Momentum, predicts future movement for better updates. | Smarter future-aware updates | More computation | Predicting next turn while driving
+Adadelta | Improved AdaGrad that prevents learning rate from becoming too small. | Avoids tiny learning rates | Less used in modern LLMs | Adjusting study speed without becoming too slow
 
 
 
