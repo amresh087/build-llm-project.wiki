@@ -11,11 +11,11 @@ Think of it like this:
 
 ### 1. SGD (Stochastic(Random) Gradient Descent)
 
-Idea
+**Idea**
 
 Take a small step after every mistake.
 
-Example
+**Example**
 
 If prediction is wrong:
 
@@ -23,7 +23,7 @@ If prediction is wrong:
 * try again
 * repeat millions of times
 
-Formula
+**Formula**
 
 Same basic formula above.
 
@@ -43,7 +43,7 @@ Problem with SGD
 
 Imagine pushing a heavy ball.
 
-Without momentum:
+**Without momentum:**
 
 * stop
 * start
@@ -52,23 +52,23 @@ Without momentum:
 
 Very slow.
 
-Solution
+**Solution**
 
 Momentum remembers previous direction.
 
 If direction was good before,
 keep moving faster.
 
-Real Life Example
+**Real Life Example**
 
-Cycling:
+**Cycling:**
 
 Even if you stop pedaling,
 bike keeps moving.
 
 That is momentum.
 
-Benefit
+**Benefit**
 * faster convergence
 * less zig-zg movement
 
