@@ -54,3 +54,49 @@ Transformer Layers | 12
 
 <img width="800" height="467" alt="Screenshot 2026-04-30 at 5 08 05 PM" src="https://github.com/user-attachments/assets/e177cc6b-38ba-4822-a907-041b25b62277" />
 
+
+## 🏗️ GPT Architecture Mapping
+
+Embeddings
+
+          Token Embedding (wte)
+          Shape: (50257, 768)
+
+Positional Embedding (wpe)
+
+        Shape: (1024, 768)
+
+## Transformer Blocks (blocks)
+
+Each block contains:
+
+### 1. Multi-Head Attention
+
+* Query, Key, Value (QKV)
+* Stored as fused matrix
+* Must be split into:
+   *   Q
+   *   K
+   *   V
+
+### 2. Feed Forward Network (MLP)
+
+Two layers:
+
+* Fully Connected (Expansion)
+* Projection (Compression)
+
+### 3. Layer Normalization
+
+Each block has:
+
+* scale (g)
+* shift (b)
+
+Final Layer Normalization
+
+Separate parameters:
+
+* g
+* b
+
