@@ -2,6 +2,14 @@ We have learn our LLM by using **PyTorch** but openAi is trained wieght by using
 
 Now, Convert TensorFlow → PyTorch format then we can use that in our LLM
 
+## What happens internally:
+* Load TensorFlow checkpoint
+* Extract weights (numpy arrays)
+* Reorganize structure
+* Convert into PyTorch tensors
+* Store in params dictionary
+
+
 ## 📁 GPT-2 Weight Files Overview
 
 After download (~500MB), you get:
