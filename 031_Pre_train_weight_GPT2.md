@@ -1,1 +1,1 @@
-031_Pre_train_weight_GPT2
+We have learn our LLM by using **PyTorch** but openAi is trained wieght by using **TensorFlow and TDDM**
