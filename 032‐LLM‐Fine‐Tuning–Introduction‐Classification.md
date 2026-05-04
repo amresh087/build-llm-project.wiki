@@ -100,3 +100,8 @@ Fine-tuning full models is expensive. So we use optimized techniques:
 ## 🔹 2. QLoRA (Quantized LoRA)
 * Further optimization using lower precision weights
 * Even more memory efficient
+
+
+[Data load Reposistory](https://archive.ics.uci.edu/)
+
+
