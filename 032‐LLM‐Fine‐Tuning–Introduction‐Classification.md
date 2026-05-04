@@ -108,5 +108,9 @@ Fine-tuning full models is expensive. So we use optimized techniques:
 
 
 
+<img width="700" height="334" alt="Screenshot 2026-05-04 at 6 51 05 PM" src="https://github.com/user-attachments/assets/1242d621-7752-41f5-8d49-a40aa5648961" />
+
+
+
 
 
