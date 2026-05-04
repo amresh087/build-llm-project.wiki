@@ -90,4 +90,13 @@ Tasks | Multi-task | Single-task
 Compute | High | Low
 Use Case | Chatbots, translation | Spam detection, sentiment
 
-</div></div>
+# ⚡ Parameter-Efficient Fine-Tuning (PEFT)
+
+Fine-tuning full models is expensive. So we use optimized techniques:
+
+## 🔹 1. LoRA (Low-Rank Adaptation)
+* Updates small matrices instead of full weights
+* Reduces memory & compute
+## 🔹 2. QLoRA (Quantized LoRA)
+* Further optimization using lower precision weights
+* Even more memory efficient
