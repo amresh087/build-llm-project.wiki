@@ -104,4 +104,9 @@ Fine-tuning full models is expensive. So we use optimized techniques:
 
 # [UC Irvine Machine Learning Repository](https://archive.ics.uci.edu/)
 
+<img width="700" height="262" alt="Screenshot 2026-05-04 at 6 43 08 PM" src="https://github.com/user-attachments/assets/f62a3a76-c603-4099-b460-c165d2bbc97a" />
+
+
+
+
 
