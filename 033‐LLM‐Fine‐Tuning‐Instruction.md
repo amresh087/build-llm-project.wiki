@@ -150,3 +150,34 @@ Input
 Output
 
       The artist composed the song.
+
+
+### Supervised Instruction Fine-Tuning
+
+This process is also called:
+
+       Supervised Instruction Fine-Tuning
+
+Because:
+
+* Input-output pairs are explicitly provided
+* Model learns desired behavior using supervision
+
+### Instruction Dataset Structure
+
+The dataset contains:
+
+* Instruction
+* Input
+* Output
+
+Example JSON Format
+
+        {
+          "instruction": "Translate sentence into French",
+          "input": "Where is the restaurant?",
+          "output": "Où est le restaurant?"
+        }
+
+
+<img width="458" height="313" alt="Screenshot 2026-05-11 at 10 32 34 AM" src="https://github.com/user-attachments/assets/0bbbc4f6-adea-4816-9361-cb9cff626b4c" />
