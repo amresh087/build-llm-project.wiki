@@ -181,3 +181,36 @@ Example JSON Format
 
 
 <img width="458" height="313" alt="Screenshot 2026-05-11 at 10 32 34 AM" src="https://github.com/user-attachments/assets/0bbbc4f6-adea-4816-9361-cb9cff626b4c" />
+
+
+## Dataset Structure
+
+Dataset contains:
+
+1100 instruction-response pairs
+
+### Each entry contains:
+
+          {
+            "instruction": "...",
+            "input": "...",
+            "output": "..."
+          }
+
+### Dataset Examples
+
+Example with Input
+
+          {
+            "instruction": "Fix grammar",
+            "input": "He go to school",
+            "output": "He goes to school"
+          }
+
+Example without Input
+
+          {
+            "instruction": "What are first 10 square numbers?",
+            "output": "1,4,9,16..."
+          }
+
