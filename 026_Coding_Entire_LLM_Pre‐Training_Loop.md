@@ -50,6 +50,17 @@ Dataset:
 
 Model reads complete training data once.
 
+## Why Multiple Epochs Needed?
+
+First time:
+* model understands little.
+
+Second time:
+* improves patterns.
+
+Third time:
+* becomes better.
+
 
 
 
