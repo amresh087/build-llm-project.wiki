@@ -14,6 +14,45 @@ The model learns by:
 
         Read → Predict → Compare → Correct → Repeat
 
+
+## What is an Epoch?
+
+### Real-Life Example
+
+Suppose:
+
+      You have 1000 exam questions.
+      Student studies all 1000 questions once.
+
+That is:
+
+### 1 Epoch
+
+If student studies same 1000 questions again:
+
+### 2 Epochs
+
+Again:
+
+### 3 Epochs
+
+## In LLM Training
+
+Dataset:
+
+* books
+* websites
+* PDFs
+* code
+* conversations
+
+### Epoch means:
+
+Model reads complete training data once.
+
+
+
+
 This is the full pre-training loop.
 
 
