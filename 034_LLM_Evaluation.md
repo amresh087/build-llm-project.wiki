@@ -58,3 +58,18 @@ Cons:
 * expensive
 * slow
 * subjective
+
+## Method 3 — LLM-as-a-Judge
+
+Another powerful LLM evaluates your LLM.
+
+This video uses:
+
+Llama 3 8B Instruct
+
+Process:
+
+1. Give instruction
+1. Give expected output
+1. Give model response
+1. Ask larger LLM to score response
