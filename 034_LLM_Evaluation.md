@@ -116,6 +116,23 @@ But the models you run inside Ollama can be:
 * Partially open
 * Proprietary (closed)
 
+### ✅ Fully Open / Open-Weight Models
+
+These can usually run fully offline on your machine.
+
+Examples:
+
+* Mistral
+* Gemma
+* DeepSeek
+* Qwen
+
+Many use:
+
+* Apache 2.0
+* MIT
+* permissive licenses
+
 
 ### After install ollama run below command
 
