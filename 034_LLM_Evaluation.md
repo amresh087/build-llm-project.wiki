@@ -76,3 +76,10 @@ Process:
 
 
 ### “Ollama” is a tool that lets you run large language models (LLMs) locally on your own computer, instead of relying on cloud services like ChatGPT or other APIs.
+
+### 🚀 Why people use it
+
+* Privacy → your data stays on your device
+* Offline use → no internet required after setup
+* No API costs → free once models are downloaded
+* Customization → tweak models or run different ones
