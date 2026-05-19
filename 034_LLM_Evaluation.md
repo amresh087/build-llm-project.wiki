@@ -100,3 +100,10 @@ Create custom models with a Modelfile
 REST API for developers:
 
         http://localhost:11434
+
+
+## 🧩 Simple analogy
+
+Think of Ollama like:
+
+      “Docker for AI models” — it lets you download and run AI models locally with one command.
