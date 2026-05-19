@@ -107,3 +107,16 @@ REST API for developers:
 Think of Ollama like:
 
       “Docker for AI models” — it lets you download and run AI models locally with one command.
+
+### [Ollama](https://ollama.com/?utm_source=chatgpt.com) itself is mostly open source (MIT license).
+
+But the models you run inside Ollama can be:
+
+* Open source / open-weight
+* Partially open
+* Proprietary (closed)
+
+
+### After install ollama run below command
+
+    
