@@ -136,4 +136,6 @@ Many use:
 
 ### After install ollama run below command
 
+      ollama run llama3
+
     
