@@ -73,3 +73,6 @@ Process:
 1. Give expected output
 1. Give model response
 1. Ask larger LLM to score response
+
+
+### “Ollama” is a tool that lets you run large language models (LLMs) locally on your own computer, instead of relying on cloud services like ChatGPT or other APIs.
