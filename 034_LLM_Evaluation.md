@@ -83,3 +83,20 @@ Process:
 * Offline use → no internet required after setup
 * No API costs → free once models are downloaded
 * Customization → tweak models or run different ones
+
+
+### 📦 Common features
+
+Pull models:
+
+        ollama pull mistral
+
+Run models:
+
+        ollama run mistral
+
+Create custom models with a Modelfile
+
+REST API for developers:
+
+        http://localhost:11434
