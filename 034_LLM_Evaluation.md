@@ -138,4 +138,8 @@ Many use:
 
       ollama run llama3
 
+
+
+<img width="812" height="767" alt="Screenshot 2026-05-22 at 4 49 13 PM" src="https://github.com/user-attachments/assets/a7e7d3f7-d288-4ea2-92ec-d7fc9a8db74a" />
+
     
