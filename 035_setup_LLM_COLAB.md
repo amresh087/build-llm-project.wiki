@@ -1,7 +1,7 @@
 ## install and run xterm with following commands:
 ----------
-!pip install colab-xterm
-%load_ext colabxterm
+!pip install colab-xterm 
+%load_ext colabxterm 
 %xterm
 
 ## In the Terminal Run Following Commands:
