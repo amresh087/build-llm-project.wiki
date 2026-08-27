@@ -19,10 +19,10 @@ screen command then
 
 in mac press 
 
-`Ctrl + A, then D`
+`Ctrl + A, then Ctrl +D`
 
 
-screen -ls 
+`screen -ls` 
 
 There are screens on: 
 
