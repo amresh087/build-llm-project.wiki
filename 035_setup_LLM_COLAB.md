@@ -22,6 +22,29 @@ in mac press
 `Ctrl + A, then D`
 
 
+screen -ls 
+
+There are screens on: 
+
+16644.pts-6.7115e03f6fdb (08/27/2026 01:35:45 PM) (Attached) 
+
+14756.pts-4.7115e03f6fdb (08/27/2026 01:28:28 PM) (Detached) 
+
+13681.pts-0.7115e03f6fdb (08/27/2026 01:24:28 PM) (Detached) 
+
+4098.pts-0.7115e03f6fdb (08/27/2026 12:47:30 PM) (Detached)
+
+
+If you want to connect to 13681
+
+`screen -r 13681`
+
+If it says it's already attached, use:
+
+`screen -d -r 16644`
+
+
+
 
 ## Inside screen, run following commands:
 -------------
