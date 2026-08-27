@@ -44,6 +44,27 @@ If it says it's already attached, use:
 `screen -d -r 16644`
 
 
+## How can know I am in root terminal or screen
+
+echo "STY=$STY"
+
+If you get:
+
+STY=
+
+mean root screen 
+
+echo "STY=$STY"
+
+If you get:
+
+STY=16644.pts-6.7115e03f6fdb
+
+mean screen terminal
+
+
+
+
 
 
 ## Inside screen, run following commands:
