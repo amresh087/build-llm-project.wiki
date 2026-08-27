@@ -89,5 +89,7 @@ ollama serve
 ## Outside screen, on main terminal, run following command:
 --------------
 ollama pull qwen3.5:9b
+
+
 ollama run qwen3.5:9b --verbose
 ----------------------------------------------------------------------------v
