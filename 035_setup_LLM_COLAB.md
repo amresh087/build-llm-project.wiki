@@ -58,9 +58,22 @@ echo "STY=$STY"
 
 If you get:
 
-STY=16644.pts-6.7115e03f6fdb
+STY=4098.pts-0.7115e03f6fdb
 
 mean screen terminal
+
+
+## If multiple screen then how can delete 
+
+**Delete a detached screen**
+
+Use:
+
+`screen -S 4098 -X quit`
+
+then 
+
+`screen -ls`
 
 
 
