@@ -108,3 +108,9 @@ cloudflared tunnel --url http://localhost:11434
 You'll get a URL such as:
 
 https://xxxxx.trycloudflare.com
+
+## Start the tunnel
+
+Now run:
+
+cloudflared tunnel --url http://localhost:11434
