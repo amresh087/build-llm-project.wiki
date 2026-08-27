@@ -92,4 +92,7 @@ ollama pull qwen3.5:9b
 
 
 ollama run qwen3.5:9b --verbose
+
 ----------------------------------------------------------------------------v
+
+## Now expose Ollama to your local Mac
