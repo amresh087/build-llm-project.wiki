@@ -97,6 +97,10 @@ ollama run qwen3.5:9b --verbose
 
 ## Now expose Ollama to your local Mac
 
+wget -q https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb
+
+sudo dpkg -i cloudflared-linux-amd64.deb
+
 If cloudflared is installed, run:
 
 cloudflared tunnel --url http://localhost:11434
