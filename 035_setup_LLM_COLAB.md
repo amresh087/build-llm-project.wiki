@@ -96,3 +96,11 @@ ollama run qwen3.5:9b --verbose
 ----------------------------------------------------------------------------v
 
 ## Now expose Ollama to your local Mac
+
+If cloudflared is installed, run:
+
+cloudflared tunnel --url http://localhost:11434
+
+You'll get a URL such as:
+
+https://xxxxx.trycloudflare.com
